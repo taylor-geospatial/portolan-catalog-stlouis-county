@@ -41,7 +41,7 @@ The outer boundary of St. Louis County, Missouri, as one polygon.
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/urban-planning/county-boundary/county-boundary.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/county-boundary/county-boundary.parquet"
 urllib.request.urlretrieve(url, "county-boundary.parquet")
 gdf = gpd.read_parquet("county-boundary.parquet")
 print(gdf.head())

@@ -43,7 +43,7 @@ Zoning district boundaries in unincorporated St. Louis County, Missouri. Incorpo
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/urban-planning/zoning/zoning.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/zoning/zoning.parquet"
 urllib.request.urlretrieve(url, "zoning.parquet")
 gdf = gpd.read_parquet("zoning.parquet")
 print(gdf.head())

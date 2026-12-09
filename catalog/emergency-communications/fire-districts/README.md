@@ -50,7 +50,7 @@ Fire protection service areas within St. Louis County, Missouri.
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/emergency-communications/fire-districts/fire-districts.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/emergency-communications/fire-districts/fire-districts.parquet"
 urllib.request.urlretrieve(url, "fire-districts.parquet")
 gdf = gpd.read_parquet("fire-districts.parquet")
 print(gdf.head())

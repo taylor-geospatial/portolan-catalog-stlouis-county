@@ -188,8 +188,8 @@
       "type": "text/markdown",
       "title": "Police Departments — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5833,
-      "file:checksum": "12209777ac74d0affab43277788ac28c172694047d65e5a9a272d879afb4d3aad584",
+      "file:size": 5840,
+      "file:checksum": "12204887447564623c949b209eac2b49900045796bbc8ba226aa7c78476d70a20bfc",
       "roles": [
         "documentation"
       ]

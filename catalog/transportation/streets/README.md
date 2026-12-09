@@ -66,7 +66,7 @@ Street centerlines with address ranges within St. Louis County and St. Louis Cit
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/transportation/streets/streets.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/transportation/streets/streets.parquet"
 urllib.request.urlretrieve(url, "streets.parquet")
 gdf = gpd.read_parquet("streets.parquet")
 print(gdf.head())

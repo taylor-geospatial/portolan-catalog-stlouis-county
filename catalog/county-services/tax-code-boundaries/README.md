@@ -52,7 +52,7 @@ Tax code areas in St. Louis County, Missouri. A tax code is the combination of t
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/county-services/tax-code-boundaries/tax-code-boundaries.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/county-services/tax-code-boundaries/tax-code-boundaries.parquet"
 urllib.request.urlretrieve(url, "tax-code-boundaries.parquet")
 gdf = gpd.read_parquet("tax-code-boundaries.parquet")
 print(gdf.head())

@@ -45,7 +45,7 @@ FEMA flood hazard areas in St. Louis County, Missouri, from the county's adopted
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet"
 urllib.request.urlretrieve(url, "flood-hazard.parquet")
 gdf = gpd.read_parquet("flood-hazard.parquet")
 print(gdf.head())

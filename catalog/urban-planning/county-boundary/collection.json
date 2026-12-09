@@ -187,8 +187,8 @@
       "type": "text/markdown",
       "title": "County Boundary — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 4868,
-      "file:checksum": "122071a3b6c0e2e66155185b3109ef342778fe83e5286ccd351e84625f7f8bca70e2",
+      "file:size": 4875,
+      "file:checksum": "12201accdd9e1a5b40c4001b2a406d98bb55127ac3fff5f9a402f144749d9ad74e12",
       "roles": [
         "documentation"
       ]

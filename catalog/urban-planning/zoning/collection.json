@@ -159,8 +159,8 @@
       "type": "text/markdown",
       "title": "Zoning in Unincorporated Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6759,
-      "file:checksum": "122032b08de8d2ddaa5b1d8cf1d8e8f1062bd1d3c0fe78dc5f8e7e17383631a62ab2",
+      "file:size": 6766,
+      "file:checksum": "1220dbaf9855e2d13ebb50057220c4102cbcd156e6a76241c505a0c4fbc56124f2e8",
       "roles": [
         "documentation"
       ]

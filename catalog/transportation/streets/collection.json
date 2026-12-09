@@ -263,8 +263,8 @@
       "type": "text/markdown",
       "title": "Street Centerlines — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 8110,
-      "file:checksum": "122056572811a8770cec8b5d1b7498d9ecd7caeacd298ac337273e1a552a649e8bbe",
+      "file:size": 8117,
+      "file:checksum": "1220553d4c80b48bf2f034ede3a186e0825e6f0786460c743e013a14671aceb2725c",
       "roles": [
         "documentation"
       ]

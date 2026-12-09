@@ -84,7 +84,7 @@ def add_agents_line(readme: Path, text: str) -> str:
     return text + "\n" + AGENTS_LINE + "\n"
 
 
-BASE = "https://data.source.coop/tge-labs/st-louis-open-data-mirror"
+BASE = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror"
 
 
 def fix_quickstart(readme: Path, text: str) -> str:

@@ -163,8 +163,8 @@
       "type": "text/markdown",
       "title": "County Council Districts (2022 Plan) — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5163,
-      "file:checksum": "122098313954848b2678bf73cb6baa4e158e6c0bbd1aa6e1680c6c651c21cbcf7d7e",
+      "file:size": 5170,
+      "file:checksum": "122076be6372a697755c344293775da926538549575144198fa45a413c08bbf0f22c",
       "roles": [
         "documentation"
       ]

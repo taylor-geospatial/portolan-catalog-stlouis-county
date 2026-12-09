@@ -45,7 +45,7 @@ The seven St. Louis County Council districts as adopted in the 2022 redistrictin
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/county-services/council-districts/council-districts.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/county-services/council-districts/council-districts.parquet"
 urllib.request.urlretrieve(url, "council-districts.parquet")
 gdf = gpd.read_parquet("council-districts.parquet")
 print(gdf.head())

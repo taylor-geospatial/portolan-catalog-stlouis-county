@@ -178,8 +178,8 @@
       "type": "text/markdown",
       "title": "ZIP Codes — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5652,
-      "file:checksum": "1220c76c9ec0c6a361a8f8fbbfbc9e172828b36d4ad7975a512adbcc9ded1bf3131e",
+      "file:size": 5659,
+      "file:checksum": "1220e0712c63a3f99f3b6d1c3edaa609ad0d5dfd41053c2b4807768d12466ea43d78",
       "roles": [
         "documentation"
       ]

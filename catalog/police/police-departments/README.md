@@ -51,7 +51,7 @@ Police department jurisdictions across St. Louis County, Missouri, with the cont
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/police/police-departments/police-departments.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/police/police-departments/police-departments.parquet"
 urllib.request.urlretrieve(url, "police-departments.parquet")
 gdf = gpd.read_parquet("police-departments.parquet")
 print(gdf.head())

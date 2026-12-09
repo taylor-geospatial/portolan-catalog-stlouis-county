@@ -163,8 +163,8 @@
       "type": "text/markdown",
       "title": "Municipal Boundaries — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5744,
-      "file:checksum": "1220f7733671f18e098ff09b8cf2646fee7377d56716b26a6e530ddf329f389bc8b8",
+      "file:size": 5751,
+      "file:checksum": "1220c22640540ae12136a34a5bc3a63f4063716a47f8878c3585ac80736542b78a08",
       "roles": [
         "documentation"
       ]

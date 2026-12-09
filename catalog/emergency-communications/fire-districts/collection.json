@@ -183,8 +183,8 @@
       "type": "text/markdown",
       "title": "Fire Districts — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6674,
-      "file:checksum": "1220b7e1e39b4d9daa7f27b1a5c99a0ae42ae74cb3d076a89af78620fe2f4af70dfa",
+      "file:size": 6681,
+      "file:checksum": "122081e8bc26d5d767b2143e65f983912775bf054f410cef512e65e339fae6bc45fa",
       "roles": [
         "documentation"
       ]

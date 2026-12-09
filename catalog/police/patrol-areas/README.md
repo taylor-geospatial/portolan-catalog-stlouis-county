@@ -43,7 +43,7 @@ Patrol areas of the St. Louis County Police Department, by precinct.
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/police/patrol-areas/patrol-areas.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/police/patrol-areas/patrol-areas.parquet"
 urllib.request.urlretrieve(url, "patrol-areas.parquet")
 gdf = gpd.read_parquet("patrol-areas.parquet")
 print(gdf.head())

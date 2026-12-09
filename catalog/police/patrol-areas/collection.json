@@ -153,8 +153,8 @@
       "type": "text/markdown",
       "title": "County Police Patrol Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5155,
-      "file:checksum": "122098a120c4ebdb20d5131d85e5eb5f3b3394ed8bef7ae43171c506f586dc8e5b5e",
+      "file:size": 5162,
+      "file:checksum": "1220f8698551df4718ed989344eeadeab8afebab7052a1721f98d177f398047977ad",
       "roles": [
         "documentation"
       ]

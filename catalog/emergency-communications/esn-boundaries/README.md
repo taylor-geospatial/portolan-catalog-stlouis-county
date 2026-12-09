@@ -60,7 +60,7 @@ Emergency Service Number boundaries within St. Louis County, Missouri. Each poly
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/emergency-communications/esn-boundaries/esn-boundaries.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/emergency-communications/esn-boundaries/esn-boundaries.parquet"
 urllib.request.urlretrieve(url, "esn-boundaries.parquet")
 gdf = gpd.read_parquet("esn-boundaries.parquet")
 print(gdf.head())

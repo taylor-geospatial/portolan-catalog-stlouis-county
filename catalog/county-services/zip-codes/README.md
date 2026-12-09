@@ -49,7 +49,7 @@ ZIP code areas covering St. Louis County, Missouri.
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/county-services/zip-codes/zip-codes.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/county-services/zip-codes/zip-codes.parquet"
 urllib.request.urlretrieve(url, "zip-codes.parquet")
 gdf = gpd.read_parquet("zip-codes.parquet")
 print(gdf.head())

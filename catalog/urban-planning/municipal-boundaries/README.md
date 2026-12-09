@@ -46,7 +46,7 @@ Municipal boundaries within St. Louis County, Missouri. Polygons tagged `UNINCOR
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/urban-planning/municipal-boundaries/municipal-boundaries.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/municipal-boundaries/municipal-boundaries.parquet"
 urllib.request.urlretrieve(url, "municipal-boundaries.parquet")
 gdf = gpd.read_parquet("municipal-boundaries.parquet")
 print(gdf.head())

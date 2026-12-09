@@ -49,7 +49,7 @@ Boundaries of the parks operated by St. Louis County Parks and Recreation.
 import geopandas as gpd
 import urllib.request
 
-url = "https://data.source.coop/tge-labs/st-louis-open-data-mirror/parks/county-parks/county-parks.parquet"
+url = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/parks/county-parks/county-parks.parquet"
 urllib.request.urlretrieve(url, "county-parks.parquet")
 gdf = gpd.read_parquet("county-parks.parquet")
 print(gdf.head())

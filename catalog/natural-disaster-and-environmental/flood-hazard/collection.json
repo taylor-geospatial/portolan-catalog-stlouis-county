@@ -158,8 +158,8 @@
       "type": "text/markdown",
       "title": "FEMA Flood Hazard Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6908,
-      "file:checksum": "1220c920ac32f2cc792e87675b1aa7eacc700b36edc684dd835882e695d49b66fa8c",
+      "file:size": 6915,
+      "file:checksum": "1220d200f2a7664b118ccea4789ab8737b72dc21e74a04607ee1a6f0287c6093c2b4",
       "roles": [
         "documentation"
       ]

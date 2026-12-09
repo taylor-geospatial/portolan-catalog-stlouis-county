@@ -4,7 +4,12 @@
 A legend listing categories the data lacks is the most common visible
 defect in a new catalog, and `portolan check` does not catch it. This walks
 each style's expressions, pulls the property and its branch values, and
-queries the published parquet for them.
+queries the parquet for them.
+
+With --live it queries the published URLs instead of local files. CI uses
+that form, because the data files are not committed to this repository -
+they live in the Source Cooperative bucket - so there is nothing local for
+CI to read.
 """
 import json
 import subprocess
@@ -15,9 +20,10 @@ sys.path.insert(0, str(Path(__file__).parent))
 from sources import SOURCES, coll_rel
 
 CATALOG = Path(__file__).resolve().parent.parent / "catalog"
+BASE = "https://data.source.coop/tge-labs/st-louis-county-open-data-mirror"
 
 
-def distinct(parquet: Path, prop: str) -> set:
+def distinct(parquet, prop: str) -> set:
     out = subprocess.run(
         ["duckdb", "-noheader", "-list", "-c",
          f'SELECT DISTINCT "{prop}"::VARCHAR FROM read_parquet(\'{parquet}\');'],
@@ -60,11 +66,13 @@ def walk(node, found):
 
 
 def main() -> int:
+    live = "--live" in sys.argv
     problems = 0
     checked = 0
     for cid in SOURCES:
         cdir = CATALOG / coll_rel(cid)
-        parquet = cdir / f"{cid}.parquet"
+        parquet = (f"{BASE}/{coll_rel(cid)}/{cid}.parquet" if live
+                   else cdir / f"{cid}.parquet")
         sdir = cdir / "styles"
         if not sdir.exists():
             continue
@@ -86,7 +94,9 @@ def main() -> int:
                     print(f"✗ {cid}/{sf.name}: '{prop}' branches absent "
                           f"from data: {missing[:8]}")
                     problems += 1
-    print(f"\n{checked} match branches checked; {problems} problem(s)")
+    where = "published URLs" if live else "local files"
+    print(f"\n{checked} match branches checked against {where}; "
+          f"{problems} problem(s)")
     return 1 if problems else 0
 
 

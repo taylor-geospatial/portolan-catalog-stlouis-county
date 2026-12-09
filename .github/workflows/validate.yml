@@ -4,13 +4,13 @@ name: validate
 #
 # `conformance` runs on every push and pull request against the metadata in
 # this repository. The data files are not committed here - they live in the
-# Source Cooperative bucket - so this job checks the STAC, the styles and the
-# documents, which is what a pull request actually changes.
+# Source Cooperative bucket - so this job checks only what a pull request can
+# actually change without them: the STAC and the documents.
 #
-# `documented-queries` runs weekly against the *published* catalog, because
-# that is the only way to catch the failure that matters to a reader: a
-# recipe in an AGENTS.md that no longer returns what it says it does, after
-# the county changed a column upstream.
+# `documented-queries` runs weekly against the *published* catalog. Anything
+# that needs to read the data belongs here: the recipes in each AGENTS.md,
+# and the check that every style's legend lists values the data really has.
+# This is the job that catches a county column changing upstream.
 
 on:
   push:
@@ -36,11 +36,6 @@ jobs:
 
       - name: Conformance (rashid, no data assets in this repo)
         run: rashid check --all --no-data catalog
-
-      - name: Every style's match branches must exist in the data
-        run: |
-          pip install duckdb
-          python -I tools/check_styles.py
 
       - name: Every relative link in a README or AGENTS.md must resolve
         run: |
@@ -73,6 +68,8 @@ jobs:
           echo "$HOME/.duckdb/cli/latest" >> "$GITHUB_PATH"
       - name: Run every recipe against the published URLs
         run: python -I tools/check_agents_sql.py --live
+      - name: Every style's match branches must exist in the published data
+        run: python -I tools/check_styles.py --live
       - name: Conformance against the published catalog
         run: |
           pipx install rashid

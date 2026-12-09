@@ -1,0 +1,26 @@
+title: 'FEMA Flood Hazard Areas'
+description: |
+  FEMA flood hazard areas in St. Louis County, Missouri, from the county's adopted Flood Insurance Rate Map: Special Flood Hazard Areas subject to a 1% annual chance of flooding, areas of 0.2% annual chance, and the regulatory floodway.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/96445a00a5d84419b8f0034568570523'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/96445a00a5d84419b8f0034568570523'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/Maps/AGS_Zoning/MapServer
+
+  Fetched through the county's ArcGIS Hub download API because the upstream service host (`maps.stlouisco.com`) returns HTTP 403 to automated clients. The Hub reprojects its exports, so this collection is in WGS84 (EPSG:4326) and the county's native State Plane coordinates are not recoverable through this route.
+
+  This collection merges two sublayers of the county's `AGS_Zoning` service: Special Flood Hazard Areas (1% annual chance, sublayer 1, 2,150 features) and Other Flood Areas (0.2% annual chance, sublayer 2, 1,970 features), for 4,120 features. The service's third flood sublayer, FEMA Floodway (sublayer 4, 59 features), was NOT added separately: its 59 geometries are identical to the 59 rows of sublayer 1 where `FLOODWAY = 'FLOODWAY'`, verified by comparing total area and with `ST_Equals` (all 59 matched). Publishing it as its own collection would have duplicated those features. The floodway is instead a value of the derived `ZONE_CLASS` column, so it is still separately styleable and mappable.
+  `SOURCE_SUBLAYER` records which sublayer each row came from. `FLD_ZONE` carries FEMA's own zone codes (AE, AH, A, AO); their definitions are FEMA's, see the [FEMA flood zone glossary](https://www.fema.gov/glossary/flood-zones). The county's DCAT feed describes every sublayer of this service as 'Zoning District Boundaries', which is wrong for the flood sublayers; the description here was not copied from it.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/96445a00a5d84419b8f0034568570523/geojson?layers=1'  # and layers=2
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

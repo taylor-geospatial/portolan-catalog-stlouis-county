@@ -1,0 +1,62 @@
+{
+  "version": 8,
+  "name": "Outline reference",
+  "metadata": {
+    "description": "District outlines over a transparent fill, for showing which councilmember covers a feature from another collection.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../council-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "council-districts",
+      "paint": {
+        "fill-color": "#00000000",
+        "fill-opacity": 0.0,
+        "fill-outline-color": "#1A1A1A"
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "council-districts",
+      "paint": {
+        "line-color": "#1A1A1A",
+        "line-width": 1.2,
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "council-districts",
+      "minzoom": 9,
+      "layout": {
+        "text-field": [
+          "get",
+          "LONGNAME"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 13,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

@@ -1,0 +1,17 @@
+# Data artifacts. These are published to Source Cooperative, which is where
+# the catalog's assets are served from; keeping copies in git would double
+# the bytes and bloat the history on every refresh. Rebuild them from
+# staging with tools/build.sh.
+catalog/**/*.parquet
+catalog/**/*.pmtiles
+
+# Downloaded source data and intermediate conversions
+staging/
+
+# Secrets
+.env
+
+# OS / editor noise
+.DS_Store
+__pycache__/
+*.pyc

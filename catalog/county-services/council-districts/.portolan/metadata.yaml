@@ -1,0 +1,23 @@
+title: 'County Council Districts (2022 Plan)'
+description: |
+  The seven St. Louis County Council districts as adopted in the 2022 redistricting plan.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/3f19780f807443d490f94ab71d6c4f82_0'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/3f19780f807443d490f94ab71d6c4f82_0'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/Council_District_Plan_2022/FeatureServer
+
+  Queried directly from the county's ArcGIS Online feature service with `outSR=102696`, so this collection keeps the county's native CRS (`ESRI:102696`, NAD83 / Missouri East, US survey feet).
+
+  Fetch command:
+
+      curl -G 'https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/Council_District_Plan_2022/FeatureServer/0/query' --data-urlencode 'where=1=1' --data-urlencode 'outFields=*' --data-urlencode 'outSR=102696' --data-urlencode 'f=json'
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

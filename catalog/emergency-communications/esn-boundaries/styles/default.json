@@ -1,0 +1,126 @@
+{
+  "version": 8,
+  "name": "Answering point (PSAP)",
+  "metadata": {
+    "description": "Which public safety answering point takes a 911 call from each area. The county police department answers for 83 of the 151 ESN areas; the rest go to twelve municipal departments and regional dispatch consortia. Colour is driven by a derived trimmed column because the county's own values carry stray whitespace."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../esn-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "esn-boundaries-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "PSAP_CLEAN"
+          ],
+          "ST LOUIS COUNTY PD",
+          "#8c4a2f",
+          "NORTH CENTRAL DISPATCH (ST ANN PD)",
+          "#2f6b6b",
+          "WEST CENTRAL DISPATCH",
+          "#6b3d6b",
+          "EAST CENTRAL DISPATCH",
+          "#6b7a2f",
+          "BALLWIN PD",
+          "#c98b1b",
+          "KIRKWOOD PD",
+          "#a63d2f",
+          "MARYLAND HEIGHTS PD",
+          "#3f6f8f",
+          "SUNSET HILLS PD",
+          "#8f5f3f",
+          "HAZELWOOD PD",
+          "#5f7f5f",
+          "FLORISSANT PD",
+          "#8f3f5f",
+          "BERKELEY PD",
+          "#2f5f4f",
+          "UNIVERSITY CITY PD",
+          "#7f6f2f",
+          "FERGUSON PD",
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "PSAP_CLEAN"
+          ],
+          "ST LOUIS COUNTY PD",
+          "#8c4a2f",
+          "NORTH CENTRAL DISPATCH (ST ANN PD)",
+          "#2f6b6b",
+          "WEST CENTRAL DISPATCH",
+          "#6b3d6b",
+          "EAST CENTRAL DISPATCH",
+          "#6b7a2f",
+          "BALLWIN PD",
+          "#c98b1b",
+          "KIRKWOOD PD",
+          "#a63d2f",
+          "MARYLAND HEIGHTS PD",
+          "#3f6f8f",
+          "SUNSET HILLS PD",
+          "#8f5f3f",
+          "HAZELWOOD PD",
+          "#5f7f5f",
+          "FLORISSANT PD",
+          "#8f3f5f",
+          "BERKELEY PD",
+          "#2f5f4f",
+          "UNIVERSITY CITY PD",
+          "#7f6f2f",
+          "FERGUSON PD",
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff55"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "minzoom": 11,
+      "layout": {
+        "text-field": [
+          "get",
+          "MUNICIPALITY"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

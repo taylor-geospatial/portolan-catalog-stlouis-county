@@ -1,0 +1,276 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.7",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.316177Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "eacf62431f3745d96aa63215a881ac72841b68dd9604838456f7d2a71a139e48",
+          "size_bytes": 325265,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796815144.5124223,
+          "mtime": 1796815144.5124223,
+          "feature_count": 51,
+          "schema_fingerprint": "b3f1d94a7cde48e5"
+        }
+      },
+      "changes": [
+        "zip-codes.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.617902Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "f0e17dd730b83552de428aa72998c9bf3688402fdd01097f5cc4f2bd815280b6",
+          "size_bytes": 321111,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796815461.6735103,
+          "mtime": 1796815461.6735103,
+          "feature_count": 51,
+          "schema_fingerprint": "723deede97db2b01"
+        },
+        "README.md": {
+          "sha256": "eb57cc7c41d2f5517d1e87ebc3697a14845f92416acd366d96037f322817373f",
+          "size_bytes": 3824,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796815291.4956868
+        }
+      },
+      "changes": [
+        "README.md",
+        "zip-codes.parquet"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:00.757724Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "f0e17dd730b83552de428aa72998c9bf3688402fdd01097f5cc4f2bd815280b6",
+          "size_bytes": 321111,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796815461.6735103,
+          "mtime": 1796815461.6735103,
+          "feature_count": 51,
+          "schema_fingerprint": "723deede97db2b01"
+        },
+        "README.md": {
+          "sha256": "eb57cc7c41d2f5517d1e87ebc3697a14845f92416acd366d96037f322817373f",
+          "size_bytes": 3824,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796815291.4956868
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "af5cde04a4c8b1f88db111c105febc68a1e05afeb7880b4b1e8f98d38584887c",
+          "size_bytes": 197278,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796815500.6738658
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796815500.7542524
+        }
+      },
+      "changes": [
+        "zip-codes.pmtiles",
+        "zip-codes.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: zip-codes.pmtiles, zip-codes.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:36:25.340994Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "52cfde195d1222622f455ecfcb1f9c89c51f9966760e53bb5a8baccaa6205229",
+          "size_bytes": 320761,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796816158.2668803,
+          "mtime": 1796816158.2668803,
+          "feature_count": 51,
+          "schema_fingerprint": "1be9e71c8630ae4b"
+        },
+        "README.md": {
+          "sha256": "eb57cc7c41d2f5517d1e87ebc3697a14845f92416acd366d96037f322817373f",
+          "size_bytes": 3824,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796815291.4956868
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "af5cde04a4c8b1f88db111c105febc68a1e05afeb7880b4b1e8f98d38584887c",
+          "size_bytes": 197278,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796815500.6738658
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796815500.7542524
+        }
+      },
+      "changes": [
+        "zip-codes.parquet"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T11:36:29.717175Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "52cfde195d1222622f455ecfcb1f9c89c51f9966760e53bb5a8baccaa6205229",
+          "size_bytes": 320761,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796816158.2668803,
+          "mtime": 1796816158.2668803,
+          "feature_count": 51,
+          "schema_fingerprint": "1be9e71c8630ae4b"
+        },
+        "README.md": {
+          "sha256": "eb57cc7c41d2f5517d1e87ebc3697a14845f92416acd366d96037f322817373f",
+          "size_bytes": 3824,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796815291.4956868
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "1d84387447ee0783cc0c879c49eeb5e0442e550b069e012618bc9100e0c1c40a",
+          "size_bytes": 199121,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796816186.4954505
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796816189.6850338
+        }
+      },
+      "changes": [
+        "zip-codes.pmtiles"
+      ],
+      "message": "Generated PMTiles and thumbnail: zip-codes.pmtiles, zip-codes.thumb.jpg"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T11:49:41.946630Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "52cfde195d1222622f455ecfcb1f9c89c51f9966760e53bb5a8baccaa6205229",
+          "size_bytes": 320761,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796816877.4402256,
+          "mtime": 1796816877.4402256,
+          "feature_count": 51,
+          "schema_fingerprint": "1be9e71c8630ae4b"
+        },
+        "README.md": {
+          "sha256": "710b5b10cb6152d46e70397336bc89b757368eabb369500a4bee150222acacdb",
+          "size_bytes": 4216,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796816803.94986
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "1d84387447ee0783cc0c879c49eeb5e0442e550b069e012618bc9100e0c1c40a",
+          "size_bytes": 199121,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796816186.4954505
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796816189.6850338
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "created": "2026-12-09T12:00:45.626920Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "52cfde195d1222622f455ecfcb1f9c89c51f9966760e53bb5a8baccaa6205229",
+          "size_bytes": 320761,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796816877.4402256,
+          "mtime": 1796816877.4402256,
+          "feature_count": 51,
+          "schema_fingerprint": "1be9e71c8630ae4b"
+        },
+        "README.md": {
+          "sha256": "13b888d7f2426d32f11c2054ae979d437e7627d3a19cabc62baaae588477f442",
+          "size_bytes": 5412,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796817614.3325233
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "1d84387447ee0783cc0c879c49eeb5e0442e550b069e012618bc9100e0c1c40a",
+          "size_bytes": 199121,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796816186.4954505
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796816189.6850338
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "created": "2026-12-09T12:35:24.294679Z",
+      "breaking": false,
+      "assets": {
+        "zip-codes.parquet": {
+          "sha256": "52cfde195d1222622f455ecfcb1f9c89c51f9966760e53bb5a8baccaa6205229",
+          "size_bytes": 320761,
+          "href": "county-services/zip-codes/zip-codes.parquet",
+          "source_mtime": 1796819718.1581051,
+          "mtime": 1796819718.1581051,
+          "feature_count": 51,
+          "schema_fingerprint": "1be9e71c8630ae4b"
+        },
+        "README.md": {
+          "sha256": "a02b1e6de4b2aac458a236ad04dce3cbb9de41141a845ee9941e7e0f06cb89f6",
+          "size_bytes": 5727,
+          "href": "county-services/zip-codes/README.md",
+          "mtime": 1796818179.795971
+        },
+        "zip-codes.pmtiles": {
+          "sha256": "1d84387447ee0783cc0c879c49eeb5e0442e550b069e012618bc9100e0c1c40a",
+          "size_bytes": 199121,
+          "href": "county-services/zip-codes/zip-codes.pmtiles",
+          "mtime": 1796816186.4954505
+        },
+        "zip-codes.thumb.jpg": {
+          "sha256": "9c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+          "size_bytes": 14596,
+          "href": "county-services/zip-codes/zip-codes.thumb.jpg",
+          "mtime": 1796816189.6850338
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

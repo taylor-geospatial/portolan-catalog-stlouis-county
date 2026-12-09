@@ -1,0 +1,276 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.7",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.339369Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "6c32a2dc42bd63c2941ce16664113ccc3645ae9c1c20bcc57df9171aef3c4e9a",
+          "size_bytes": 491228,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796815146.2020202,
+          "mtime": 1796815146.2020202,
+          "feature_count": 60,
+          "schema_fingerprint": "0c8c6986d309ba6c"
+        }
+      },
+      "changes": [
+        "fire-districts.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.640956Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "1cf861683f04244f9c3e17c6bee91fabe0281ef532107b71fc730fd5405c0b23",
+          "size_bytes": 484895,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796815462.0289347,
+          "mtime": 1796815462.0289347,
+          "feature_count": 60,
+          "schema_fingerprint": "b68611329fece6d4"
+        },
+        "README.md": {
+          "sha256": "c5b717829babe5b9991e6690d5ce41484b7f9f2aafd759bcb006df8c39caa4e0",
+          "size_bytes": 3879,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796815291.505164
+        }
+      },
+      "changes": [
+        "README.md",
+        "fire-districts.parquet"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:26:16.503019Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "1cf861683f04244f9c3e17c6bee91fabe0281ef532107b71fc730fd5405c0b23",
+          "size_bytes": 484895,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796815462.0289347,
+          "mtime": 1796815462.0289347,
+          "feature_count": 60,
+          "schema_fingerprint": "b68611329fece6d4"
+        },
+        "README.md": {
+          "sha256": "c5b717829babe5b9991e6690d5ce41484b7f9f2aafd759bcb006df8c39caa4e0",
+          "size_bytes": 3879,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796815291.505164
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "ede899af270597904e281dd6e6885b98e269d388c24f0e89a47082b17dcbd361",
+          "size_bytes": 276732,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815576.3564332
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815576.499461
+        }
+      },
+      "changes": [
+        "fire-districts.pmtiles",
+        "fire-districts.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: fire-districts.pmtiles, fire-districts.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:26:46.825723Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "67b933ee08583543fe536f8687a75881e449c34c389b725b561e9cfb4d62368c",
+          "size_bytes": 484596,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796815604.4932752,
+          "mtime": 1796815604.4932752,
+          "feature_count": 60,
+          "schema_fingerprint": "171d3c81b57bba7f"
+        },
+        "README.md": {
+          "sha256": "c5b717829babe5b9991e6690d5ce41484b7f9f2aafd759bcb006df8c39caa4e0",
+          "size_bytes": 3879,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796815291.505164
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "ede899af270597904e281dd6e6885b98e269d388c24f0e89a47082b17dcbd361",
+          "size_bytes": 276732,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815576.3564332
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815576.499461
+        }
+      },
+      "changes": [
+        "fire-districts.parquet"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T11:26:48.630943Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "67b933ee08583543fe536f8687a75881e449c34c389b725b561e9cfb4d62368c",
+          "size_bytes": 484596,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796815604.4932752,
+          "mtime": 1796815604.4932752,
+          "feature_count": 60,
+          "schema_fingerprint": "171d3c81b57bba7f"
+        },
+        "README.md": {
+          "sha256": "c5b717829babe5b9991e6690d5ce41484b7f9f2aafd759bcb006df8c39caa4e0",
+          "size_bytes": 3879,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796815291.505164
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "a0e26d5c80923f134e3bef4ba7c05c1c81064d108f74cd558ddc7892181f8396",
+          "size_bytes": 278595,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815607.7882493
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815608.6274714
+        }
+      },
+      "changes": [
+        "fire-districts.pmtiles"
+      ],
+      "message": "Generated PMTiles and thumbnail: fire-districts.pmtiles, fire-districts.thumb.jpg"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T11:49:41.974444Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "67b933ee08583543fe536f8687a75881e449c34c389b725b561e9cfb4d62368c",
+          "size_bytes": 484596,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796816878.7034338,
+          "mtime": 1796816878.7034338,
+          "feature_count": 60,
+          "schema_fingerprint": "171d3c81b57bba7f"
+        },
+        "README.md": {
+          "sha256": "7d2262c34b146b18a35d2eb46ff7ed3cc4cec756ad2021be30fec9e5a052b2af",
+          "size_bytes": 4459,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796816803.9589958
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "a0e26d5c80923f134e3bef4ba7c05c1c81064d108f74cd558ddc7892181f8396",
+          "size_bytes": 278595,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815607.7882493
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815608.6274714
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "created": "2026-12-09T12:00:45.647679Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "67b933ee08583543fe536f8687a75881e449c34c389b725b561e9cfb4d62368c",
+          "size_bytes": 484596,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796816878.7034338,
+          "mtime": 1796816878.7034338,
+          "feature_count": 60,
+          "schema_fingerprint": "171d3c81b57bba7f"
+        },
+        "README.md": {
+          "sha256": "5319b893856111e7337953be65e2273375d4e8c0c72f90c9110e218d923b97ce",
+          "size_bytes": 6234,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796817614.341947
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "a0e26d5c80923f134e3bef4ba7c05c1c81064d108f74cd558ddc7892181f8396",
+          "size_bytes": 278595,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815607.7882493
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815608.6274714
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "created": "2026-12-09T12:35:24.315683Z",
+      "breaking": false,
+      "assets": {
+        "fire-districts.parquet": {
+          "sha256": "67b933ee08583543fe536f8687a75881e449c34c389b725b561e9cfb4d62368c",
+          "size_bytes": 484596,
+          "href": "emergency-communications/fire-districts/fire-districts.parquet",
+          "source_mtime": 1796819720.2069945,
+          "mtime": 1796819720.2069945,
+          "feature_count": 60,
+          "schema_fingerprint": "171d3c81b57bba7f"
+        },
+        "README.md": {
+          "sha256": "e87ade03c6887c9d1788305b0937fbbb501be81d8c3bdc5e25f4c0ad65984297",
+          "size_bytes": 6750,
+          "href": "emergency-communications/fire-districts/README.md",
+          "mtime": 1796818179.797576
+        },
+        "fire-districts.pmtiles": {
+          "sha256": "a0e26d5c80923f134e3bef4ba7c05c1c81064d108f74cd558ddc7892181f8396",
+          "size_bytes": 278595,
+          "href": "emergency-communications/fire-districts/fire-districts.pmtiles",
+          "mtime": 1796815607.7882493
+        },
+        "fire-districts.thumb.jpg": {
+          "sha256": "fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+          "size_bytes": 13232,
+          "href": "emergency-communications/fire-districts/fire-districts.thumb.jpg",
+          "mtime": 1796815608.6274714
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

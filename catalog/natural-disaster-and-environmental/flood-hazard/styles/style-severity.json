@@ -1,0 +1,74 @@
+{
+  "version": 8,
+  "name": "Regulatory severity",
+  "metadata": {
+    "description": "The same polygons collapsed to the three bands that carry different regulatory weight: the floodway, where the county bars most construction; the rest of the 1% annual chance floodplain, where federally backed mortgages require flood insurance; and the 0.2% fringe, where they do not."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../flood-hazard.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "flood-hazard-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "flood-hazard",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONE_CLASS"
+          ],
+          "FLOODWAY",
+          "#7a1f1f",
+          "AE",
+          "#c1623f",
+          "AH",
+          "#c1623f",
+          "A",
+          "#c1623f",
+          "AO",
+          "#c1623f",
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+          "#e8cf9a",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "flood-hazard",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONE_CLASS"
+          ],
+          "FLOODWAY",
+          "#7a1f1f",
+          "AE",
+          "#c1623f",
+          "AH",
+          "#c1623f",
+          "A",
+          "#c1623f",
+          "AO",
+          "#c1623f",
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+          "#e8cf9a",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.72,
+        "fill-outline-color": "#ffffff44"
+      }
+    }
+  ]
+}

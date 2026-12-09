@@ -1,0 +1,70 @@
+{
+  "version": 8,
+  "name": "Fire dispatch centre",
+  "metadata": {
+    "description": "Who dispatches fire apparatus: Central County Fire (CCF) covers 136 of 151 areas, East Central Dispatch (ECDC) nine, with Kirkwood, Glendale and the airport fire department handling their own. The county publishes these as abbreviations and no expansion of them, so the codes are shown as given."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../esn-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "esn-boundaries-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "FIREDISPATCH"
+          ],
+          "CCF",
+          "#8c4a2f",
+          "ECDC",
+          "#2f6b6b",
+          "KIRKWOOD FD",
+          "#6b3d6b",
+          "GLENDALE FD",
+          "#6b7a2f",
+          "AIRPORT FD 314 426-8100",
+          "#c98b1b",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "FIREDISPATCH"
+          ],
+          "CCF",
+          "#8c4a2f",
+          "ECDC",
+          "#2f6b6b",
+          "KIRKWOOD FD",
+          "#6b3d6b",
+          "GLENDALE FD",
+          "#6b7a2f",
+          "AIRPORT FD 314 426-8100",
+          "#c98b1b",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.72,
+        "fill-outline-color": "#ffffff55"
+      }
+    }
+  ]
+}

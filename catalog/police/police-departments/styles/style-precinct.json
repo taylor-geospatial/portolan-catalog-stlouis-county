@@ -1,0 +1,94 @@
+{
+  "version": 8,
+  "name": "County precinct, where assigned",
+  "metadata": {
+    "description": "The eleven precinct values the county records, over the 25 polygons that carry one. The other 78 are blank upstream and render pale - mostly municipal agencies, which are not organised into county precincts. Not a complete precinct map; for that use the County Police Patrol Areas collection."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../police-departments.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "police-departments-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "police-departments",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Precinct"
+          ],
+          "Affton Southwest Precinct",
+          "#8c4a2f",
+          "Central County Precinct",
+          "#2f6b6b",
+          "West County Precinct",
+          "#6b3d6b",
+          "North County Precinct",
+          "#6b7a2f",
+          "City of Jennings Precinct",
+          "#c98b1b",
+          "City of Fenton Precinct",
+          "#a63d2f",
+          "South (District 1)",
+          "#3f6f8f",
+          "South (District 2)",
+          "#5f7f5f",
+          "Central (District 3)",
+          "#8f5f3f",
+          "Central (District 4)",
+          "#8f3f5f",
+          "North (District 5)",
+          "#2f5f4f",
+          "#ded8cc"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "police-departments",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Precinct"
+          ],
+          "Affton Southwest Precinct",
+          "#8c4a2f",
+          "Central County Precinct",
+          "#2f6b6b",
+          "West County Precinct",
+          "#6b3d6b",
+          "North County Precinct",
+          "#6b7a2f",
+          "City of Jennings Precinct",
+          "#c98b1b",
+          "City of Fenton Precinct",
+          "#a63d2f",
+          "South (District 1)",
+          "#3f6f8f",
+          "South (District 2)",
+          "#5f7f5f",
+          "Central (District 3)",
+          "#8f5f3f",
+          "Central (District 4)",
+          "#8f3f5f",
+          "North (District 5)",
+          "#2f5f4f",
+          "#ded8cc"
+        ],
+        "fill-opacity": 0.72,
+        "fill-outline-color": "#ffffff55"
+      }
+    }
+  ]
+}

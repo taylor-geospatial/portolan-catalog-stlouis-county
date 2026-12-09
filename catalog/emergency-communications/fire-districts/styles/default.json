@@ -1,0 +1,90 @@
+{
+  "version": 8,
+  "name": "How fire service is provided",
+  "metadata": {
+    "description": "Three ways St. Louis County gets fire protection: 27 independent fire protection districts (taxing bodies with elected boards), 19 municipal fire departments, and 12 areas served under contract. Two polygons record no type. Built from a derived column because the county's own field spells 'district' two different ways."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fire-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fire-districts-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "DISTRICT_TYPE"
+          ],
+          "FIRE PROTECTION DISTRICT",
+          "#8c4a2f",
+          "MUNICIPAL FIRE DEPARTMENT",
+          "#2f6b6b",
+          "CONTRACT",
+          "#c98b1b",
+          "UNRECORDED",
+          "#9aa3a8",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "DISTRICT_TYPE"
+          ],
+          "FIRE PROTECTION DISTRICT",
+          "#8c4a2f",
+          "MUNICIPAL FIRE DEPARTMENT",
+          "#2f6b6b",
+          "CONTRACT",
+          "#c98b1b",
+          "UNRECORDED",
+          "#9aa3a8",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff55"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "minzoom": 11,
+      "layout": {
+        "text-field": [
+          "get",
+          "FIRE_DISTRICT"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 8,
+  "name": "Outline reference",
+  "metadata": {
+    "description": "District outlines only, for overlaying on the ESN boundaries or the street network.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fire-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "fill-color": "#00000000",
+        "fill-opacity": 0.0,
+        "fill-outline-color": "#1A1A1A"
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "line-color": "#8c2f2f",
+        "line-width": 0.9,
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "minzoom": 10,
+      "layout": {
+        "text-field": [
+          "get",
+          "FIRE_DISTRICT"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

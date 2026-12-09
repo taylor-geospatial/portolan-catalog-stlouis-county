@@ -1,0 +1,94 @@
+{
+  "version": 8,
+  "name": "Residential minimum lot size",
+  "metadata": {
+    "description": "Residential districts shaded by the minimum lot size the ordinance attaches to each: R-1 one acre through R-8 at 500 sq ft. Darker means smaller lots, so denser. Mind the ordering - R-6A (4,000 sq ft) and R-6AA (3,000) allow larger lots than R-6 (2,000), so the codes do not rank alphabetically. Non-residential districts render pale."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../zoning.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "zoning-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "zoning",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONING"
+          ],
+          "R1",
+          "#f2e6d2",
+          "R1A",
+          "#e3cdaa",
+          "R2",
+          "#d4b382",
+          "R3",
+          "#c59a5c",
+          "R4",
+          "#b5823c",
+          "R5",
+          "#a06b2c",
+          "R6A",
+          "#8a5620",
+          "R6AA",
+          "#734318",
+          "R6",
+          "#5c3211",
+          "R7",
+          "#45220b",
+          "R8",
+          "#2e1406",
+          "#e9e5de"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "zoning",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONING"
+          ],
+          "R1",
+          "#f2e6d2",
+          "R1A",
+          "#e3cdaa",
+          "R2",
+          "#d4b382",
+          "R3",
+          "#c59a5c",
+          "R4",
+          "#b5823c",
+          "R5",
+          "#a06b2c",
+          "R6A",
+          "#8a5620",
+          "R6AA",
+          "#734318",
+          "R6",
+          "#5c3211",
+          "R7",
+          "#45220b",
+          "R8",
+          "#2e1406",
+          "#e9e5de"
+        ],
+        "fill-opacity": 0.85,
+        "fill-outline-color": "#ffffff44"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "version": 8,
+  "name": "Council district",
+  "metadata": {
+    "description": "The seven St. Louis County Council districts under the 2022 redistricting plan, each in its own colour and labelled. One councilmember is elected per district."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../council-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "council-districts-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "council-districts",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "DISTRICT"
+          ],
+          1,
+          "#8c4a2f",
+          2,
+          "#2f6b6b",
+          3,
+          "#6b3d6b",
+          4,
+          "#6b7a2f",
+          5,
+          "#c98b1b",
+          6,
+          "#a63d2f",
+          7,
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "council-districts",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "DISTRICT"
+          ],
+          1,
+          "#8c4a2f",
+          2,
+          "#2f6b6b",
+          3,
+          "#6b3d6b",
+          4,
+          "#6b7a2f",
+          5,
+          "#c98b1b",
+          6,
+          "#a63d2f",
+          7,
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.6,
+        "fill-outline-color": "#ffffff66"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "council-districts",
+      "minzoom": 9,
+      "layout": {
+        "text-field": [
+          "get",
+          "LONGNAME"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 13,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

@@ -1,0 +1,93 @@
+{
+  "version": 8,
+  "name": "Fire district",
+  "metadata": {
+    "description": "The responding fire district per area - 42 distinct across 151 polygons. Colours separate neighbours rather than encode a category; labels name the district. Compare with the Fire Districts collection, which maps the districts as their own 60 polygons.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../esn-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "%",
+            [
+              "+",
+              [
+                "to-number",
+                [
+                  "get",
+                  "ESN"
+                ]
+              ],
+              3
+            ],
+            12
+          ],
+          0,
+          "#d9a67e",
+          1,
+          "#8fb8b8",
+          2,
+          "#b396b3",
+          3,
+          "#b8c08a",
+          4,
+          "#e8cf9a",
+          5,
+          "#d19a90",
+          6,
+          "#9ab4c8",
+          7,
+          "#c4a98f",
+          8,
+          "#a8bfa0",
+          9,
+          "#c99aa8",
+          10,
+          "#8fb3a6",
+          11,
+          "#bfb48a",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff55"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "esn-boundaries",
+      "minzoom": 12,
+      "layout": {
+        "text-field": [
+          "get",
+          "FIRE_CLEAN"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

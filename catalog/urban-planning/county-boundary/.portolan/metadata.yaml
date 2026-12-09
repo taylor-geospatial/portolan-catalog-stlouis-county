@@ -1,0 +1,23 @@
+title: 'County Boundary'
+description: |
+  The outer boundary of St. Louis County, Missouri, as one polygon.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/0bd20b07a1af4891ac4edb91dde708ed_0'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/0bd20b07a1af4891ac4edb91dde708ed_0'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/Maps/County_Boundary/MapServer
+
+  Fetched through the county's ArcGIS Hub download API because the upstream service host (`maps.stlouisco.com`) returns HTTP 403 to automated clients. The Hub reprojects its exports, so this collection is in WGS84 (EPSG:4326) and the county's native State Plane coordinates are not recoverable through this route.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/0bd20b07a1af4891ac4edb91dde708ed/geojson?layers=0'
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

@@ -1,0 +1,64 @@
+{
+  "version": 8,
+  "name": "Alternating fill",
+  "metadata": {
+    "description": "The same seven districts in a muted two-tone so adjacent districts read apart without the colour competing with an overlay.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../council-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "council-districts",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "%",
+            [
+              "get",
+              "DISTRICT"
+            ],
+            2
+          ],
+          0,
+          "#cfc0a8",
+          "#a8bfb8"
+        ],
+        "fill-opacity": 0.55,
+        "fill-outline-color": "#1A1A1A"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "council-districts",
+      "minzoom": 9,
+      "layout": {
+        "text-field": [
+          "get",
+          "SHORTNAME"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 12,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

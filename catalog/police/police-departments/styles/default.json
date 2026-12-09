@@ -1,0 +1,89 @@
+{
+  "version": 8,
+  "name": "Police agency",
+  "metadata": {
+    "description": "All 103 police jurisdictions in St. Louis County, each its own colour and labelled with the agency name. The county is policed by around a hundred separate departments; that fragmentation is the story this layer tells. Phone number, address and website are in the data for every agency.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../police-departments.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "police-departments",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "%",
+            [
+              "to-number",
+              [
+                "get",
+                "OBJECTID"
+              ]
+            ],
+            12
+          ],
+          0,
+          "#d9a67e",
+          1,
+          "#8fb8b8",
+          2,
+          "#b396b3",
+          3,
+          "#b8c08a",
+          4,
+          "#e8cf9a",
+          5,
+          "#d19a90",
+          6,
+          "#9ab4c8",
+          7,
+          "#c4a98f",
+          8,
+          "#a8bfa0",
+          9,
+          "#c99aa8",
+          10,
+          "#8fb3a6",
+          11,
+          "#bfb48a",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff55"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "police-departments",
+      "minzoom": 10,
+      "layout": {
+        "text-field": [
+          "get",
+          "Police_Dep"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

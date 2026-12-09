@@ -1,0 +1,53 @@
+{
+  "type": "Catalog",
+  "id": "urban-planning",
+  "stac_version": "1.1.0",
+  "title": "Urban Planning",
+  "description": "Catalog: urban-planning",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./county-boundary/collection.json",
+      "type": "application/json",
+      "title": "County Boundary"
+    },
+    {
+      "rel": "child",
+      "href": "./municipal-boundaries/collection.json",
+      "type": "application/json",
+      "title": "Municipal Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning/collection.json",
+      "type": "application/json",
+      "title": "Zoning in Unincorporated Areas"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.2.0/schema.json"
+  ],
+  "updated": "2026-12-09T12:35:24Z"
+}

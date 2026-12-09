@@ -1,0 +1,25 @@
+title: 'Municipal Boundaries'
+description: |
+  Municipal boundaries within St. Louis County, Missouri. Polygons tagged `UNINCORPORATED` are the parts of the county that belong to no municipality and are governed directly by the County.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/2273a9e78bae4b94a2a1e6bf67e375e1_10'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/2273a9e78bae4b94a2a1e6bf67e375e1_10'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/Maps/AGS_Jurisdictions/MapServer/10
+
+  Fetched through the county's ArcGIS Hub download API because the upstream service host (`maps.stlouisco.com`) returns HTTP 403 to automated clients. The Hub reprojects its exports, so this collection is in WGS84 (EPSG:4326) and the county's native State Plane coordinates are not recoverable through this route.
+
+  Derived from the published data: 126 polygons naming 87 distinct municipalities, plus 37 polygons tagged `UNINCORPORATED`. A municipality may appear as several polygons where its territory is not contiguous.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/2273a9e78bae4b94a2a1e6bf67e375e1/geojson?layers=10'
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

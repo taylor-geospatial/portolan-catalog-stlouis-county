@@ -1,0 +1,40 @@
+{
+  "version": 8,
+  "name": "Labels only",
+  "metadata": {
+    "description": "ZIP numbers with no fill and no outline, to annotate a map driven by a different collection.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../zip-codes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "zip-codes",
+      "minzoom": 9,
+      "layout": {
+        "text-field": [
+          "get",
+          "ZIPTEXT"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 13,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

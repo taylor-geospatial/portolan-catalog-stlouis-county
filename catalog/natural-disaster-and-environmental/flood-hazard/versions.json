@@ -1,0 +1,201 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.350090Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "1e2d40b343b7234e6396b55ebc54eda379247736d773b426e5f6873057c6cf49",
+          "size_bytes": 44460784,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796815145.5508397,
+          "mtime": 1796815145.5508397,
+          "feature_count": 4120,
+          "schema_fingerprint": "84b4e1f3932bf345"
+        }
+      },
+      "changes": [
+        "flood-hazard.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.651571Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "1e2d40b343b7234e6396b55ebc54eda379247736d773b426e5f6873057c6cf49",
+          "size_bytes": 44460784,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796815145.5508397,
+          "mtime": 1796815145.5508397,
+          "feature_count": 4120,
+          "schema_fingerprint": "84b4e1f3932bf345"
+        },
+        "README.md": {
+          "sha256": "84db84c19bc960219542a282c9e41e0a789704c9b29bce211524f69a2ab26c9e",
+          "size_bytes": 5022,
+          "href": "natural-disaster-and-environmental/flood-hazard/README.md",
+          "mtime": 1796815291.5101244
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:41.918945Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "1e2d40b343b7234e6396b55ebc54eda379247736d773b426e5f6873057c6cf49",
+          "size_bytes": 44460784,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796815145.5508397,
+          "mtime": 1796815145.5508397,
+          "feature_count": 4120,
+          "schema_fingerprint": "84b4e1f3932bf345"
+        },
+        "README.md": {
+          "sha256": "84db84c19bc960219542a282c9e41e0a789704c9b29bce211524f69a2ab26c9e",
+          "size_bytes": 5022,
+          "href": "natural-disaster-and-environmental/flood-hazard/README.md",
+          "mtime": 1796815291.5101244
+        },
+        "flood-hazard.pmtiles": {
+          "sha256": "ff7a292093a1f5441e734524ea43aeabb52734393880ac6e9fe4d36c33af3a53",
+          "size_bytes": 12092407,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.pmtiles",
+          "mtime": 1796815540.5227554
+        },
+        "flood-hazard.thumb.jpg": {
+          "sha256": "1e09e962c70c4d1411be62ebe4e0c569c659850acba7bced1833d4f9bb1861a3",
+          "size_bytes": 19219,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.thumb.jpg",
+          "mtime": 1796815541.9012458
+        }
+      },
+      "changes": [
+        "flood-hazard.pmtiles",
+        "flood-hazard.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: flood-hazard.pmtiles, flood-hazard.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:41.988006Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "2ea062cab108e1c7326574a0ab1c9cab151b35b7e16741abb9da05b076b57083",
+          "size_bytes": 33422525,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796816972.012484,
+          "mtime": 1796816972.012484,
+          "feature_count": 4120,
+          "schema_fingerprint": "30096f48119b7cef"
+        },
+        "README.md": {
+          "sha256": "4ae3f9573ce355880301f5fbbff9125ba31e348899028e39dcc1d366b06fa885",
+          "size_bytes": 5212,
+          "href": "natural-disaster-and-environmental/flood-hazard/README.md",
+          "mtime": 1796816803.9638271
+        },
+        "flood-hazard.pmtiles": {
+          "sha256": "ff7a292093a1f5441e734524ea43aeabb52734393880ac6e9fe4d36c33af3a53",
+          "size_bytes": 12092407,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.pmtiles",
+          "mtime": 1796815540.5227554
+        },
+        "flood-hazard.thumb.jpg": {
+          "sha256": "1e09e962c70c4d1411be62ebe4e0c569c659850acba7bced1833d4f9bb1861a3",
+          "size_bytes": 19219,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.thumb.jpg",
+          "mtime": 1796815541.9012458
+        }
+      },
+      "changes": [
+        "flood-hazard.parquet",
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.657242Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "2ea062cab108e1c7326574a0ab1c9cab151b35b7e16741abb9da05b076b57083",
+          "size_bytes": 33422525,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796816972.012484,
+          "mtime": 1796816972.012484,
+          "feature_count": 4120,
+          "schema_fingerprint": "30096f48119b7cef"
+        },
+        "README.md": {
+          "sha256": "a10dd1b5d2e48d33a946091c9e972370c8c8b51837011f0769930b8c0578486c",
+          "size_bytes": 6460,
+          "href": "natural-disaster-and-environmental/flood-hazard/README.md",
+          "mtime": 1796817614.346838
+        },
+        "flood-hazard.pmtiles": {
+          "sha256": "ff7a292093a1f5441e734524ea43aeabb52734393880ac6e9fe4d36c33af3a53",
+          "size_bytes": 12092407,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.pmtiles",
+          "mtime": 1796815540.5227554
+        },
+        "flood-hazard.thumb.jpg": {
+          "sha256": "1e09e962c70c4d1411be62ebe4e0c569c659850acba7bced1833d4f9bb1861a3",
+          "size_bytes": 19219,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.thumb.jpg",
+          "mtime": 1796815541.9012458
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.325255Z",
+      "breaking": false,
+      "assets": {
+        "flood-hazard.parquet": {
+          "sha256": "2ea062cab108e1c7326574a0ab1c9cab151b35b7e16741abb9da05b076b57083",
+          "size_bytes": 33422525,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.parquet",
+          "source_mtime": 1796819719.736486,
+          "mtime": 1796819719.736486,
+          "feature_count": 4120,
+          "schema_fingerprint": "30096f48119b7cef"
+        },
+        "README.md": {
+          "sha256": "88bf6705fcf90c7e3e7125017e36b0afded556026f66415aeefeae26838be562",
+          "size_bytes": 6984,
+          "href": "natural-disaster-and-environmental/flood-hazard/README.md",
+          "mtime": 1796818179.7979796
+        },
+        "flood-hazard.pmtiles": {
+          "sha256": "ff7a292093a1f5441e734524ea43aeabb52734393880ac6e9fe4d36c33af3a53",
+          "size_bytes": 12092407,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.pmtiles",
+          "mtime": 1796815540.5227554
+        },
+        "flood-hazard.thumb.jpg": {
+          "sha256": "1e09e962c70c4d1411be62ebe4e0c569c659850acba7bced1833d4f9bb1861a3",
+          "size_bytes": 19219,
+          "href": "natural-disaster-and-environmental/flood-hazard/flood-hazard.thumb.jpg",
+          "mtime": 1796815541.9012458
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

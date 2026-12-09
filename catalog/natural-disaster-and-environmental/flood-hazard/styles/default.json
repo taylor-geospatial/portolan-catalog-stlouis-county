@@ -1,0 +1,74 @@
+{
+  "version": 8,
+  "name": "Flood zone class",
+  "metadata": {
+    "description": "FEMA flood zones as adopted on the county's Flood Insurance Rate Map: the regulatory floodway (59 polygons), Special Flood Hazard Areas with a 1% annual chance of flooding (AE 1,909, AH 140, A 40, AO 2), and areas of 0.2% annual chance (1,970). Zone letters are FEMA's; see the [FEMA flood zone glossary](https://www.fema.gov/glossary/flood-zones)."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../flood-hazard.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "flood-hazard-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "flood-hazard",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONE_CLASS"
+          ],
+          "FLOODWAY",
+          "#7a1f1f",
+          "AE",
+          "#2f6b8f",
+          "AH",
+          "#4f8fa8",
+          "A",
+          "#6fa8bf",
+          "AO",
+          "#8fc0cf",
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+          "#cfe0e8",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "flood-hazard",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "ZONE_CLASS"
+          ],
+          "FLOODWAY",
+          "#7a1f1f",
+          "AE",
+          "#2f6b8f",
+          "AH",
+          "#4f8fa8",
+          "A",
+          "#6fa8bf",
+          "AO",
+          "#8fc0cf",
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+          "#cfe0e8",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff44"
+      }
+    }
+  ]
+}

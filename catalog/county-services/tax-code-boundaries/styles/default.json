@@ -1,0 +1,89 @@
+{
+  "version": 8,
+  "name": "Tax code area",
+  "metadata": {
+    "description": "The 126 tax code areas in St. Louis County, covering 88 distinct municipal codes. A tax code is the particular combination of taxing districts - school, fire, library, municipal - that applies to a property, so these boundaries are where a property's total levy changes.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tax-code-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "%",
+            [
+              "to-number",
+              [
+                "get",
+                "MUNICODE"
+              ]
+            ],
+            12
+          ],
+          0,
+          "#d9a67e",
+          1,
+          "#8fb8b8",
+          2,
+          "#b396b3",
+          3,
+          "#b8c08a",
+          4,
+          "#e8cf9a",
+          5,
+          "#d19a90",
+          6,
+          "#9ab4c8",
+          7,
+          "#c4a98f",
+          8,
+          "#a8bfa0",
+          9,
+          "#c99aa8",
+          10,
+          "#8fb3a6",
+          11,
+          "#bfb48a",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff66"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "minzoom": 11,
+      "layout": {
+        "text-field": [
+          "get",
+          "MUNICIPALITY"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

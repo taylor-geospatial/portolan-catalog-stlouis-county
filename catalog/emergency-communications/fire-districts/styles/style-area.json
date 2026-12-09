@@ -1,0 +1,68 @@
+{
+  "version": 8,
+  "name": "District area",
+  "metadata": {
+    "description": "Service area in square miles, quartile steps: under 0.67, to 3.9, to 9.22, and above, up to 62.6. The small dark-free areas are municipal departments covering one city; the large ones are rural-edge protection districts."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fire-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fire-districts-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "SQ_MILES"
+            ]
+          ],
+          "#f0e7d8",
+          0.67,
+          "#dcc7a4",
+          3.9,
+          "#c08a5a",
+          9.22,
+          "#8c5a2f"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fire-districts",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "SQ_MILES"
+            ]
+          ],
+          "#f0e7d8",
+          0.67,
+          "#dcc7a4",
+          3.9,
+          "#c08a5a",
+          9.22,
+          "#8c5a2f"
+        ],
+        "fill-opacity": 0.8,
+        "fill-outline-color": "#ffffff55"
+      }
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.9",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.430634Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "f2d874c776f1aca93db57567c39ba0d7d5692816e177e7d593137473f080dac5",
+          "size_bytes": 8186401,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796815144.3205853,
+          "mtime": 1796815144.3205853,
+          "feature_count": 2605,
+          "schema_fingerprint": "55c81ae6d152c8a2"
+        }
+      },
+      "changes": [
+        "zoning.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.724556Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "f2d874c776f1aca93db57567c39ba0d7d5692816e177e7d593137473f080dac5",
+          "size_bytes": 8186401,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796815144.3205853,
+          "mtime": 1796815144.3205853,
+          "feature_count": 2605,
+          "schema_fingerprint": "55c81ae6d152c8a2"
+        },
+        "README.md": {
+          "sha256": "9eea6ffa0089ff4deda8cce584e55529fb043385a23d8459088b2c2c45afcf29",
+          "size_bytes": 4808,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796815291.5426793
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:10.519230Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "f2d874c776f1aca93db57567c39ba0d7d5692816e177e7d593137473f080dac5",
+          "size_bytes": 8186401,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796815144.3205853,
+          "mtime": 1796815144.3205853,
+          "feature_count": 2605,
+          "schema_fingerprint": "55c81ae6d152c8a2"
+        },
+        "README.md": {
+          "sha256": "9eea6ffa0089ff4deda8cce584e55529fb043385a23d8459088b2c2c45afcf29",
+          "size_bytes": 4808,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796815291.5426793
+        },
+        "zoning.pmtiles": {
+          "sha256": "25ade58643cc8da94403df3e1088c74fb53ce66319b698471752e55f07644661",
+          "size_bytes": 3734968,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796815510.1435993
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "e79d16672022b566d47a9ecefc1226bbbf33b17f6e7e72299aaa01f1aadb6e87",
+          "size_bytes": 13478,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796815510.5118365
+        }
+      },
+      "changes": [
+        "zoning.pmtiles",
+        "zoning.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: zoning.pmtiles, zoning.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:45:16.491857Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "376d185bfd0adbc031c8211d0e2908166fdfd44b79d1e6e4c6c9db0de92b6501",
+          "size_bytes": 8394100,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796816714.6374247,
+          "mtime": 1796816714.6374247,
+          "feature_count": 2605,
+          "schema_fingerprint": "205785b9dc9c51ef"
+        },
+        "README.md": {
+          "sha256": "9eea6ffa0089ff4deda8cce584e55529fb043385a23d8459088b2c2c45afcf29",
+          "size_bytes": 4808,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796815291.5426793
+        },
+        "zoning.pmtiles": {
+          "sha256": "25ade58643cc8da94403df3e1088c74fb53ce66319b698471752e55f07644661",
+          "size_bytes": 3734968,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796815510.1435993
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "e79d16672022b566d47a9ecefc1226bbbf33b17f6e7e72299aaa01f1aadb6e87",
+          "size_bytes": 13478,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796815510.5118365
+        }
+      },
+      "changes": [
+        "zoning.parquet"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T11:45:24.714918Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "376d185bfd0adbc031c8211d0e2908166fdfd44b79d1e6e4c6c9db0de92b6501",
+          "size_bytes": 8394100,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796816714.6374247,
+          "mtime": 1796816714.6374247,
+          "feature_count": 2605,
+          "schema_fingerprint": "205785b9dc9c51ef"
+        },
+        "README.md": {
+          "sha256": "9eea6ffa0089ff4deda8cce584e55529fb043385a23d8459088b2c2c45afcf29",
+          "size_bytes": 4808,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796815291.5426793
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "zoning.pmtiles",
+        "zoning.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: zoning.pmtiles, zoning.thumb.jpg"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T11:48:12.097241Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "89d412ec11d9d5ba27a1e5c02d86589e52cd2bbe0bad73a556afc63b53a215fb",
+          "size_bytes": 8394982,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796816877.2552326,
+          "mtime": 1796816877.2552326,
+          "feature_count": 2605,
+          "schema_fingerprint": "205785b9dc9c51ef"
+        },
+        "README.md": {
+          "sha256": "3f2c169f9876f85c20e9a194a8f2b8682641a0012725873e7f2aa817b075d1ab",
+          "size_bytes": 5836,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796816803.9941971
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "zoning.parquet",
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "created": "2026-12-09T11:49:42.063328Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "9936be7ef561fdcbea23d5897bc488785857aae8826cf25e6a1bbd7e42330a92",
+          "size_bytes": 5869649,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796816970.4121757,
+          "mtime": 1796816970.4121757,
+          "feature_count": 2605,
+          "schema_fingerprint": "cdd54e59fa5c6bb0"
+        },
+        "README.md": {
+          "sha256": "3f2c169f9876f85c20e9a194a8f2b8682641a0012725873e7f2aa817b075d1ab",
+          "size_bytes": 5836,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796816803.9941971
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "zoning.parquet"
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "created": "2026-12-09T11:59:54.656376Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "9e4772ba7b95d8635d559fb87ee69543d26a1d13fbe5edd41d3037ae9022f946",
+          "size_bytes": 5823103,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796817452.8414335,
+          "mtime": 1796817452.8414335,
+          "feature_count": 2605,
+          "schema_fingerprint": "5d28f7c20940ea4d"
+        },
+        "README.md": {
+          "sha256": "3f2c169f9876f85c20e9a194a8f2b8682641a0012725873e7f2aa817b075d1ab",
+          "size_bytes": 5836,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796816803.9941971
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "zoning.parquet"
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "created": "2026-12-09T12:00:45.727524Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "9e4772ba7b95d8635d559fb87ee69543d26a1d13fbe5edd41d3037ae9022f946",
+          "size_bytes": 5823103,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796817452.8414335,
+          "mtime": 1796817452.8414335,
+          "feature_count": 2605,
+          "schema_fingerprint": "5d28f7c20940ea4d"
+        },
+        "README.md": {
+          "sha256": "cb24e38e5c3821d23e2cda938634c828487f1a392febc2fec57e23551d4dbb0e",
+          "size_bytes": 6530,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796817614.3806956
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.9",
+      "created": "2026-12-09T12:35:24.397339Z",
+      "breaking": false,
+      "assets": {
+        "zoning.parquet": {
+          "sha256": "9e4772ba7b95d8635d559fb87ee69543d26a1d13fbe5edd41d3037ae9022f946",
+          "size_bytes": 5823103,
+          "href": "urban-planning/zoning/zoning.parquet",
+          "source_mtime": 1796819717.980702,
+          "mtime": 1796819717.980702,
+          "feature_count": 2605,
+          "schema_fingerprint": "5d28f7c20940ea4d"
+        },
+        "README.md": {
+          "sha256": "769c3e255a557ad45933b761e9e47d7a2f49dbf3e78829615082aff4fdd643d8",
+          "size_bytes": 6835,
+          "href": "urban-planning/zoning/README.md",
+          "mtime": 1796818179.803536
+        },
+        "zoning.pmtiles": {
+          "sha256": "bfb6a867206383e98be7b57533058933bd7f1820caf187f56b9a32384f51971a",
+          "size_bytes": 5278963,
+          "href": "urban-planning/zoning/zoning.pmtiles",
+          "mtime": 1796816724.3846164
+        },
+        "zoning.thumb.jpg": {
+          "sha256": "4d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+          "size_bytes": 11313,
+          "href": "urban-planning/zoning/zoning.thumb.jpg",
+          "mtime": 1796816724.7089925
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+title: 'Street Centerlines'
+description: |
+  Street centerlines with address ranges within St. Louis County and St. Louis City, Missouri. The County maintains this file for the whole metropolitan core, so it reaches beyond the county line - see `COUNTYLEFT` and `COUNTYRIGHT`.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/7bdfd2d7880c4a52b765cc1e7192cee8_1'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/7bdfd2d7880c4a52b765cc1e7192cee8_1'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/Maps/StreetsCenterlines/MapServer/1
+
+  Fetched through the county's ArcGIS Hub download API because the upstream service host (`maps.stlouisco.com`) returns HTTP 403 to automated clients. The Hub reprojects its exports, so this collection is in WGS84 (EPSG:4326) and the county's native State Plane coordinates are not recoverable through this route.
+
+  The county maintains this centerline file for the wider metropolitan core, not just the county. Derived from the published data: 65,415 segments have `COUNTYLEFT = 'SAINT LOUIS COUNTY'`, 15,484 have `'SAINT LOUIS CITY'`, and the remainder fall in Jefferson, Franklin, St. Charles and Madison counties. The city segments overlap the companion City of St. Louis catalog's own `streets` collection; this is the one intentional overlap between the two catalogs. Filter on `COUNTYLEFT` to get county-only geometry.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/7bdfd2d7880c4a52b765cc1e7192cee8/geojson?layers=1'
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

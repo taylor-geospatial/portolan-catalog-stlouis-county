@@ -1,0 +1,106 @@
+{
+  "version": 8,
+  "name": "Precinct",
+  "metadata": {
+    "description": "The eight patrol precincts of the St. Louis County Police Department, named and coloured. Note that the precinct name lives in the county's `Population` column and the precinct number in `Precinct` - the two are swapped upstream. The county's own item description dates these boundaries to June 2017."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../patrol-areas.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "patrol-areas-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "patrol-areas",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Population"
+          ],
+          "North County Precinct",
+          "#8c4a2f",
+          "Central County Precinct",
+          "#2f6b6b",
+          "Affton Southwest Precinct",
+          "#6b3d6b",
+          "South County Precinct",
+          "#6b7a2f",
+          "Fenton Precinct",
+          "#c98b1b",
+          "Wildwood Precinct",
+          "#a63d2f",
+          "West County Precinct",
+          "#3f6f8f",
+          "Jennings Precinct",
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "patrol-areas",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Population"
+          ],
+          "North County Precinct",
+          "#8c4a2f",
+          "Central County Precinct",
+          "#2f6b6b",
+          "Affton Southwest Precinct",
+          "#6b3d6b",
+          "South County Precinct",
+          "#6b7a2f",
+          "Fenton Precinct",
+          "#c98b1b",
+          "Wildwood Precinct",
+          "#a63d2f",
+          "West County Precinct",
+          "#3f6f8f",
+          "Jennings Precinct",
+          "#4a5568",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.6,
+        "fill-outline-color": "#ffffff66"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "patrol-areas",
+      "minzoom": 9,
+      "layout": {
+        "text-field": [
+          "get",
+          "Population"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 12,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

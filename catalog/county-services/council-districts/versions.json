@@ -1,0 +1,201 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.291303Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "f2d9e237122f0ba2c578b0c67d54b67ad5686f61f5dcebc0ad8824f9c109b0ad",
+          "size_bytes": 139477,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796815144.6851587,
+          "mtime": 1796815144.6851587,
+          "feature_count": 7,
+          "schema_fingerprint": "1f201685240d1005"
+        }
+      },
+      "changes": [
+        "council-districts.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.596896Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "1129f609a5eaf39e1b645d8d5d7a4401ff6362ab5112eda2403e7a3b098de9b5",
+          "size_bytes": 124948,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796815461.8409424,
+          "mtime": 1796815461.8409424,
+          "feature_count": 7,
+          "schema_fingerprint": "cd2e17d87a8c770a"
+        },
+        "README.md": {
+          "sha256": "add62f0cd8721329f67d0cd1cafb026ad2591bca1e2a0225ef19071646e99abd",
+          "size_bytes": 3822,
+          "href": "county-services/council-districts/README.md",
+          "mtime": 1796815291.4865608
+        }
+      },
+      "changes": [
+        "council-districts.parquet",
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:24:59.321508Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "1129f609a5eaf39e1b645d8d5d7a4401ff6362ab5112eda2403e7a3b098de9b5",
+          "size_bytes": 124948,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796815461.8409424,
+          "mtime": 1796815461.8409424,
+          "feature_count": 7,
+          "schema_fingerprint": "cd2e17d87a8c770a"
+        },
+        "README.md": {
+          "sha256": "add62f0cd8721329f67d0cd1cafb026ad2591bca1e2a0225ef19071646e99abd",
+          "size_bytes": 3822,
+          "href": "county-services/council-districts/README.md",
+          "mtime": 1796815291.4865608
+        },
+        "council-districts.pmtiles": {
+          "sha256": "1020caeb54b097f599fc048062da3c7eb9d44145c824682dc3b07950c193edb9",
+          "size_bytes": 54998,
+          "href": "county-services/council-districts/council-districts.pmtiles",
+          "mtime": 1796815498.4753332
+        },
+        "council-districts.thumb.jpg": {
+          "sha256": "1a7ffde568609702643602492d64175ed9bb8cd61daa301300695560a7da169c",
+          "size_bytes": 9142,
+          "href": "county-services/council-districts/council-districts.thumb.jpg",
+          "mtime": 1796815499.3178809
+        }
+      },
+      "changes": [
+        "council-districts.pmtiles",
+        "council-districts.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: council-districts.pmtiles, council-districts.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:41.927348Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "1129f609a5eaf39e1b645d8d5d7a4401ff6362ab5112eda2403e7a3b098de9b5",
+          "size_bytes": 124948,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796816877.6027212,
+          "mtime": 1796816877.6027212,
+          "feature_count": 7,
+          "schema_fingerprint": "cd2e17d87a8c770a"
+        },
+        "README.md": {
+          "sha256": "c69333268e0fdb101fe139ae402a78b89099b9d643e808df2d3c6f7aa507b015",
+          "size_bytes": 4033,
+          "href": "county-services/council-districts/README.md",
+          "mtime": 1796816803.9415574
+        },
+        "council-districts.pmtiles": {
+          "sha256": "1020caeb54b097f599fc048062da3c7eb9d44145c824682dc3b07950c193edb9",
+          "size_bytes": 54998,
+          "href": "county-services/council-districts/council-districts.pmtiles",
+          "mtime": 1796815498.4753332
+        },
+        "council-districts.thumb.jpg": {
+          "sha256": "1a7ffde568609702643602492d64175ed9bb8cd61daa301300695560a7da169c",
+          "size_bytes": 9142,
+          "href": "county-services/council-districts/council-districts.thumb.jpg",
+          "mtime": 1796815499.3178809
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.604326Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "1129f609a5eaf39e1b645d8d5d7a4401ff6362ab5112eda2403e7a3b098de9b5",
+          "size_bytes": 124948,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796816877.6027212,
+          "mtime": 1796816877.6027212,
+          "feature_count": 7,
+          "schema_fingerprint": "cd2e17d87a8c770a"
+        },
+        "README.md": {
+          "sha256": "0b4a5ac691ba7f145832d733293316f1fee5434c4edd9db46b9d2a32eedbb78e",
+          "size_bytes": 4757,
+          "href": "county-services/council-districts/README.md",
+          "mtime": 1796817614.32398
+        },
+        "council-districts.pmtiles": {
+          "sha256": "1020caeb54b097f599fc048062da3c7eb9d44145c824682dc3b07950c193edb9",
+          "size_bytes": 54998,
+          "href": "county-services/council-districts/council-districts.pmtiles",
+          "mtime": 1796815498.4753332
+        },
+        "council-districts.thumb.jpg": {
+          "sha256": "1a7ffde568609702643602492d64175ed9bb8cd61daa301300695560a7da169c",
+          "size_bytes": 9142,
+          "href": "county-services/council-districts/council-districts.thumb.jpg",
+          "mtime": 1796815499.3178809
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.273946Z",
+      "breaking": false,
+      "assets": {
+        "council-districts.parquet": {
+          "sha256": "1129f609a5eaf39e1b645d8d5d7a4401ff6362ab5112eda2403e7a3b098de9b5",
+          "size_bytes": 124948,
+          "href": "county-services/council-districts/council-districts.parquet",
+          "source_mtime": 1796819718.308508,
+          "mtime": 1796819718.308508,
+          "feature_count": 7,
+          "schema_fingerprint": "cd2e17d87a8c770a"
+        },
+        "README.md": {
+          "sha256": "c50ae0271f05e7c39007b60b3769ad70c7c14f2c5a6ed65aa4b955657b496a3f",
+          "size_bytes": 5220,
+          "href": "county-services/council-districts/README.md",
+          "mtime": 1796818179.794793
+        },
+        "council-districts.pmtiles": {
+          "sha256": "1020caeb54b097f599fc048062da3c7eb9d44145c824682dc3b07950c193edb9",
+          "size_bytes": 54998,
+          "href": "county-services/council-districts/council-districts.pmtiles",
+          "mtime": 1796815498.4753332
+        },
+        "council-districts.thumb.jpg": {
+          "sha256": "1a7ffde568609702643602492d64175ed9bb8cd61daa301300695560a7da169c",
+          "size_bytes": 9142,
+          "href": "county-services/council-districts/council-districts.thumb.jpg",
+          "mtime": 1796815499.3178809
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+title: "St. Louis County Open Data (Cloud-Native Mirror)"
+description: |
+  Cloud-native mirror of 13 datasets from the
+  [St. Louis County Geospatial Data Center](https://gis.stlouiscountymo.gov/),
+  the county's ArcGIS Hub open data site: about 90,000 features as
+  GeoParquet and PMTiles with STAC metadata, organized into seven topic
+  catalogs using the county's own topic names.
+
+  St. Louis County and the City of St. Louis are separate jurisdictions —
+  the city is an independent city and is not part of the county. This
+  catalog covers the **county** and the 87 municipalities its boundary
+  file names. Its companion,
+  [City of St. Louis Open Data](https://source.coop/tge-labs/st-louis-open-data-mirror),
+  covers the **city**. No collection appears in both, with one deliberate
+  exception: the county's street centerline file is maintained for the whole
+  metropolitan core and includes about 15,000 city segments. See
+  [AGENTS.md](AGENTS.md) for how to query across the two catalogs.
+
+  Query any file directly with DuckDB — no download needed. Not an official
+  St. Louis County service.
+contact:
+  name: "Chris Holmes"
+  email: "cholmes@9eo.org"
+license: "other"
+license_url: "https://gis.stlouiscountymo.gov/"
+attribution: "St. Louis County GIS Service Center"
+source_url: "https://gis.stlouiscountymo.gov/"
+keywords: [st-louis-county, missouri, open-data, county-government, zoning,
+           boundaries, flood, emergency-services, cloud-native, geoparquet,
+           stac, pmtiles]
+providers:
+  - name: "St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: "https://gis.stlouiscountymo.gov/"
+  - name: "TGE Labs"
+    roles: ["host"]
+    url: "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county"
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center, an ArcGIS Hub
+  site. Every record in this catalog was located through the county's
+  [DCAT-US feed](https://gis.stlouiscountymo.gov/api/feed/dcat-us/1.1.json),
+  which listed 61 entries on 2026-12-09.
+
+  The county serves its data from two hosts, and they were handled
+  differently:
+
+  - `services2.arcgis.com` hosts six of these layers as ArcGIS Online
+    feature services. Those were queried directly with `outSR=102696`, so
+    they keep the county's native CRS (`ESRI:102696`, NAD83 / Missouri
+    East, US survey feet).
+  - `maps.stlouisco.com` hosts the rest. That host sits behind a bot
+    challenge that returns HTTP 403 to every automated client, so those
+    layers were fetched through the county's own ArcGIS Hub download API on
+    `gis.stlouiscountymo.gov`, which is the publisher's designated
+    open-data distribution channel and is not challenged. The Hub
+    reprojects its exports to WGS84, so for those collections the native
+    State Plane coordinates are not recoverable through this route. Each
+    affected collection says so in its own notes.
+
+  Of the 61 feed entries, 13 became collections. Dropped: eleven entries
+  that are generalized scale-tier copies of one street centerline file
+  (`Streets 1.2K` through `Streets 350K`), which one properly tiled layer
+  replaces; about twenty entries that are web applications rather than data
+  layers (Property Lookup, Crime Map, Trail Finder, Lead Program Viewer and
+  similar); and duplicate items where the county publishes the same layer
+  twice. The county's historic aerial imagery is deliberately excluded: the
+  county states that "due to restrictions on access and usage rights, these
+  aerial images cannot be shared with outside individuals or
+  organizations."
+
+  Source formats (ArcGIS feature services, Hub GeoJSON exports) converted
+  to GeoParquet with a covering bbox and bbox row ordering, and to PMTiles
+  for rendering. Esri's cached shape-area and shape-length columns and the
+  internal edit-tracking user columns were dropped; `last_edited_date` was
+  kept.
+
+  The county publishes no open data license. It attaches a disclaimer to
+  these datasets rather than a license grant, so the license is recorded as
+  `other` and the disclaimer is reproduced per collection.
+known_issues: |
+  The county's DCAT feed gives every sublayer of its `AGS_Zoning` service
+  the same description, "Zoning District Boundaries in Unincorporated St.
+  Louis County". That wording is correct only for the zoning sublayer; it is
+  wrong for the flood sublayers and the FIRM panel index that share the
+  service. Descriptions for the flood collection were written from FEMA's
+  own definitions instead of copied from the feed.
+
+  The county publishes no code list for its zoning district codes. The
+  district names in this catalog come from a third-party reproduction of the
+  county ordinance (see the zoning collection's notes), not from a county
+  source.

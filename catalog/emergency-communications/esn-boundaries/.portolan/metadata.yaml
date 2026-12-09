@@ -1,0 +1,27 @@
+title: 'Emergency Service Number (ESN) Boundaries'
+description: |
+  Emergency Service Number boundaries within St. Louis County, Missouri. Each polygon records which municipality, police agency, fire district, EMS provider and PSAP (public safety answering point) serve it, so a 911 call from that area routes correctly.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/ccf15b92ade24e72b8dbdc249e053471_1'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County Emergency Communications"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/ccf15b92ade24e72b8dbdc249e053471_1'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/EmergencyCommunications/Emergency_Communications_Public/FeatureServer/1
+
+  Fetched as the county's ArcGIS Hub shapefile export, because its GeoJSON export of this layer is defective (see below). The shapefile was reprojected to WGS84 (EPSG:4326) for consistency with the rest of this catalog; the county's native CRS is ESRI:102696 (NAD83 / Missouri East, US survey feet).
+
+  An Emergency Service Number identifies a combination of responding agencies, so a 911 call can be routed. The county populates `MUNICIPALITY`, `POLICE`, `FIRE`, `EMS`, `PSAP`, `FIREDISPATCH` and `EMSDISPATCH` per polygon, which makes this one of the richest layers in the catalog for styling: 151 polygons, one per distinct ESN, naming 13 dispatch centres. `PRECINCT` is present in the schema but null on every row; it is kept so the schema matches the source, and no style uses it.
+  UPSTREAM DEFECT: neither of the county's two exports of this layer is complete, and they fail in different ways. The GeoJSON export returns 1,359 rows, of which only 151 are intact; the other 1,208 have every attribute stripped to null and coordinates near longitude 7, latitude 9 - the Gulf of Guinea - while declaring WGS84. The shapefile export returns 1,208 rows with correct State Plane coordinates and correct attributes on the same row, but 1,057 of them carry no geometry: 906 are attribute-only records and 151 are empty shells. The two exports agree on how much of this layer is actually mappable, which is 151 polygons, so this collection is built from the shapefile export filtered to the records that have a geometry. The attribute-only records are not included; a consumer who needs them should go to the source.
+  The agency name columns carry stray whitespace upstream. Derived against this collection's 151 rows: `PSAP` has 14 distinct raw values but 13 real agencies, because one `FLORISSANT PD` carries a trailing carriage return and newline. `POLICE` collapses from 54 to 53 and `EMS` from 35 to 34 the same way; `FIRE` is already clean at 42. The derived `PSAP_CLEAN`, `POLICE_CLEAN`, `FIRE_CLEAN` and `EMS_CLEAN` columns trim and collapse that whitespace; the originals are kept unchanged alongside them. Styles use the derived columns.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/ccf15b92ade24e72b8dbdc249e053471/shapefile?layers=1' -o layer.zip
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

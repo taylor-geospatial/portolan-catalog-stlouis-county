@@ -1,0 +1,100 @@
+{
+  "version": 8,
+  "name": "Highway class",
+  "metadata": {
+    "description": "The county's `HWYCLASS` road classification: arterial (ARS, 4,260), collector (CRS 9,322 and CRS2 1,722), park (PKS 201), private (PVT 196), incorporated (INC 124), public (PUB 30), vacated (VAC 21) and parking (PRK 19). The county leaves this field empty on 65,466 of 81,361 segments - those render pale, and that gap is the layer's, not this mirror's."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../streets.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "streets-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "HWYCLASS"
+          ],
+          "ARS",
+          "#8c2f2f",
+          "CRS",
+          "#c26a2f",
+          "CRS2",
+          "#d99a5c",
+          "PKS",
+          "#5f8f5f",
+          "PUB",
+          "#2f6b6b",
+          "PVT",
+          "#6b3d6b",
+          "INC",
+          "#4a5568",
+          "VAC",
+          "#9aa3a8",
+          "PRK",
+          "#6b7a2f",
+          "#cfc7ba"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "HWYCLASS"
+          ],
+          "ARS",
+          "#8c2f2f",
+          "CRS",
+          "#c26a2f",
+          "CRS2",
+          "#d99a5c",
+          "PKS",
+          "#5f8f5f",
+          "PUB",
+          "#2f6b6b",
+          "PVT",
+          "#6b3d6b",
+          "INC",
+          "#4a5568",
+          "VAC",
+          "#9aa3a8",
+          "PRK",
+          "#6b7a2f",
+          "#cfc7ba"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.4,
+          12,
+          1.1,
+          16,
+          2.6
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

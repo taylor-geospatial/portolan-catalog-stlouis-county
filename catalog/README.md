@@ -1,0 +1,99 @@
+# St. Louis County Open Data (Cloud-Native Mirror)
+
+![st-louis-county](https://img.shields.io/badge/st--louis--county-blue) ![missouri](https://img.shields.io/badge/missouri-blue) ![open-data](https://img.shields.io/badge/open--data-blue) ![county-government](https://img.shields.io/badge/county--government-blue) ![zoning](https://img.shields.io/badge/zoning-blue) ![boundaries](https://img.shields.io/badge/boundaries-blue) ![flood](https://img.shields.io/badge/flood-blue) ![emergency-services](https://img.shields.io/badge/emergency--services-blue) ![cloud-native](https://img.shields.io/badge/cloud--native-blue) ![geoparquet](https://img.shields.io/badge/geoparquet-blue) ![stac](https://img.shields.io/badge/stac-blue) ![pmtiles](https://img.shields.io/badge/pmtiles-blue)
+
+Cloud-native mirror of 13 datasets from the
+[St. Louis County Geospatial Data Center](https://gis.stlouiscountymo.gov/),
+the county's ArcGIS Hub open data site: about 90,000 features as
+GeoParquet and PMTiles with STAC metadata, organized into seven topic
+catalogs using the county's own topic names.
+
+St. Louis County and the City of St. Louis are separate jurisdictions —
+the city is an independent city and is not part of the county. This
+catalog covers the **county** and the 87 municipalities its boundary
+file names. Its companion,
+[City of St. Louis Open Data](https://source.coop/tge-labs/st-louis-open-data-mirror),
+covers the **city**. No collection appears in both, with one deliberate
+exception: the county's street centerline file is maintained for the whole
+metropolitan core and includes about 15,000 city segments. See
+[AGENTS.md](AGENTS.md) for how to query across the two catalogs.
+
+Query any file directly with DuckDB — no download needed. Not an official
+St. Louis County service.
+
+*Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
+
+## Collections
+
+- [County Services](county-services/README.md) — 3 collections
+- [Emergency Communications](emergency-communications/README.md) — 2 collections
+- [Natural Disaster And Environmental](natural-disaster-and-environmental/README.md) — 1 collection
+- [Parks](parks/README.md) — 1 collection
+- [Police](police/README.md) — 2 collections
+- [Transportation](transportation/README.md) — 1 collection
+- [Urban Planning](urban-planning/README.md) — 3 collections
+
+## Source
+
+[https://gis.stlouiscountymo.gov/](https://gis.stlouiscountymo.gov/)
+
+## Processing Notes
+
+Mirrored from the St. Louis County Geospatial Data Center, an ArcGIS Hub
+site. Every record in this catalog was located through the county's
+[DCAT-US feed](https://gis.stlouiscountymo.gov/api/feed/dcat-us/1.1.json),
+which listed 61 entries on 2026-12-09.
+
+The county serves its data from two hosts, and they were handled
+differently:
+
+- `services2.arcgis.com` hosts six of these layers as ArcGIS Online
+  feature services. Those were queried directly with `outSR=102696`, so
+  they keep the county's native CRS (`ESRI:102696`, NAD83 / Missouri
+  East, US survey feet).
+- `maps.stlouisco.com` hosts the rest. That host sits behind a bot
+  challenge that returns HTTP 403 to every automated client, so those
+  layers were fetched through the county's own ArcGIS Hub download API on
+  `gis.stlouiscountymo.gov`, which is the publisher's designated
+  open-data distribution channel and is not challenged. The Hub
+  reprojects its exports to WGS84, so for those collections the native
+  State Plane coordinates are not recoverable through this route. Each
+  affected collection says so in its own notes.
+
+Of the 61 feed entries, 13 became collections. Dropped: eleven entries
+that are generalized scale-tier copies of one street centerline file
+(`Streets 1.2K` through `Streets 350K`), which one properly tiled layer
+replaces; about twenty entries that are web applications rather than data
+layers (Property Lookup, Crime Map, Trail Finder, Lead Program Viewer and
+similar); and duplicate items where the county publishes the same layer
+twice. The county's historic aerial imagery is deliberately excluded: the
+county states that "due to restrictions on access and usage rights, these
+aerial images cannot be shared with outside individuals or
+organizations."
+
+Source formats (ArcGIS feature services, Hub GeoJSON exports) converted
+to GeoParquet with a covering bbox and bbox row ordering, and to PMTiles
+for rendering. Esri's cached shape-area and shape-length columns and the
+internal edit-tracking user columns were dropped; `last_edited_date` was
+kept.
+
+The county publishes no open data license. It attaches a disclaimer to
+these datasets rather than a license grant, so the license is recorded as
+`other` and the disclaimer is reproduced per collection.
+
+
+## Attribution
+
+St. Louis County GIS Service Center
+
+## License
+
+[other](https://gis.stlouiscountymo.gov/)
+
+## Contact
+
+Chris Holmes <cholmes@9eo.org>
+
+---
+
+*Generated by [Portolan](https://github.com/portolan-sdi/portolan-cli) from STAC metadata and .portolan/metadata.yaml*

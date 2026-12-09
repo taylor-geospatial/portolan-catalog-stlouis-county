@@ -1,0 +1,88 @@
+{
+  "version": 8,
+  "name": "Jurisdiction",
+  "metadata": {
+    "description": "Which jurisdiction each centreline falls in, from `COUNTYLEFT`. The county maintains this file for the wider metropolitan core, so it is not county-only: 65,415 segments are in St. Louis County, 15,484 in St. Louis City, and 462 reach into Jefferson, Franklin, St. Charles and Madison counties. The city segments are the one intentional overlap with the companion City of St. Louis catalog."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../streets.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "streets-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "COUNTYLEFT"
+          ],
+          "SAINT LOUIS COUNTY",
+          "#8c4a2f",
+          "SAINT LOUIS CITY",
+          "#6b3d6b",
+          "JEFFERSON COUNTY",
+          "#2f6b6b",
+          "FRANKLIN COUNTY",
+          "#6b7a2f",
+          "SAINT CHARLES COUNTY",
+          "#c98b1b",
+          "MADISON COUNTY",
+          "#a63d2f",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "COUNTYLEFT"
+          ],
+          "SAINT LOUIS COUNTY",
+          "#8c4a2f",
+          "SAINT LOUIS CITY",
+          "#6b3d6b",
+          "JEFFERSON COUNTY",
+          "#2f6b6b",
+          "FRANKLIN COUNTY",
+          "#6b7a2f",
+          "SAINT CHARLES COUNTY",
+          "#c98b1b",
+          "MADISON COUNTY",
+          "#a63d2f",
+          "#9aa3a8"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.4,
+          12,
+          1.0,
+          16,
+          2.4
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

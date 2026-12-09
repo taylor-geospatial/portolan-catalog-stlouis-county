@@ -1,0 +1,62 @@
+{
+  "version": 8,
+  "name": "Publishes incident data",
+  "metadata": {
+    "description": "The county's own `Access_to_data` note on whether each agency's incident data is available: 77 yes, 23 no, and 3 from 2025 onward. A map of where the county's crime statistics actually come from, and where they are silent."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../police-departments.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "police-departments-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "police-departments",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Access_to_data"
+          ],
+          "Yes",
+          "#4f7f4f",
+          "No",
+          "#8c2f2f",
+          "2025 - present",
+          "#c98b1b",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "police-departments",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "Access_to_data"
+          ],
+          "Yes",
+          "#4f7f4f",
+          "No",
+          "#8c2f2f",
+          "2025 - present",
+          "#c98b1b",
+          "#9aa3a8"
+        ],
+        "fill-opacity": 0.7,
+        "fill-outline-color": "#ffffff55"
+      }
+    }
+  ]
+}

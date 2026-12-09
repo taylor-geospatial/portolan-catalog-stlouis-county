@@ -1,0 +1,91 @@
+{
+  "type": "Catalog",
+  "id": "st-louis-county-open-data-mirror",
+  "stac_version": "1.1.0",
+  "description": "Cloud-native mirror of 13 datasets from the\n[St. Louis County Geospatial Data Center](https://gis.stlouiscountymo.gov/),\nthe county's ArcGIS Hub open data site: about 90,000 features as\nGeoParquet and PMTiles with STAC metadata, organized into seven topic\ncatalogs using the county's own topic names.\n\nSt. Louis County and the City of St. Louis are separate jurisdictions \u2014\nthe city is an independent city and is not part of the county. This\ncatalog covers the **county** and the 87 municipalities its boundary\nfile names. Its companion,\n[City of St. Louis Open Data](https://source.coop/tge-labs/st-louis-open-data-mirror),\ncovers the **city**. No collection appears in both, with one deliberate\nexception: the county's street centerline file is maintained for the whole\nmetropolitan core and includes about 15,000 city segments. See\n[AGENTS.md](AGENTS.md) for how to query across the two catalogs.\n\nQuery any file directly with DuckDB \u2014 no download needed. Not an official\nSt. Louis County service.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "St. Louis County Open Data (Cloud-Native Mirror)"
+    },
+    {
+      "rel": "child",
+      "href": "./county-services/catalog.json",
+      "type": "application/json",
+      "title": "County Services"
+    },
+    {
+      "rel": "child",
+      "href": "./emergency-communications/catalog.json",
+      "type": "application/json",
+      "title": "Emergency Communications"
+    },
+    {
+      "rel": "child",
+      "href": "./natural-disaster-and-environmental/catalog.json",
+      "type": "application/json",
+      "title": "Natural Disaster And Environmental"
+    },
+    {
+      "rel": "child",
+      "href": "./parks/catalog.json",
+      "type": "application/json",
+      "title": "Parks"
+    },
+    {
+      "rel": "child",
+      "href": "./police/catalog.json",
+      "type": "application/json",
+      "title": "Police"
+    },
+    {
+      "rel": "child",
+      "href": "./transportation/catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "child",
+      "href": "./urban-planning/catalog.json",
+      "type": "application/json",
+      "title": "Urban Planning"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "related",
+      "href": "https://source.coop/tge-labs/st-louis-open-data-mirror",
+      "type": "text/html",
+      "title": "City of St. Louis Open Data (Cloud-Native Mirror) \u2014 the companion catalog for the independent city, which is not part of the county"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county",
+      "type": "text/html",
+      "title": "Source repository: the pipeline that builds this catalog"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county/issues",
+      "type": "text/html",
+      "title": "Report a problem with this mirror"
+    }
+  ],
+  "title": "St. Louis County Open Data (Cloud-Native Mirror)",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.2.0/schema.json"
+  ],
+  "updated": "2026-12-09T12:35:24Z"
+}

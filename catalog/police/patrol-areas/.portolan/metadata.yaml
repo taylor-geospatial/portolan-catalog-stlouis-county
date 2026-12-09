@@ -1,0 +1,25 @@
+title: 'County Police Patrol Areas'
+description: |
+  Patrol areas of the St. Louis County Police Department, by precinct.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/541e375cec124c1893d26fb66c70893f_0'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County Police Department"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/541e375cec124c1893d26fb66c70893f_0'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/SLCPD_Patrol_Areas/FeatureServer
+
+  Queried directly from the county's ArcGIS Online feature service with `outSR=102696`, so this collection keeps the county's native CRS (`ESRI:102696`, NAD83 / Missouri East, US survey feet).
+
+  The county's own item description records this layer as 'Current St. Louis County Patrol areas. Updated: June 27, 2017', so the boundaries may predate later precinct changes. The county also publishes a second, differently-named patrol-area item; this collection mirrors `SLCPD_Patrol_Areas`.
+
+  Fetch command:
+
+      curl -G 'https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/SLCPD_Patrol_Areas/FeatureServer/0/query' --data-urlencode 'where=1=1' --data-urlencode 'outFields=*' --data-urlencode 'outSR=102696' --data-urlencode 'f=json'
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

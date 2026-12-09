@@ -1,0 +1,38 @@
+{
+  "version": 8,
+  "name": "County outline",
+  "metadata": {
+    "description": "The outer boundary of St. Louis County as a single polygon, 523 square miles by the county's own `SQ_MI` field. Note what is missing from the middle of the metropolitan area: the City of St. Louis is an independent city and not part of the county, so it is not a hole in this polygon - it simply lies outside the county's eastern edge. This collection has one style because one polygon with one numeric attribute supports exactly one honest reading.",
+    "legend": "none"
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../county-boundary.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "county-boundary",
+      "paint": {
+        "fill-color": "#e8dcc8",
+        "fill-opacity": 0.35,
+        "fill-outline-color": "#ffffff00"
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "county-boundary",
+      "paint": {
+        "line-color": "#8c4a2f",
+        "line-width": 2.0,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

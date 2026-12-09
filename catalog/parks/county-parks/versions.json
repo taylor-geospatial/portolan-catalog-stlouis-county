@@ -1,0 +1,201 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.363278Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "422230d3f639eac2fc3bdcb4a885e7ea97734d3d665ae4cab12872e73d246fe4",
+          "size_bytes": 176598,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796815145.7155735,
+          "mtime": 1796815145.7155735,
+          "feature_count": 70,
+          "schema_fingerprint": "86c4b21363c81d6f"
+        }
+      },
+      "changes": [
+        "county-parks.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.662285Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "7ed948e9ca21b5521a2c33e78ef8c300851f284926af9440aae33595ed6d3b4b",
+          "size_bytes": 168640,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796815462.2243197,
+          "mtime": 1796815462.2243197,
+          "feature_count": 70,
+          "schema_fingerprint": "1efb2ed58ce91227"
+        },
+        "README.md": {
+          "sha256": "176b59d4a4e1ba4425404ace09d0402eeabd6b001879804831b0d63bcd57d651",
+          "size_bytes": 3878,
+          "href": "parks/county-parks/README.md",
+          "mtime": 1796815291.515024
+        }
+      },
+      "changes": [
+        "README.md",
+        "county-parks.parquet"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:42.857038Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "7ed948e9ca21b5521a2c33e78ef8c300851f284926af9440aae33595ed6d3b4b",
+          "size_bytes": 168640,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796815462.2243197,
+          "mtime": 1796815462.2243197,
+          "feature_count": 70,
+          "schema_fingerprint": "1efb2ed58ce91227"
+        },
+        "README.md": {
+          "sha256": "176b59d4a4e1ba4425404ace09d0402eeabd6b001879804831b0d63bcd57d651",
+          "size_bytes": 3878,
+          "href": "parks/county-parks/README.md",
+          "mtime": 1796815291.515024
+        },
+        "county-parks.pmtiles": {
+          "sha256": "70aeaf56afecbffee21947f5c946a6e4171522db7642855f9a87f12970693aac",
+          "size_bytes": 133155,
+          "href": "parks/county-parks/county-parks.pmtiles",
+          "mtime": 1796815542.778691
+        },
+        "county-parks.thumb.jpg": {
+          "sha256": "3970e1204e13498e2be54fe95b7ced6b64783c4c7e78c4fdc9a7a0d872cde555",
+          "size_bytes": 9446,
+          "href": "parks/county-parks/county-parks.thumb.jpg",
+          "mtime": 1796815542.8534422
+        }
+      },
+      "changes": [
+        "county-parks.pmtiles",
+        "county-parks.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: county-parks.pmtiles, county-parks.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:42.000436Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "7ed948e9ca21b5521a2c33e78ef8c300851f284926af9440aae33595ed6d3b4b",
+          "size_bytes": 168640,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796816878.3854918,
+          "mtime": 1796816878.3854918,
+          "feature_count": 70,
+          "schema_fingerprint": "1efb2ed58ce91227"
+        },
+        "README.md": {
+          "sha256": "0ac03a0e3c511216410dc18e9db0f9b636665355e3e719c54ec7e02f072283d8",
+          "size_bytes": 4080,
+          "href": "parks/county-parks/README.md",
+          "mtime": 1796816803.9682562
+        },
+        "county-parks.pmtiles": {
+          "sha256": "70aeaf56afecbffee21947f5c946a6e4171522db7642855f9a87f12970693aac",
+          "size_bytes": 133155,
+          "href": "parks/county-parks/county-parks.pmtiles",
+          "mtime": 1796815542.778691
+        },
+        "county-parks.thumb.jpg": {
+          "sha256": "3970e1204e13498e2be54fe95b7ced6b64783c4c7e78c4fdc9a7a0d872cde555",
+          "size_bytes": 9446,
+          "href": "parks/county-parks/county-parks.thumb.jpg",
+          "mtime": 1796815542.8534422
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.667039Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "7ed948e9ca21b5521a2c33e78ef8c300851f284926af9440aae33595ed6d3b4b",
+          "size_bytes": 168640,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796816878.3854918,
+          "mtime": 1796816878.3854918,
+          "feature_count": 70,
+          "schema_fingerprint": "1efb2ed58ce91227"
+        },
+        "README.md": {
+          "sha256": "59f8f422b101216bfe0f787b775b24628596b02208f7846ae7b0997ae6036f48",
+          "size_bytes": 5316,
+          "href": "parks/county-parks/README.md",
+          "mtime": 1796817614.3514202
+        },
+        "county-parks.pmtiles": {
+          "sha256": "70aeaf56afecbffee21947f5c946a6e4171522db7642855f9a87f12970693aac",
+          "size_bytes": 133155,
+          "href": "parks/county-parks/county-parks.pmtiles",
+          "mtime": 1796815542.778691
+        },
+        "county-parks.thumb.jpg": {
+          "sha256": "3970e1204e13498e2be54fe95b7ced6b64783c4c7e78c4fdc9a7a0d872cde555",
+          "size_bytes": 9446,
+          "href": "parks/county-parks/county-parks.thumb.jpg",
+          "mtime": 1796815542.8534422
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.335067Z",
+      "breaking": false,
+      "assets": {
+        "county-parks.parquet": {
+          "sha256": "7ed948e9ca21b5521a2c33e78ef8c300851f284926af9440aae33595ed6d3b4b",
+          "size_bytes": 168640,
+          "href": "parks/county-parks/county-parks.parquet",
+          "source_mtime": 1796819719.9138591,
+          "mtime": 1796819719.9138591,
+          "feature_count": 70,
+          "schema_fingerprint": "1efb2ed58ce91227"
+        },
+        "README.md": {
+          "sha256": "293042a264b3beface1690779b954eeee77ba25df668cf0f14555c1601f63299",
+          "size_bytes": 5811,
+          "href": "parks/county-parks/README.md",
+          "mtime": 1796818179.7983305
+        },
+        "county-parks.pmtiles": {
+          "sha256": "70aeaf56afecbffee21947f5c946a6e4171522db7642855f9a87f12970693aac",
+          "size_bytes": 133155,
+          "href": "parks/county-parks/county-parks.pmtiles",
+          "mtime": 1796815542.778691
+        },
+        "county-parks.thumb.jpg": {
+          "sha256": "3970e1204e13498e2be54fe95b7ced6b64783c4c7e78c4fdc9a7a0d872cde555",
+          "size_bytes": 9446,
+          "href": "parks/county-parks/county-parks.thumb.jpg",
+          "mtime": 1796815542.8534422
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

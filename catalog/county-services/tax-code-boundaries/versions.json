@@ -1,0 +1,200 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.301657Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796815144.8668902,
+          "mtime": 1796815144.8668902,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        }
+      },
+      "changes": [
+        "tax-code-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.607931Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796815144.8668902,
+          "mtime": 1796815144.8668902,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        },
+        "README.md": {
+          "sha256": "69834367ba7111f13cf1b482419d7f72a35af8bdd6982505ed09f495a88e7aac",
+          "size_bytes": 4220,
+          "href": "county-services/tax-code-boundaries/README.md",
+          "mtime": 1796815291.491066
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:26:17.995703Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796815144.8668902,
+          "mtime": 1796815144.8668902,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        },
+        "README.md": {
+          "sha256": "69834367ba7111f13cf1b482419d7f72a35af8bdd6982505ed09f495a88e7aac",
+          "size_bytes": 4220,
+          "href": "county-services/tax-code-boundaries/README.md",
+          "mtime": 1796815291.491066
+        },
+        "tax-code-boundaries.pmtiles": {
+          "sha256": "edd18bd5329231f6e46c4f6eaebc9f82647eca796db3a39707d2cccdbf12db71",
+          "size_bytes": 461653,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.pmtiles",
+          "mtime": 1796815577.8915517
+        },
+        "tax-code-boundaries.thumb.jpg": {
+          "sha256": "6c929bfc1c94e4724de5fc7c40654e3e8b0c7603f4c2405f17211f1005ae3578",
+          "size_bytes": 14767,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.thumb.jpg",
+          "mtime": 1796815577.9917903
+        }
+      },
+      "changes": [
+        "tax-code-boundaries.pmtiles",
+        "tax-code-boundaries.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: tax-code-boundaries.pmtiles, tax-code-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:41.937464Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796816877.73935,
+          "mtime": 1796816877.73935,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        },
+        "README.md": {
+          "sha256": "3a8d8045d53a41f6c78397a7fde63acf5c8310e768b8747d0c8e38eb16718603",
+          "size_bytes": 4434,
+          "href": "county-services/tax-code-boundaries/README.md",
+          "mtime": 1796816803.94538
+        },
+        "tax-code-boundaries.pmtiles": {
+          "sha256": "edd18bd5329231f6e46c4f6eaebc9f82647eca796db3a39707d2cccdbf12db71",
+          "size_bytes": 461653,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.pmtiles",
+          "mtime": 1796815577.8915517
+        },
+        "tax-code-boundaries.thumb.jpg": {
+          "sha256": "6c929bfc1c94e4724de5fc7c40654e3e8b0c7603f4c2405f17211f1005ae3578",
+          "size_bytes": 14767,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.thumb.jpg",
+          "mtime": 1796815577.9917903
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.615633Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796816877.73935,
+          "mtime": 1796816877.73935,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        },
+        "README.md": {
+          "sha256": "519f3d41dd73dffaf3eb7ff616478d396224596ce4dfd182f9d9bac97462d426",
+          "size_bytes": 6160,
+          "href": "county-services/tax-code-boundaries/README.md",
+          "mtime": 1796817614.3284626
+        },
+        "tax-code-boundaries.pmtiles": {
+          "sha256": "edd18bd5329231f6e46c4f6eaebc9f82647eca796db3a39707d2cccdbf12db71",
+          "size_bytes": 461653,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.pmtiles",
+          "mtime": 1796815577.8915517
+        },
+        "tax-code-boundaries.thumb.jpg": {
+          "sha256": "6c929bfc1c94e4724de5fc7c40654e3e8b0c7603f4c2405f17211f1005ae3578",
+          "size_bytes": 14767,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.thumb.jpg",
+          "mtime": 1796815577.9917903
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.284892Z",
+      "breaking": false,
+      "assets": {
+        "tax-code-boundaries.parquet": {
+          "sha256": "7272f91d750c70188525480faafbf3c0a6e59f4ff3362be6afbc0d8f1ff63b62",
+          "size_bytes": 877445,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.parquet",
+          "source_mtime": 1796819718.4377038,
+          "mtime": 1796819718.4377038,
+          "feature_count": 126,
+          "schema_fingerprint": "cd3a61179f4b1764"
+        },
+        "README.md": {
+          "sha256": "e22133e77731180fcec2875e6dc12d5433caf7d2dc256ca98b173cd3dd6b1faf",
+          "size_bytes": 6687,
+          "href": "county-services/tax-code-boundaries/README.md",
+          "mtime": 1796818179.7953694
+        },
+        "tax-code-boundaries.pmtiles": {
+          "sha256": "edd18bd5329231f6e46c4f6eaebc9f82647eca796db3a39707d2cccdbf12db71",
+          "size_bytes": 461653,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.pmtiles",
+          "mtime": 1796815577.8915517
+        },
+        "tax-code-boundaries.thumb.jpg": {
+          "sha256": "6c929bfc1c94e4724de5fc7c40654e3e8b0c7603f4c2405f17211f1005ae3578",
+          "size_bytes": 14767,
+          "href": "county-services/tax-code-boundaries/tax-code-boundaries.thumb.jpg",
+          "mtime": 1796815577.9917903
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

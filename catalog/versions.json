@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "st-louis-county-open-data-mirror",
+  "created": "2026-12-09T11:19:26.688100+00:00",
+  "collections": {
+    "county-services/council-districts": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.275162+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 194308
+    },
+    "county-services/tax-code-boundaries": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.285705+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 1360552
+    },
+    "county-services/zip-codes": {
+      "current_version": "1.0.7",
+      "updated": "2026-12-09T12:35:24.295703+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 540205
+    },
+    "emergency-communications/esn-boundaries": {
+      "current_version": "1.0.13",
+      "updated": "2026-12-09T12:35:24.307332+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 1716227
+    },
+    "emergency-communications/fire-districts": {
+      "current_version": "1.0.7",
+      "updated": "2026-12-09T12:35:24.316619+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 783173
+    },
+    "natural-disaster-and-environmental/flood-hazard": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.326021+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 45541135
+    },
+    "parks/county-parks": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.335832+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 317052
+    },
+    "police/patrol-areas": {
+      "current_version": "1.0.4",
+      "updated": "2026-12-09T12:35:24.345344+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 324532
+    },
+    "police/police-departments": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.355594+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 1521483
+    },
+    "transportation/streets": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.369568+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 49961293
+    },
+    "urban-planning/county-boundary": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.379762+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 159958
+    },
+    "urban-planning/municipal-boundaries": {
+      "current_version": "1.0.5",
+      "updated": "2026-12-09T12:35:24.388851+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 1263454
+    },
+    "urban-planning/zoning": {
+      "current_version": "1.0.9",
+      "updated": "2026-12-09T12:35:24.398451+00:00",
+      "asset_count": 4,
+      "total_size_bytes": 11120214
+    }
+  },
+  "updated": "2026-12-09T12:35:24.398451+00:00"
+}

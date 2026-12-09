@@ -1,0 +1,206 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.410953Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796815143.7985902,
+          "mtime": 1796815143.7985902,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        }
+      },
+      "changes": [
+        "county-boundary.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:21:33.733372Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796815143.7985902,
+          "mtime": 1796815143.7985902,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        },
+        "county-boundary.pmtiles": {
+          "sha256": "b8ca2ab3e4662e3b625b4b0b95b5b5f14abea97735f662a2e8c7b8763f5b8d49",
+          "size_bytes": 37830,
+          "href": "urban-planning/county-boundary/county-boundary.pmtiles",
+          "mtime": 1796815292.630025
+        },
+        "county-boundary.thumb.jpg": {
+          "sha256": "0148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+          "size_bytes": 7474,
+          "href": "urban-planning/county-boundary/county-boundary.thumb.jpg",
+          "mtime": 1796815293.7294776
+        }
+      },
+      "changes": [
+        "county-boundary.pmtiles",
+        "county-boundary.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: county-boundary.pmtiles, county-boundary.thumb.jpg"
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:24:57.704669Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796815143.7985902,
+          "mtime": 1796815143.7985902,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        },
+        "county-boundary.pmtiles": {
+          "sha256": "b8ca2ab3e4662e3b625b4b0b95b5b5f14abea97735f662a2e8c7b8763f5b8d49",
+          "size_bytes": 37830,
+          "href": "urban-planning/county-boundary/county-boundary.pmtiles",
+          "mtime": 1796815292.630025
+        },
+        "county-boundary.thumb.jpg": {
+          "sha256": "0148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+          "size_bytes": 7474,
+          "href": "urban-planning/county-boundary/county-boundary.thumb.jpg",
+          "mtime": 1796815293.7294776
+        },
+        "README.md": {
+          "sha256": "84110148a9cd39bfface5ff044042bd9d1a23292f2bb5d1bdcecb1391c2bd12c",
+          "size_bytes": 3721,
+          "href": "urban-planning/county-boundary/README.md",
+          "mtime": 1796815291.5334804
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:42.045062Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796816876.6918128,
+          "mtime": 1796816876.6918128,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        },
+        "county-boundary.pmtiles": {
+          "sha256": "b8ca2ab3e4662e3b625b4b0b95b5b5f14abea97735f662a2e8c7b8763f5b8d49",
+          "size_bytes": 37830,
+          "href": "urban-planning/county-boundary/county-boundary.pmtiles",
+          "mtime": 1796815292.630025
+        },
+        "county-boundary.thumb.jpg": {
+          "sha256": "0148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+          "size_bytes": 7474,
+          "href": "urban-planning/county-boundary/county-boundary.thumb.jpg",
+          "mtime": 1796815293.7294776
+        },
+        "README.md": {
+          "sha256": "0bf36eb47c8da1166ec19f643e70e513a9b44d36d24e977cb3f8724b72a23d47",
+          "size_bytes": 3909,
+          "href": "urban-planning/county-boundary/README.md",
+          "mtime": 1796816803.9856894
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.709051Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796816876.6918128,
+          "mtime": 1796816876.6918128,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        },
+        "county-boundary.pmtiles": {
+          "sha256": "b8ca2ab3e4662e3b625b4b0b95b5b5f14abea97735f662a2e8c7b8763f5b8d49",
+          "size_bytes": 37830,
+          "href": "urban-planning/county-boundary/county-boundary.pmtiles",
+          "mtime": 1796815292.630025
+        },
+        "county-boundary.thumb.jpg": {
+          "sha256": "0148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+          "size_bytes": 7474,
+          "href": "urban-planning/county-boundary/county-boundary.thumb.jpg",
+          "mtime": 1796815293.7294776
+        },
+        "README.md": {
+          "sha256": "89ddc4fca939ae522e301c20a3c13a24c354f1ea69d71d7da0d3b60bbfdf4435",
+          "size_bytes": 4555,
+          "href": "urban-planning/county-boundary/README.md",
+          "mtime": 1796817614.3718014
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.378849Z",
+      "breaking": false,
+      "assets": {
+        "county-boundary.parquet": {
+          "sha256": "448d3d96241f9d2aecba135cd5bc386e75495d0efc1636030e3edbb58d57cddf",
+          "size_bytes": 109767,
+          "href": "urban-planning/county-boundary/county-boundary.parquet",
+          "source_mtime": 1796819716.2564828,
+          "mtime": 1796819716.2564828,
+          "feature_count": 1,
+          "schema_fingerprint": "da7ee412e9010480"
+        },
+        "county-boundary.pmtiles": {
+          "sha256": "b8ca2ab3e4662e3b625b4b0b95b5b5f14abea97735f662a2e8c7b8763f5b8d49",
+          "size_bytes": 37830,
+          "href": "urban-planning/county-boundary/county-boundary.pmtiles",
+          "mtime": 1796815292.630025
+        },
+        "county-boundary.thumb.jpg": {
+          "sha256": "0148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+          "size_bytes": 7474,
+          "href": "urban-planning/county-boundary/county-boundary.thumb.jpg",
+          "mtime": 1796815293.7294776
+        },
+        "README.md": {
+          "sha256": "7423b7e4b9d28f57385593104cedd03f12ff4535c89e308564c6a450c054fcd2",
+          "size_bytes": 4887,
+          "href": "urban-planning/county-boundary/README.md",
+          "mtime": 1796818179.802732
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

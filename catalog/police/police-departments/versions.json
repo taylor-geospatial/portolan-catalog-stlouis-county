@@ -1,0 +1,201 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.389609Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "12142010df722a654924969839eda4a8a7c381a306a13f99ec7b3ec705b41dee",
+          "size_bytes": 987584,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796815146.41716,
+          "mtime": 1796815146.41716,
+          "feature_count": 103,
+          "schema_fingerprint": "14f3474143b44d67"
+        }
+      },
+      "changes": [
+        "police-departments.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.681883Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "31d8c484b50c3e0855a723653262af2d5d3b8b34217052e015955519192ac998",
+          "size_bytes": 978661,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796815462.594828,
+          "mtime": 1796815462.594828,
+          "feature_count": 103,
+          "schema_fingerprint": "4b5a55e30b5ce7bc"
+        },
+        "README.md": {
+          "sha256": "eb35987232bbaf3d9770dab100404c8c0e13f84c2f6e7a0356cc61fe1622fa02",
+          "size_bytes": 3968,
+          "href": "police/police-departments/README.md",
+          "mtime": 1796815291.524104
+        }
+      },
+      "changes": [
+        "README.md",
+        "police-departments.parquet"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:02.028388Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "31d8c484b50c3e0855a723653262af2d5d3b8b34217052e015955519192ac998",
+          "size_bytes": 978661,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796815462.594828,
+          "mtime": 1796815462.594828,
+          "feature_count": 103,
+          "schema_fingerprint": "4b5a55e30b5ce7bc"
+        },
+        "README.md": {
+          "sha256": "eb35987232bbaf3d9770dab100404c8c0e13f84c2f6e7a0356cc61fe1622fa02",
+          "size_bytes": 3968,
+          "href": "police/police-departments/README.md",
+          "mtime": 1796815291.524104
+        },
+        "police-departments.pmtiles": {
+          "sha256": "bc2b564ded03a26e588bc650d27336505ea9f62daeea25454dc37d6e1facc1fd",
+          "size_bytes": 522375,
+          "href": "police/police-departments/police-departments.pmtiles",
+          "mtime": 1796815501.929494
+        },
+        "police-departments.thumb.jpg": {
+          "sha256": "05c07756abbeb789e5cbf62362bcc4b05a466c676d63aa3625a2bfa8b112399a",
+          "size_bytes": 14538,
+          "href": "police/police-departments/police-departments.thumb.jpg",
+          "mtime": 1796815502.0250876
+        }
+      },
+      "changes": [
+        "police-departments.pmtiles",
+        "police-departments.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: police-departments.pmtiles, police-departments.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:42.021223Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "31d8c484b50c3e0855a723653262af2d5d3b8b34217052e015955519192ac998",
+          "size_bytes": 978661,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796816878.891172,
+          "mtime": 1796816878.891172,
+          "feature_count": 103,
+          "schema_fingerprint": "4b5a55e30b5ce7bc"
+        },
+        "README.md": {
+          "sha256": "97c2457e0816991613b971ff4879957dfbf7434da72805f46def7dc9c7659a0e",
+          "size_bytes": 4183,
+          "href": "police/police-departments/README.md",
+          "mtime": 1796816803.9766212
+        },
+        "police-departments.pmtiles": {
+          "sha256": "bc2b564ded03a26e588bc650d27336505ea9f62daeea25454dc37d6e1facc1fd",
+          "size_bytes": 522375,
+          "href": "police/police-departments/police-departments.pmtiles",
+          "mtime": 1796815501.929494
+        },
+        "police-departments.thumb.jpg": {
+          "sha256": "05c07756abbeb789e5cbf62362bcc4b05a466c676d63aa3625a2bfa8b112399a",
+          "size_bytes": 14538,
+          "href": "police/police-departments/police-departments.thumb.jpg",
+          "mtime": 1796815502.0250876
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.685068Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "31d8c484b50c3e0855a723653262af2d5d3b8b34217052e015955519192ac998",
+          "size_bytes": 978661,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796816878.891172,
+          "mtime": 1796816878.891172,
+          "feature_count": 103,
+          "schema_fingerprint": "4b5a55e30b5ce7bc"
+        },
+        "README.md": {
+          "sha256": "b0217474edf91817c0b661799573aa6c1d1efb7dd035675051aa31c3cd4c0b20",
+          "size_bytes": 5389,
+          "href": "police/police-departments/README.md",
+          "mtime": 1796817614.360009
+        },
+        "police-departments.pmtiles": {
+          "sha256": "bc2b564ded03a26e588bc650d27336505ea9f62daeea25454dc37d6e1facc1fd",
+          "size_bytes": 522375,
+          "href": "police/police-departments/police-departments.pmtiles",
+          "mtime": 1796815501.929494
+        },
+        "police-departments.thumb.jpg": {
+          "sha256": "05c07756abbeb789e5cbf62362bcc4b05a466c676d63aa3625a2bfa8b112399a",
+          "size_bytes": 14538,
+          "href": "police/police-departments/police-departments.thumb.jpg",
+          "mtime": 1796815502.0250876
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.354839Z",
+      "breaking": false,
+      "assets": {
+        "police-departments.parquet": {
+          "sha256": "31d8c484b50c3e0855a723653262af2d5d3b8b34217052e015955519192ac998",
+          "size_bytes": 978661,
+          "href": "police/police-departments/police-departments.parquet",
+          "source_mtime": 1796819720.378139,
+          "mtime": 1796819720.378139,
+          "feature_count": 103,
+          "schema_fingerprint": "4b5a55e30b5ce7bc"
+        },
+        "README.md": {
+          "sha256": "615130a6c9e88ccc2848ea334ee2c2d57bc93c57e38aeadb8b3643d7f78e3743",
+          "size_bytes": 5909,
+          "href": "police/police-departments/README.md",
+          "mtime": 1796818179.799658
+        },
+        "police-departments.pmtiles": {
+          "sha256": "bc2b564ded03a26e588bc650d27336505ea9f62daeea25454dc37d6e1facc1fd",
+          "size_bytes": 522375,
+          "href": "police/police-departments/police-departments.pmtiles",
+          "mtime": 1796815501.929494
+        },
+        "police-departments.thumb.jpg": {
+          "sha256": "05c07756abbeb789e5cbf62362bcc4b05a466c676d63aa3625a2bfa8b112399a",
+          "size_bytes": 14538,
+          "href": "police/police-departments/police-departments.thumb.jpg",
+          "mtime": 1796815502.0250876
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.13",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.326428Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "f4cc8a0345576a267d7fb50737f0d5874a2bf0d7b84a127153b4c134f9625105",
+          "size_bytes": 2528449,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796815145.9934468,
+          "mtime": 1796815145.9934468,
+          "feature_count": 1359,
+          "schema_fingerprint": "e705da4d3bb2f2b0"
+        }
+      },
+      "changes": [
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.629437Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "59e75774e78ca2a2f288e73c305cb0b4b1c06168212d5baf323e393268e11666",
+          "size_bytes": 1106074,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796815401.208506,
+          "mtime": 1796815401.208506,
+          "feature_count": 151,
+          "schema_fingerprint": "e705da4d3bb2f2b0"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        }
+      },
+      "changes": [
+        "README.md",
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:03.387839Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "59e75774e78ca2a2f288e73c305cb0b4b1c06168212d5baf323e393268e11666",
+          "size_bytes": 1106074,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796815401.208506,
+          "mtime": 1796815401.208506,
+          "feature_count": 151,
+          "schema_fingerprint": "e705da4d3bb2f2b0"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "b964d08449aeff0484bbd2d8e546f2f15e4b5595da7452ec884078aca41404e3",
+          "size_bytes": 585421,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796815503.284245
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "4c9fe13606f1724a11ed2e94869ba5db945340f62bf7ea8ebe93d7567e6ab5b8",
+          "size_bytes": 16372,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796815503.3841524
+        }
+      },
+      "changes": [
+        "esn-boundaries.pmtiles",
+        "esn-boundaries.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: esn-boundaries.pmtiles, esn-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:26:46.813883Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "24d02844375395e53b717dd5f123452107af5c9e3c361396b23a23a96e1349fe",
+          "size_bytes": 1109327,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796815604.2839549,
+          "mtime": 1796815604.2839549,
+          "feature_count": 151,
+          "schema_fingerprint": "3a1e5fa1bbb98aeb"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "b964d08449aeff0484bbd2d8e546f2f15e4b5595da7452ec884078aca41404e3",
+          "size_bytes": 585421,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796815503.284245
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "4c9fe13606f1724a11ed2e94869ba5db945340f62bf7ea8ebe93d7567e6ab5b8",
+          "size_bytes": 16372,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796815503.3841524
+        }
+      },
+      "changes": [
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T11:26:50.520242Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "24d02844375395e53b717dd5f123452107af5c9e3c361396b23a23a96e1349fe",
+          "size_bytes": 1109327,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796815604.2839549,
+          "mtime": 1796815604.2839549,
+          "feature_count": 151,
+          "schema_fingerprint": "3a1e5fa1bbb98aeb"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "eab23681e2062e9736eb3303e6e31d4fa830c0e8b6c82fa5ef1352d3c5cc363c",
+          "size_bytes": 597036,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796815610.4285455
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "4c9fe13606f1724a11ed2e94869ba5db945340f62bf7ea8ebe93d7567e6ab5b8",
+          "size_bytes": 16372,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796815610.5164988
+        }
+      },
+      "changes": [
+        "esn-boundaries.pmtiles"
+      ],
+      "message": "Generated PMTiles and thumbnail: esn-boundaries.pmtiles, esn-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T11:45:16.502333Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "896af50915eca7f7e45f88d197fd9654f14974915e8167f675f466225ace6af6",
+          "size_bytes": 1135876,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796816714.7672863,
+          "mtime": 1796816714.7672863,
+          "feature_count": 1208,
+          "schema_fingerprint": "5a68e1c9318e79bf"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "eab23681e2062e9736eb3303e6e31d4fa830c0e8b6c82fa5ef1352d3c5cc363c",
+          "size_bytes": 597036,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796815610.4285455
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "4c9fe13606f1724a11ed2e94869ba5db945340f62bf7ea8ebe93d7567e6ab5b8",
+          "size_bytes": 16372,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796815610.5164988
+        }
+      },
+      "changes": [
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "created": "2026-12-09T11:45:18.312255Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "896af50915eca7f7e45f88d197fd9654f14974915e8167f675f466225ace6af6",
+          "size_bytes": 1135876,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796816714.7672863,
+          "mtime": 1796816714.7672863,
+          "feature_count": 1208,
+          "schema_fingerprint": "5a68e1c9318e79bf"
+        },
+        "README.md": {
+          "sha256": "4e2344b5612497733c6b521c1d912f133e792e509b4c63af245e9c6329b9393f",
+          "size_bytes": 4567,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796815291.5006166
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "dbc678d2a701e29d583d5080b10ac7e905bcf7c0fcba79880fdfb0cc1c477f0b",
+          "size_bytes": 593234,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796816717.6920242
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "7ecc0fee555de1310c297f902afafc1eac503e4515e42f710e11431802a13a26",
+          "size_bytes": 14189,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796816718.3097055
+        }
+      },
+      "changes": [
+        "esn-boundaries.pmtiles",
+        "esn-boundaries.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: esn-boundaries.pmtiles, esn-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.7",
+      "created": "2026-12-09T11:48:12.108313Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "63165cd51edfecadbf5430732e7ae1b095b23823ae408b53b48cc28412034f8b",
+          "size_bytes": 1152493,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796816878.5321772,
+          "mtime": 1796816878.5321772,
+          "feature_count": 1208,
+          "schema_fingerprint": "5a68e1c9318e79bf"
+        },
+        "README.md": {
+          "sha256": "925563bc93648b7c07e809d2df22991a417582c1b5af2e2a12638594f23403e9",
+          "size_bytes": 6100,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796816803.9550056
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "dbc678d2a701e29d583d5080b10ac7e905bcf7c0fcba79880fdfb0cc1c477f0b",
+          "size_bytes": 593234,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796816717.6920242
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "7ecc0fee555de1310c297f902afafc1eac503e4515e42f710e11431802a13a26",
+          "size_bytes": 14189,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796816718.3097055
+        }
+      },
+      "changes": [
+        "README.md",
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "created": "2026-12-09T11:48:33.020378Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "63165cd51edfecadbf5430732e7ae1b095b23823ae408b53b48cc28412034f8b",
+          "size_bytes": 1152493,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796816878.5321772,
+          "mtime": 1796816878.5321772,
+          "feature_count": 1208,
+          "schema_fingerprint": "5a68e1c9318e79bf"
+        },
+        "README.md": {
+          "sha256": "925563bc93648b7c07e809d2df22991a417582c1b5af2e2a12638594f23403e9",
+          "size_bytes": 6100,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796816803.9550056
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "dbc678d2a701e29d583d5080b10ac7e905bcf7c0fcba79880fdfb0cc1c477f0b",
+          "size_bytes": 593234,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796816912.2798383
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "7ecc0fee555de1310c297f902afafc1eac503e4515e42f710e11431802a13a26",
+          "size_bytes": 14189,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796816913.0168898
+        }
+      },
+      "changes": [],
+      "message": "Generated PMTiles and thumbnail: esn-boundaries.pmtiles, esn-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.9",
+      "created": "2026-12-09T11:49:41.959709Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "b3c0efd02338c39c3f016305806157a2a5d04438db0b75a857d5b460b3338f6c",
+          "size_bytes": 869564,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796816972.6308842,
+          "mtime": 1796816972.6308842,
+          "feature_count": 1208,
+          "schema_fingerprint": "0ae03e18ecf538c5"
+        },
+        "README.md": {
+          "sha256": "925563bc93648b7c07e809d2df22991a417582c1b5af2e2a12638594f23403e9",
+          "size_bytes": 6100,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796816803.9550056
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "dbc678d2a701e29d583d5080b10ac7e905bcf7c0fcba79880fdfb0cc1c477f0b",
+          "size_bytes": 593234,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796816912.2798383
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "7ecc0fee555de1310c297f902afafc1eac503e4515e42f710e11431802a13a26",
+          "size_bytes": 14189,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796816913.0168898
+        }
+      },
+      "changes": [
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.10",
+      "created": "2026-12-09T11:54:53.441455Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "0bcb2a36f63de9e3f1187d9953352c7b575560dc91bf062da59e77ca8f7f4ac2",
+          "size_bytes": 1095625,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796817282.3307273,
+          "mtime": 1796817282.3307273,
+          "feature_count": 151,
+          "schema_fingerprint": "0606845132045c4c"
+        },
+        "README.md": {
+          "sha256": "925563bc93648b7c07e809d2df22991a417582c1b5af2e2a12638594f23403e9",
+          "size_bytes": 6100,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796816803.9550056
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "dbc678d2a701e29d583d5080b10ac7e905bcf7c0fcba79880fdfb0cc1c477f0b",
+          "size_bytes": 593234,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796816912.2798383
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "7ecc0fee555de1310c297f902afafc1eac503e4515e42f710e11431802a13a26",
+          "size_bytes": 14189,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796816913.0168898
+        }
+      },
+      "changes": [
+        "esn-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.11",
+      "created": "2026-12-09T11:54:56.405735Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "0bcb2a36f63de9e3f1187d9953352c7b575560dc91bf062da59e77ca8f7f4ac2",
+          "size_bytes": 1095625,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796817282.3307273,
+          "mtime": 1796817282.3307273,
+          "feature_count": 151,
+          "schema_fingerprint": "0606845132045c4c"
+        },
+        "README.md": {
+          "sha256": "925563bc93648b7c07e809d2df22991a417582c1b5af2e2a12638594f23403e9",
+          "size_bytes": 6100,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796816803.9550056
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "4e621d2776ba56f61d6794ce7dd27441ef73c3b2f388cb9ba43c8ec73d79ba1e",
+          "size_bytes": 595267,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796817295.3377416
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "3b68bb099f600458b62f258c9d1373fc21ce7eec519ed749522e0f3beae09ceb",
+          "size_bytes": 16325,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796817296.3997438
+        }
+      },
+      "changes": [
+        "esn-boundaries.pmtiles",
+        "esn-boundaries.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: esn-boundaries.pmtiles, esn-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.12",
+      "created": "2026-12-09T12:00:45.638206Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "0bcb2a36f63de9e3f1187d9953352c7b575560dc91bf062da59e77ca8f7f4ac2",
+          "size_bytes": 1095625,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796817282.3307273,
+          "mtime": 1796817282.3307273,
+          "feature_count": 151,
+          "schema_fingerprint": "0606845132045c4c"
+        },
+        "README.md": {
+          "sha256": "720e3aa703165c27dc573488ada4ea5db6405fecb4f19f6fd60c0b356794bf82",
+          "size_bytes": 8671,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796817614.3378308
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "4e621d2776ba56f61d6794ce7dd27441ef73c3b2f388cb9ba43c8ec73d79ba1e",
+          "size_bytes": 595267,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796817295.3377416
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "3b68bb099f600458b62f258c9d1373fc21ce7eec519ed749522e0f3beae09ceb",
+          "size_bytes": 16325,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796817296.3997438
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.13",
+      "created": "2026-12-09T12:35:24.306328Z",
+      "breaking": false,
+      "assets": {
+        "esn-boundaries.parquet": {
+          "sha256": "0bcb2a36f63de9e3f1187d9953352c7b575560dc91bf062da59e77ca8f7f4ac2",
+          "size_bytes": 1095625,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.parquet",
+          "source_mtime": 1796819720.0450766,
+          "mtime": 1796819720.0450766,
+          "feature_count": 151,
+          "schema_fingerprint": "0606845132045c4c"
+        },
+        "README.md": {
+          "sha256": "fa79eb3dec030fe60c5a4d0601339f2015ccbcbb00170313c9346704e9f19a2d",
+          "size_bytes": 9010,
+          "href": "emergency-communications/esn-boundaries/README.md",
+          "mtime": 1796818179.7971127
+        },
+        "esn-boundaries.pmtiles": {
+          "sha256": "4e621d2776ba56f61d6794ce7dd27441ef73c3b2f388cb9ba43c8ec73d79ba1e",
+          "size_bytes": 595267,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.pmtiles",
+          "mtime": 1796817295.3377416
+        },
+        "esn-boundaries.thumb.jpg": {
+          "sha256": "3b68bb099f600458b62f258c9d1373fc21ce7eec519ed749522e0f3beae09ceb",
+          "size_bytes": 16325,
+          "href": "emergency-communications/esn-boundaries/esn-boundaries.thumb.jpg",
+          "mtime": 1796817296.3997438
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

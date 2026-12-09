@@ -1,0 +1,54 @@
+{
+  "version": 8,
+  "name": "Incorporated or unincorporated",
+  "metadata": {
+    "description": "Tax code areas split by whether a municipality taxes them, which is the single biggest determinant of the levy. Compare with the Municipal Boundaries collection: the two do not align everywhere, because taxing districts are not municipal boundaries."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tax-code-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tax-code-boundaries-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "MUNICIPALITY"
+          ],
+          "UNINCORPORATED",
+          "#c0b49c",
+          "#6b3d6b"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "MUNICIPALITY"
+          ],
+          "UNINCORPORATED",
+          "#c0b49c",
+          "#6b3d6b"
+        ],
+        "fill-opacity": 0.65,
+        "fill-outline-color": "#ffffff66"
+      }
+    }
+  ]
+}

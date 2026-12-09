@@ -1,0 +1,78 @@
+{
+  "version": 8,
+  "name": "Incorporated or unincorporated",
+  "metadata": {
+    "description": "The single most important fact about any point in St. Louis County: whether a municipality governs it. 89 polygons belong to one of the 87 named municipalities; 37 are unincorporated and governed directly by the county - and it is the unincorporated areas that the county's own zoning collection covers."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../municipal-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "municipal-boundaries-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "municipal-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "MUNICIPALITY"
+          ],
+          "UNINCORPORATED",
+          "#c0b49c",
+          "#2f6b6b"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "municipal-boundaries",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "MUNICIPALITY"
+          ],
+          "UNINCORPORATED",
+          "#c0b49c",
+          "#2f6b6b"
+        ],
+        "fill-opacity": 0.65,
+        "fill-outline-color": "#ffffff66"
+      }
+    },
+    {
+      "id": "labels",
+      "type": "symbol",
+      "source": "data",
+      "source-layer": "municipal-boundaries",
+      "minzoom": 11,
+      "layout": {
+        "text-field": [
+          "get",
+          "MUNICIPALITY"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11,
+        "text-max-width": 9
+      },
+      "paint": {
+        "text-color": "#1A1A1A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    }
+  ],
+  "glyphs": "https://tiles.basemaps.cartocdn.com/fonts/{fontstack}/{range}.pbf"
+}

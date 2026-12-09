@@ -1,0 +1,201 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.400861Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "257c1de7d46bc9c6769bc20a1a60d76a4e9fe686a42360ecc483ad226f406cfe",
+          "size_bytes": 10057734,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796815148.4868934,
+          "mtime": 1796815148.4868934,
+          "feature_count": 81361,
+          "schema_fingerprint": "250bb70a70aba744"
+        }
+      },
+      "changes": [
+        "streets.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.693496Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "257c1de7d46bc9c6769bc20a1a60d76a4e9fe686a42360ecc483ad226f406cfe",
+          "size_bytes": 10057734,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796815148.4868934,
+          "mtime": 1796815148.4868934,
+          "feature_count": 81361,
+          "schema_fingerprint": "250bb70a70aba744"
+        },
+        "README.md": {
+          "sha256": "02dbcc2eefdd7565d9bec6ab1fbc18601e5aa2e94368dd5ba0d205f22ed6b782",
+          "size_bytes": 4952,
+          "href": "transportation/streets/README.md",
+          "mtime": 1796815291.5287547
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:26:14.952761Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "257c1de7d46bc9c6769bc20a1a60d76a4e9fe686a42360ecc483ad226f406cfe",
+          "size_bytes": 10057734,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796815148.4868934,
+          "mtime": 1796815148.4868934,
+          "feature_count": 81361,
+          "schema_fingerprint": "250bb70a70aba744"
+        },
+        "README.md": {
+          "sha256": "02dbcc2eefdd7565d9bec6ab1fbc18601e5aa2e94368dd5ba0d205f22ed6b782",
+          "size_bytes": 4952,
+          "href": "transportation/streets/README.md",
+          "mtime": 1796815291.5287547
+        },
+        "streets.pmtiles": {
+          "sha256": "5cbdd38b6d4bc70d299de7cc9b19b594b4eec09e90f195657e5303550ad9119e",
+          "size_bytes": 40843323,
+          "href": "transportation/streets/streets.pmtiles",
+          "mtime": 1796815573.6242168
+        },
+        "streets.thumb.jpg": {
+          "sha256": "720f5f2eb5e9b834972c3094c4f40a5e51b604039a4376ab3f0d42d7e93def74",
+          "size_bytes": 28341,
+          "href": "transportation/streets/streets.thumb.jpg",
+          "mtime": 1796815574.8707771
+        }
+      },
+      "changes": [
+        "streets.pmtiles",
+        "streets.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: streets.pmtiles, streets.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:42.035531Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "3c14ace808b9e7cceb8d28f9d0b0f61ade7a12221136737668f2bfe16fb9399d",
+          "size_bytes": 9081443,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796816974.549312,
+          "mtime": 1796816974.549312,
+          "feature_count": 81361,
+          "schema_fingerprint": "ff4661e5f6bbf4d4"
+        },
+        "README.md": {
+          "sha256": "03ce98c68808db92f9e897886190920c9cfae03322492ac525a50a3670899510",
+          "size_bytes": 5133,
+          "href": "transportation/streets/README.md",
+          "mtime": 1796816803.9811172
+        },
+        "streets.pmtiles": {
+          "sha256": "5cbdd38b6d4bc70d299de7cc9b19b594b4eec09e90f195657e5303550ad9119e",
+          "size_bytes": 40843323,
+          "href": "transportation/streets/streets.pmtiles",
+          "mtime": 1796815573.6242168
+        },
+        "streets.thumb.jpg": {
+          "sha256": "720f5f2eb5e9b834972c3094c4f40a5e51b604039a4376ab3f0d42d7e93def74",
+          "size_bytes": 28341,
+          "href": "transportation/streets/streets.thumb.jpg",
+          "mtime": 1796815574.8707771
+        }
+      },
+      "changes": [
+        "streets.parquet",
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.700183Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "3c14ace808b9e7cceb8d28f9d0b0f61ade7a12221136737668f2bfe16fb9399d",
+          "size_bytes": 9081443,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796816974.549312,
+          "mtime": 1796816974.549312,
+          "feature_count": 81361,
+          "schema_fingerprint": "ff4661e5f6bbf4d4"
+        },
+        "README.md": {
+          "sha256": "bd178968287372297e7de3c1a2dc165ff57304279f5807944231f578b4161f63",
+          "size_bytes": 7685,
+          "href": "transportation/streets/README.md",
+          "mtime": 1796817614.364973
+        },
+        "streets.pmtiles": {
+          "sha256": "5cbdd38b6d4bc70d299de7cc9b19b594b4eec09e90f195657e5303550ad9119e",
+          "size_bytes": 40843323,
+          "href": "transportation/streets/streets.pmtiles",
+          "mtime": 1796815573.6242168
+        },
+        "streets.thumb.jpg": {
+          "sha256": "720f5f2eb5e9b834972c3094c4f40a5e51b604039a4376ab3f0d42d7e93def74",
+          "size_bytes": 28341,
+          "href": "transportation/streets/streets.thumb.jpg",
+          "mtime": 1796815574.8707771
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.368739Z",
+      "breaking": false,
+      "assets": {
+        "streets.parquet": {
+          "sha256": "3c14ace808b9e7cceb8d28f9d0b0f61ade7a12221136737668f2bfe16fb9399d",
+          "size_bytes": 9081443,
+          "href": "transportation/streets/streets.parquet",
+          "source_mtime": 1796819722.1902418,
+          "mtime": 1796819722.1902418,
+          "feature_count": 81361,
+          "schema_fingerprint": "ff4661e5f6bbf4d4"
+        },
+        "README.md": {
+          "sha256": "eaaf5ac1ee89226e423e9026b18e78a7679f4d0ea5a5b07805e23b624e328199",
+          "size_bytes": 8186,
+          "href": "transportation/streets/README.md",
+          "mtime": 1796818179.8020937
+        },
+        "streets.pmtiles": {
+          "sha256": "5cbdd38b6d4bc70d299de7cc9b19b594b4eec09e90f195657e5303550ad9119e",
+          "size_bytes": 40843323,
+          "href": "transportation/streets/streets.pmtiles",
+          "mtime": 1796815573.6242168
+        },
+        "streets.thumb.jpg": {
+          "sha256": "720f5f2eb5e9b834972c3094c4f40a5e51b604039a4376ab3f0d42d7e93def74",
+          "size_bytes": 28341,
+          "href": "transportation/streets/streets.thumb.jpg",
+          "mtime": 1796815574.8707771
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

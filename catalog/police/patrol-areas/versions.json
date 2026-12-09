@@ -1,0 +1,170 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.4",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.376642Z",
+      "breaking": false,
+      "assets": {
+        "patrol-areas.parquet": {
+          "sha256": "a722066959657288697c89d299220700c339997b8ff5a6daef7d44196b297657",
+          "size_bytes": 261661,
+          "href": "police/patrol-areas/patrol-areas.parquet",
+          "source_mtime": 1796815146.6171334,
+          "mtime": 1796815146.6171334,
+          "feature_count": 8,
+          "schema_fingerprint": "3a9bcd7bb193dfc7"
+        }
+      },
+      "changes": [
+        "patrol-areas.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.672323Z",
+      "breaking": false,
+      "assets": {
+        "patrol-areas.parquet": {
+          "sha256": "646ccbd6d09f2711e2e62899d9f15f4e03175ac1da81f71809450d25eb05c8ad",
+          "size_bytes": 260646,
+          "href": "police/patrol-areas/patrol-areas.parquet",
+          "source_mtime": 1796815462.3952925,
+          "mtime": 1796815462.3952925,
+          "feature_count": 8,
+          "schema_fingerprint": "94b9e0e834a5379d"
+        },
+        "README.md": {
+          "sha256": "264f6ac59d8ecffad8a2e55e27d01cd7883f205189d6cad8f938dc8b23e261c6",
+          "size_bytes": 4011,
+          "href": "police/patrol-areas/README.md",
+          "mtime": 1796815291.5197904
+        },
+        "patrol-areas.pmtiles": {
+          "sha256": "bbc3ef62fa7e77bf0aa4a11f3a4bd8fb663442e653a8369239525e33c7ac5450",
+          "size_bytes": 47271,
+          "href": "police/patrol-areas/patrol-areas.pmtiles",
+          "mtime": 1796815486.6075292
+        }
+      },
+      "changes": [
+        "patrol-areas.parquet",
+        "README.md",
+        "patrol-areas.pmtiles"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:49:42.011247Z",
+      "breaking": false,
+      "assets": {
+        "patrol-areas.parquet": {
+          "sha256": "646ccbd6d09f2711e2e62899d9f15f4e03175ac1da81f71809450d25eb05c8ad",
+          "size_bytes": 260646,
+          "href": "police/patrol-areas/patrol-areas.parquet",
+          "source_mtime": 1796816879.0531764,
+          "mtime": 1796816879.0531764,
+          "feature_count": 8,
+          "schema_fingerprint": "94b9e0e834a5379d"
+        },
+        "README.md": {
+          "sha256": "d87fca87b8995bf34df436c0f0fab9e50085193c031c29f674c66b1c572fa725",
+          "size_bytes": 3933,
+          "href": "police/patrol-areas/README.md",
+          "mtime": 1796816803.972815
+        },
+        "patrol-areas.pmtiles": {
+          "sha256": "bbc3ef62fa7e77bf0aa4a11f3a4bd8fb663442e653a8369239525e33c7ac5450",
+          "size_bytes": 47271,
+          "href": "police/patrol-areas/patrol-areas.pmtiles",
+          "mtime": 1796815486.6075292
+        },
+        "patrol-areas.thumb.jpg": {
+          "sha256": "99b232ac34f5a3f5c2780506a6b2ef9e45256150490a5dc81e1f3d7aedc7c634",
+          "size_bytes": 11403,
+          "href": "police/patrol-areas/patrol-areas.thumb.jpg",
+          "mtime": 1796817066.0726285
+        }
+      },
+      "changes": [
+        "README.md",
+        "patrol-areas.thumb.jpg"
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T12:00:45.676147Z",
+      "breaking": false,
+      "assets": {
+        "patrol-areas.parquet": {
+          "sha256": "646ccbd6d09f2711e2e62899d9f15f4e03175ac1da81f71809450d25eb05c8ad",
+          "size_bytes": 260646,
+          "href": "police/patrol-areas/patrol-areas.parquet",
+          "source_mtime": 1796816879.0531764,
+          "mtime": 1796816879.0531764,
+          "feature_count": 8,
+          "schema_fingerprint": "94b9e0e834a5379d"
+        },
+        "README.md": {
+          "sha256": "50eba19425e176500c99a0060279abb2bacbe95f058bda8d032dff285bbbc40e",
+          "size_bytes": 4897,
+          "href": "police/patrol-areas/README.md",
+          "mtime": 1796817614.3561242
+        },
+        "patrol-areas.pmtiles": {
+          "sha256": "bbc3ef62fa7e77bf0aa4a11f3a4bd8fb663442e653a8369239525e33c7ac5450",
+          "size_bytes": 47271,
+          "href": "police/patrol-areas/patrol-areas.pmtiles",
+          "mtime": 1796815486.6075292
+        },
+        "patrol-areas.thumb.jpg": {
+          "sha256": "99b232ac34f5a3f5c2780506a6b2ef9e45256150490a5dc81e1f3d7aedc7c634",
+          "size_bytes": 11403,
+          "href": "police/patrol-areas/patrol-areas.thumb.jpg",
+          "mtime": 1796817066.0726285
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:35:24.344679Z",
+      "breaking": false,
+      "assets": {
+        "patrol-areas.parquet": {
+          "sha256": "646ccbd6d09f2711e2e62899d9f15f4e03175ac1da81f71809450d25eb05c8ad",
+          "size_bytes": 260646,
+          "href": "police/patrol-areas/patrol-areas.parquet",
+          "source_mtime": 1796819720.5321722,
+          "mtime": 1796819720.5321722,
+          "feature_count": 8,
+          "schema_fingerprint": "94b9e0e834a5379d"
+        },
+        "README.md": {
+          "sha256": "9b711c659a03386ef3bcb7d564edf5660acb2640c4dc71742ddcb6807388790a",
+          "size_bytes": 5212,
+          "href": "police/patrol-areas/README.md",
+          "mtime": 1796818179.799014
+        },
+        "patrol-areas.pmtiles": {
+          "sha256": "bbc3ef62fa7e77bf0aa4a11f3a4bd8fb663442e653a8369239525e33c7ac5450",
+          "size_bytes": 47271,
+          "href": "police/patrol-areas/patrol-areas.pmtiles",
+          "mtime": 1796815486.6075292
+        },
+        "patrol-areas.thumb.jpg": {
+          "sha256": "99b232ac34f5a3f5c2780506a6b2ef9e45256150490a5dc81e1f3d7aedc7c634",
+          "size_bytes": 11403,
+          "href": "police/patrol-areas/patrol-areas.thumb.jpg",
+          "mtime": 1796817066.0726285
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

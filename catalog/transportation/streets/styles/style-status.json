@@ -1,0 +1,76 @@
+{
+  "version": 8,
+  "name": "Record status",
+  "metadata": {
+    "description": "`STATUS` flags 297 historical and 118 preliminary segments against 80,850 current ones, with 96 unflagged. Nearly everything is current, so this view is for finding the exceptions - retired alignments and streets platted but not yet built - not for reading the network."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../streets.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "streets-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "STATUS"
+          ],
+          "Current",
+          "#9aa3a8",
+          "Historical",
+          "#8c2f2f",
+          "Preliminary",
+          "#c98b1b",
+          "#2f6b6b"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "streets",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "STATUS"
+          ],
+          "Current",
+          "#9aa3a8",
+          "Historical",
+          "#8c2f2f",
+          "Preliminary",
+          "#c98b1b",
+          "#2f6b6b"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.4,
+          12,
+          1.0,
+          16,
+          2.4
+        ],
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

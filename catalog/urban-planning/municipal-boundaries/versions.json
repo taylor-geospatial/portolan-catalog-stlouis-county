@@ -1,0 +1,200 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.5",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-12-09T11:21:31.420749Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796815144.0016155,
+          "mtime": 1796815144.0016155,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        }
+      },
+      "changes": [
+        "municipal-boundaries.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-12-09T11:24:57.714218Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796815144.0016155,
+          "mtime": 1796815144.0016155,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        },
+        "README.md": {
+          "sha256": "768bde319f4315e5a4fd2fc11ee1f3d37aa686745d02674f112618e03f4c511a",
+          "size_bytes": 4102,
+          "href": "urban-planning/municipal-boundaries/README.md",
+          "mtime": 1796815291.538039
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "created": "2026-12-09T11:25:44.266829Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796815144.0016155,
+          "mtime": 1796815144.0016155,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        },
+        "README.md": {
+          "sha256": "768bde319f4315e5a4fd2fc11ee1f3d37aa686745d02674f112618e03f4c511a",
+          "size_bytes": 4102,
+          "href": "urban-planning/municipal-boundaries/README.md",
+          "mtime": 1796815291.538039
+        },
+        "municipal-boundaries.pmtiles": {
+          "sha256": "21648fb3dae60abbec8a64285ebb5a66a88362c398b118f229a71ab42903bce5",
+          "size_bytes": 377183,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.pmtiles",
+          "mtime": 1796815544.1343272
+        },
+        "municipal-boundaries.thumb.jpg": {
+          "sha256": "88768317b139b35fd5f84db3f110732a4ebe3b99d3f5726f579b26438ce4e5e7",
+          "size_bytes": 14771,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.thumb.jpg",
+          "mtime": 1796815544.2620027
+        }
+      },
+      "changes": [
+        "municipal-boundaries.pmtiles",
+        "municipal-boundaries.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: municipal-boundaries.pmtiles, municipal-boundaries.thumb.jpg"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2026-12-09T11:49:42.054017Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796816877.0271597,
+          "mtime": 1796816877.0271597,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        },
+        "README.md": {
+          "sha256": "5fdc5fbd522cc9a604c599f803648657f6decc14582dcb32aa06a51c779fbb8a",
+          "size_bytes": 4318,
+          "href": "urban-planning/municipal-boundaries/README.md",
+          "mtime": 1796816803.9896762
+        },
+        "municipal-boundaries.pmtiles": {
+          "sha256": "21648fb3dae60abbec8a64285ebb5a66a88362c398b118f229a71ab42903bce5",
+          "size_bytes": 377183,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.pmtiles",
+          "mtime": 1796815544.1343272
+        },
+        "municipal-boundaries.thumb.jpg": {
+          "sha256": "88768317b139b35fd5f84db3f110732a4ebe3b99d3f5726f579b26438ce4e5e7",
+          "size_bytes": 14771,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.thumb.jpg",
+          "mtime": 1796815544.2620027
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "created": "2026-12-09T12:00:45.718192Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796816877.0271597,
+          "mtime": 1796816877.0271597,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        },
+        "README.md": {
+          "sha256": "8d79e73a6330e61cc553feccbe3e0dd8fe1ec9d596ea3a69eaabd526458789e7",
+          "size_bytes": 5292,
+          "href": "urban-planning/municipal-boundaries/README.md",
+          "mtime": 1796817614.3758879
+        },
+        "municipal-boundaries.pmtiles": {
+          "sha256": "21648fb3dae60abbec8a64285ebb5a66a88362c398b118f229a71ab42903bce5",
+          "size_bytes": 377183,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.pmtiles",
+          "mtime": 1796815544.1343272
+        },
+        "municipal-boundaries.thumb.jpg": {
+          "sha256": "88768317b139b35fd5f84db3f110732a4ebe3b99d3f5726f579b26438ce4e5e7",
+          "size_bytes": 14771,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.thumb.jpg",
+          "mtime": 1796815544.2620027
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "created": "2026-12-09T12:35:24.388145Z",
+      "breaking": false,
+      "assets": {
+        "municipal-boundaries.parquet": {
+          "sha256": "104c6ef2167e7af9adf7adf009549505bea1d46fc5707e2318b0a22edb311ff0",
+          "size_bytes": 865680,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.parquet",
+          "source_mtime": 1796819716.7376335,
+          "mtime": 1796819716.7376335,
+          "feature_count": 126,
+          "schema_fingerprint": "5a14771a24b14862"
+        },
+        "README.md": {
+          "sha256": "190cad7c6d5cb49ab92b9edfd077385c2d40c44a800f9cf6f5755c4739c281f1",
+          "size_bytes": 5820,
+          "href": "urban-planning/municipal-boundaries/README.md",
+          "mtime": 1796818179.8031504
+        },
+        "municipal-boundaries.pmtiles": {
+          "sha256": "21648fb3dae60abbec8a64285ebb5a66a88362c398b118f229a71ab42903bce5",
+          "size_bytes": 377183,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.pmtiles",
+          "mtime": 1796815544.1343272
+        },
+        "municipal-boundaries.thumb.jpg": {
+          "sha256": "88768317b139b35fd5f84db3f110732a4ebe3b99d3f5726f579b26438ce4e5e7",
+          "size_bytes": 14771,
+          "href": "urban-planning/municipal-boundaries/municipal-boundaries.thumb.jpg",
+          "mtime": 1796815544.2620027
+        }
+      },
+      "changes": [
+        "README.md"
+      ]
+    }
+  ]
+}

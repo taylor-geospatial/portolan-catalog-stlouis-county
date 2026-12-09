@@ -1,0 +1,27 @@
+title: 'Zoning in Unincorporated Areas'
+description: |
+  Zoning district boundaries in unincorporated St. Louis County, Missouri. Incorporated municipalities set their own zoning and are not covered here.
+source_url: 'https://gis.stlouiscountymo.gov/datasets/96445a00a5d84419b8f0034568570523_3'
+attribution: 'St. Louis County GIS Service Center'
+providers:
+  - name: "St. Louis County — St. Louis County GIS Service Center"
+    roles: ["producer", "licensor"]
+    url: 'https://gis.stlouiscountymo.gov/datasets/96445a00a5d84419b8f0034568570523_3'
+  - name: 'TGE Labs'
+    roles: ["host"]
+    url: 'https://github.com/taylor-geospatial/portolan-catalog-stlouis-county'
+processing_notes: |
+  Mirrored from the St. Louis County Geospatial Data Center on 2026-12-09. Upstream service: https://maps.stlouisco.com/hosting/rest/services/Maps/AGS_Zoning/MapServer/3
+
+  Fetched as the county's ArcGIS Hub shapefile export, because its GeoJSON export of this layer is defective (see below). The shapefile was reprojected to WGS84 (EPSG:4326) for consistency with the rest of this catalog; the county's native CRS is ESRI:102696 (NAD83 / Missouri East, US survey feet).
+
+  District code meanings are NOT published by St. Louis County in any machine-readable form: the layer exposes a bare `ZONING` string with no coded-value domain, and the service's `drawingInfo` is null. The names used in this collection's styles and column notes come from a third-party reproduction of St. Louis County Revised Ordinances section 1003.030, 'Establishment of Districts', at [Zoneomics](https://www.zoneomics.com/code/saint-louis-county-unincorporated-MO/chapter_4) (amendment note O. No. 26111, 6-30-15). That is a republisher, not the county; the authoritative text is Chapter 1003 of the county ordinances. The `FP` prefix seen on codes such as `FPR2` and `FPC8` corresponds to the ordinance's `FP` Flood Plain district.
+  UPSTREAM DEFECT: the county's GeoJSON export of this layer declares WGS84 but returns coordinates around longitude -130, latitude 41 - off the Oregon coast, roughly 3,000 km from St. Louis County. The shapefile export is correct, so this collection is built from that instead. Its `.prj` is also wrong (it names State Plane Missouri East while the coordinates are Web Mercator), so the conversion overrides the declared CRS with EPSG:3857 and reprojects from there. The result matches the county boundary collection's extent to four decimal places.
+  Minimum lot sizes from the same table order the residential districts by density: R-1 one acre, R-1A 22,000 sq ft, R-2 15,000, R-3 10,000, R-4 7,500, R-5 6,000, R-6A 4,000, R-6AA 3,000, R-6 2,000, R-7 1,750, R-8 500. Note that R-6A and R-6AA permit LARGER lots than R-6, so the codes do not sort alphabetically by density.
+
+  Fetch command:
+
+      curl -L 'https://gis.stlouiscountymo.gov/api/download/v1/items/96445a00a5d84419b8f0034568570523/shapefile?layers=3' -o layer.zip
+
+
+  St. Louis County attaches this disclaimer to the dataset rather than a license grant: "St. Louis County makes no warranty for fitness of use for a particular purpose express or implied, with respect to this map product... Do not make business decisions based on this data before validating your decision with the appropriate agency."

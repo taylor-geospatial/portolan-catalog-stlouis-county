@@ -1,0 +1,72 @@
+{
+  "version": 8,
+  "name": "Tax code area size",
+  "metadata": {
+    "description": "Area in square miles, in the same quartile steps as the municipal boundaries view so the two can be read side by side."
+  },
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tax-code-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tax-code-boundaries-legend",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "SQ_MILES"
+            ]
+          ],
+          "#f0ece2",
+          0.35,
+          "#d8cdb6",
+          1.0,
+          "#bca98a",
+          4.35,
+          "#997f5c",
+          9.4,
+          "#6f5737"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tax-code-boundaries",
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "SQ_MILES"
+            ]
+          ],
+          "#f0ece2",
+          0.35,
+          "#d8cdb6",
+          1.0,
+          "#bca98a",
+          4.35,
+          "#997f5c",
+          9.4,
+          "#6f5737"
+        ],
+        "fill-opacity": 0.8,
+        "fill-outline-color": "#ffffff55"
+      }
+    }
+  ]
+}

@@ -36,6 +36,24 @@ validating with both `portolan check` and `rashid`.
 `tools/sources.py` is the source of truth: one entry per collection, with
 the upstream item id, the route used to fetch it, and why.
 
+## Publishing
+
+```bash
+cd catalog
+set -a; . ../.env; set +a          # remote and endpoint
+portolan push                      # files under ~8 MB
+python3 ../tools/push_source_coop.py push --concurrency 2   # all of them
+```
+
+Source Cooperative's S3 gateway rejects obstore's multipart uploads and
+stalls on its large single-part PUTs, so `portolan push` alone cannot upload
+the three biggest collections (`flood-hazard`, `streets`, `zoning`).
+`tools/push_source_coop.py` runs the same command with those two uploads
+routed through boto3; its docstring records what was observed and when.
+
+The seven subcatalog `AGENTS.md` files are not uploaded by `portolan push`
+either, and are copied up separately.
+
 ## What the county's exports get wrong
 
 Four defects are documented rather than silently corrected, each beside the

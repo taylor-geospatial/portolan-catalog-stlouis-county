@@ -25,6 +25,8 @@ Each of these was run against this collection's own file before it was written h
 **The envelope every other collection should fall inside**
 
 ```sql
+INSTALL spatial; LOAD spatial;
+
 SELECT ST_XMin(geometry) AS west, ST_YMin(geometry) AS south,
        ST_XMax(geometry) AS east, ST_YMax(geometry) AS north
 FROM read_parquet('https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/county-boundary/county-boundary.parquet');

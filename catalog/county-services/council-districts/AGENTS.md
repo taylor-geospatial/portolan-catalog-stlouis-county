@@ -25,6 +25,8 @@ Each of these was run against this collection's own file before it was written h
 **Which council district contains a point**
 
 ```sql
+INSTALL spatial; LOAD spatial;
+
 SELECT DISTRICT, LONGNAME
 FROM read_parquet('https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/county-services/council-districts/council-districts.parquet')
 WHERE ST_Contains(geometry, ST_Point(-90.44, 38.63));

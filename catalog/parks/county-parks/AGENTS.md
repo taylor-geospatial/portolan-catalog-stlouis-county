@@ -33,6 +33,8 @@ ORDER BY Area_Acres DESC LIMIT 10;
 **Parks per municipality, by geometry rather than a name column**
 
 ```sql
+INSTALL spatial; LOAD spatial;
+
 SELECT m.MUNICIPALITY, count(*) AS parks
 FROM read_parquet('https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/parks/county-parks/county-parks.parquet') p
 JOIN read_parquet('https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/municipal-boundaries/municipal-boundaries.parquet') m

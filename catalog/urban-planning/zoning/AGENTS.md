@@ -40,6 +40,8 @@ WHERE ZONING IS NOT NULL GROUP BY 1 ORDER BY polygons DESC;
 **The invalid polygons, before you overlay anything**
 
 ```sql
+INSTALL spatial; LOAD spatial;
+
 SELECT count(*) AS invalid
 FROM read_parquet('https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/urban-planning/zoning/zoning.parquet')
 WHERE NOT ST_IsValid(geometry);

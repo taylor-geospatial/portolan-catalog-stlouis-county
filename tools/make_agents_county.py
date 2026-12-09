@@ -298,7 +298,12 @@ def collection_doc(cid):
             "Each of these was run against this collection's own file "
             "before it was written here.", ""]
     for caption, sql in recipes:
-        out += [f"**{caption}**", "", "```sql", fmt(sql), "```", ""]
+        body = fmt(sql)
+        # A recipe that calls a spatial function has to load the extension,
+        # or it fails on a fresh DuckDB with "not in the catalog".
+        if "ST_" in body:
+            body = "INSTALL spatial; LOAD spatial;\n\n" + body
+        out += [f"**{caption}**", "", "```sql", body, "```", ""]
     out += ["## Gotchas in this environment", "",
             "`ST_Transform` and `ST_Area_Spheroid` return Infinity or NaN "
             "in DuckDB spatial 1.4.1 on macOS arm64, so no recipe here "

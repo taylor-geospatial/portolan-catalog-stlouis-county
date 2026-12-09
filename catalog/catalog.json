@@ -81,6 +81,12 @@
       "href": "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county/issues",
       "type": "text/html",
       "title": "Report a problem with this mirror"
+    },
+    {
+      "rel": "icon",
+      "href": "./logo.png",
+      "type": "image/png",
+      "title": "St. Louis County"
     }
   ],
   "title": "St. Louis County Open Data (Cloud-Native Mirror)",

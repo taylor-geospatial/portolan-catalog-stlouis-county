@@ -1,0 +1,80 @@
+name: validate
+
+# Two jobs with different jobs to do.
+#
+# `conformance` runs on every push and pull request against the metadata in
+# this repository. The data files are not committed here - they live in the
+# Source Cooperative bucket - so this job checks the STAC, the styles and the
+# documents, which is what a pull request actually changes.
+#
+# `documented-queries` runs weekly against the *published* catalog, because
+# that is the only way to catch the failure that matters to a reader: a
+# recipe in an AGENTS.md that no longer returns what it says it does, after
+# the county changed a column upstream.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Mondays, 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  conformance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install rashid
+        run: pipx install rashid
+
+      - name: Conformance (rashid, no data assets in this repo)
+        run: rashid check --all --no-data catalog
+
+      - name: Every style's match branches must exist in the data
+        run: |
+          pip install duckdb
+          python -I tools/check_styles.py
+
+      - name: Every relative link in a README or AGENTS.md must resolve
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          bad = []
+          for md in pathlib.Path("catalog").rglob("*.md"):
+              for m in re.finditer(r"\]\(([^)]+)\)", md.read_text()):
+                  href = m.group(1).split("#")[0].strip()
+                  if not href or href.startswith(("http", "mailto:")):
+                      continue
+                  if not (md.parent / href).exists():
+                      bad.append(f"{md}: {href}")
+          print("\n".join(bad) or "all relative links resolve")
+          sys.exit(1 if bad else 0)
+          PY
+
+  documented-queries:
+    # Only against the published catalog, where the data actually is.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install DuckDB CLI
+        run: |
+          curl -fsSL https://install.duckdb.org | sh
+          echo "$HOME/.duckdb/cli/latest" >> "$GITHUB_PATH"
+      - name: Run every recipe against the published URLs
+        run: python -I tools/check_agents_sql.py --live
+      - name: Conformance against the published catalog
+        run: |
+          pipx install rashid
+          rashid check --all \
+            https://data.source.coop/tge-labs/st-louis-county-open-data-mirror/catalog.json

@@ -27,6 +27,10 @@ EXTRA = [
      "title": "Source repository: the pipeline that builds this catalog"},
     {"rel": "issues", "href": REPO + "/issues", "type": "text/html",
      "title": "Report a problem with this mirror"},
+    # The catalog logo, drawn from the county boundary in this catalog by
+    # tools/make_logo.py.
+    {"rel": "icon", "href": "./logo.png", "type": "image/png",
+     "title": "St. Louis County"},
 ]
 
 cj = pathlib.Path(__file__).resolve().parent.parent / "catalog" / "catalog.json"

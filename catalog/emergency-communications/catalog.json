@@ -3,7 +3,7 @@
   "id": "emergency-communications",
   "stac_version": "1.1.0",
   "title": "Emergency Communications",
-  "description": "Catalog: emergency-communications",
+  "description": "The geographies behind 911 call routing. An Emergency Service Number is one combination of responding agencies - police, fire, EMS and the answering point - so these polygons are where a call is sent, not where a department has an address.\n\n2 collections: **Emergency Service Number (ESN) Boundaries** (151 features); **Fire Districts** (60 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -38,6 +38,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./emergency-communications.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Emergency Communications: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

@@ -163,8 +163,8 @@
       "type": "text/markdown",
       "title": "Municipal Boundaries — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5751,
-      "file:checksum": "1220c22640540ae12136a34a5bc3a63f4063716a47f8878c3585ac80736542b78a08",
+      "file:size": 5828,
+      "file:checksum": "12200d2b844cdeae1a6f7e246a223131c543145a0be178c2a2300da61885f7de9f88",
       "roles": [
         "documentation"
       ]
@@ -197,8 +197,8 @@
       "type": "image/jpeg",
       "title": "Municipal Boundaries — thumbnail",
       "description": "Preview of municipal boundaries rendered with this collection's default style at full extent.",
-      "file:size": 14771,
-      "file:checksum": "122088768317b139b35fd5f84db3f110732a4ebe3b99d3f5726f579b26438ce4e5e7",
+      "file:size": 75237,
+      "file:checksum": "12208f94d581f7f6315a5e67343513e536b94a9dc6dc08f99e9060a1ba95415140b6",
       "roles": [
         "thumbnail"
       ]

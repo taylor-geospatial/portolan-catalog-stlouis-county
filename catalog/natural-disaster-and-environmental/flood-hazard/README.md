@@ -31,13 +31,13 @@ FEMA flood hazard areas in St. Louis County, Missouri, from the county's adopted
 | File | Size | Checksum |
 |------|------|----------|
 | ./flood-hazard.parquet | 31.9 MB | 12202ea062ca... |
-| ./README.md | 6.8 KB | 122088bf6705... |
+| ./README.md | 6.8 KB | 12207ae161f6... |
 | ./flood-hazard.pmtiles | 11.5 MB | 1220ff7a2920... |
-| ./styles/default.json | - | - |
-| ./flood-hazard.thumb.jpg | 18.8 KB | 12201e09e962... |
-| ./styles/style-fema-zone.json | - | - |
-| ./styles/style-floodway.json | - | - |
-| ./styles/style-severity.json | - | - |
+| ./styles/default.json | 1.7 KB | 1220a08c5d7d... |
+| ./flood-hazard.thumb.jpg | 145.0 KB | 1220faef2ec1... |
+| ./styles/style-fema-zone.json | 1.5 KB | 12204fbb9cb0... |
+| ./styles/style-floodway.json | 1.2 KB | 1220245c0367... |
+| ./styles/style-severity.json | 1.7 KB | 1220514b1422... |
 
 ## Quick Start
 

@@ -228,8 +228,8 @@
       "type": "text/markdown",
       "title": "Emergency Service Number (ESN) Boundaries — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 9093,
-      "file:checksum": "12200cd9021cf504a23e654de14a593321e1b3eab35e0b2248fc8b779b30ac26a5cc",
+      "file:size": 9189,
+      "file:checksum": "1220b6d75778ad4a66889203cb27ce6bf0168cff94bfe3adbb3d76e82039e3069242",
       "roles": [
         "documentation"
       ]
@@ -239,8 +239,8 @@
       "type": "image/jpeg",
       "title": "Emergency Service Number (ESN) Boundaries — thumbnail",
       "description": "Preview of emergency service number (esn) boundaries rendered with this collection's default style at full extent.",
-      "file:size": 16325,
-      "file:checksum": "12203b68bb099f600458b62f258c9d1373fc21ce7eec519ed749522e0f3beae09ceb",
+      "file:size": 77762,
+      "file:checksum": "1220fba9913ef809d025b2f3b26f3d6bc55c050157bc2c2658d55c905d8947cd8b6d",
       "roles": [
         "thumbnail"
       ]

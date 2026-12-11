@@ -1,6 +1,8 @@
 # Urban Planning
 
-Catalog: urban-planning
+The county's own extent, the municipalities inside it, and zoning for the land that belongs to no municipality. Zoning covers the unincorporated county only; each municipality zones its own land and none of that is published here.
+
+3 collections: **County Boundary** (1 features); **Municipal Boundaries** (126 features); **Zoning in Unincorporated Areas** (2,605 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,15 +10,15 @@ Catalog: urban-planning
 
 ### [County Boundary](county-boundary/README.md)
 
-The outer boundary of St.
+The outer boundary of St. Louis County, Missouri, as one polygon.
 
 ### [Municipal Boundaries](municipal-boundaries/README.md)
 
-Municipal boundaries within St.
+Municipal boundaries within St. Louis County, Missouri.
 
 ### [Zoning in Unincorporated Areas](zoning/README.md)
 
-Zoning district boundaries in unincorporated St.
+Zoning district boundaries in unincorporated St. Louis County, Missouri.
 
 ## Coverage
 

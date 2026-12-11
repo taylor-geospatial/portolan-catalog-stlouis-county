@@ -32,12 +32,12 @@ The seven St. Louis County Council districts as adopted in the 2022 redistrictin
 | File | Size | Checksum |
 |------|------|----------|
 | ./council-districts.parquet | 122.0 KB | 12201129f609... |
-| ./README.md | 5.1 KB | 1220c50ae027... |
+| ./README.md | 5.0 KB | 12201810556e... |
 | ./council-districts.pmtiles | 53.7 KB | 12201020caeb... |
-| ./styles/default.json | - | - |
-| ./council-districts.thumb.jpg | 8.9 KB | 12201a7ffde5... |
-| ./styles/style-alternating.json | - | - |
-| ./styles/style-reference.json | - | - |
+| ./styles/default.json | 2.1 KB | 1220e589ef3d... |
+| ./council-districts.thumb.jpg | 115.3 KB | 1220f45299f6... |
+| ./styles/style-alternating.json | 1.4 KB | 12201dde9cbd... |
+| ./styles/style-reference.json | 1.4 KB | 122081729655... |
 
 ## Quick Start
 

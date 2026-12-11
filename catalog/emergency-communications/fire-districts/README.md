@@ -36,13 +36,13 @@ Fire protection service areas within St. Louis County, Missouri.
 | File | Size | Checksum |
 |------|------|----------|
 | ./fire-districts.parquet | 473.2 KB | 122067b933ee... |
-| ./README.md | 6.6 KB | 1220e87ade03... |
+| ./README.md | 6.5 KB | 1220d301cf27... |
 | ./fire-districts.pmtiles | 272.1 KB | 1220a0e26d5c... |
-| ./styles/default.json | - | - |
-| ./fire-districts.thumb.jpg | 12.9 KB | 1220fca7cdcf... |
-| ./styles/style-area.json | - | - |
-| ./styles/style-district.json | - | - |
-| ./styles/style-reference.json | - | - |
+| ./styles/default.json | 2.2 KB | 12200c247798... |
+| ./fire-districts.thumb.jpg | 122.4 KB | 12205b69c8b9... |
+| ./styles/style-area.json | 1.4 KB | 1220e2559697... |
+| ./styles/style-district.json | 1.8 KB | 1220800d0d68... |
+| ./styles/style-reference.json | 1.4 KB | 1220e5bb4e41... |
 
 ## Quick Start
 

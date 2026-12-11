@@ -3,7 +3,7 @@
   "id": "natural-disaster-and-environmental",
   "stac_version": "1.1.0",
   "title": "Natural Disaster And Environmental",
-  "description": "Catalog: natural-disaster-and-environmental",
+  "description": "FEMA flood hazard for the county: the 1% annual chance floodplain, the 0.2% chance areas and the regulatory floodway, merged into one collection with the sublayer each polygon came from recorded on the row. The county's own feed describes all of these as zoning districts, which is wrong for every one of them.\n\n1 collection: **FEMA Flood Hazard Areas** (4,120 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -32,6 +32,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./natural-disaster-and-environmental.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Natural Disaster And Environmental: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

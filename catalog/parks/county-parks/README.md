@@ -35,13 +35,13 @@ Boundaries of the parks operated by St. Louis County Parks and Recreation.
 | File | Size | Checksum |
 |------|------|----------|
 | ./county-parks.parquet | 164.7 KB | 12207ed948e9... |
-| ./README.md | 5.7 KB | 1220293042a2... |
+| ./README.md | 5.6 KB | 1220a7f53de6... |
 | ./county-parks.pmtiles | 130.0 KB | 122070aeaf56... |
-| ./styles/default.json | - | - |
-| ./county-parks.thumb.jpg | 9.2 KB | 12203970e120... |
-| ./styles/style-municipality.json | - | - |
-| ./styles/style-reference.json | - | - |
-| ./styles/style-size.json | - | - |
+| ./styles/default.json | 1.8 KB | 1220068441c7... |
+| ./county-parks.thumb.jpg | 114.9 KB | 12209fe1a858... |
+| ./styles/style-municipality.json | 1.9 KB | 12202f282267... |
+| ./styles/style-reference.json | 1.4 KB | 1220cf3b097f... |
+| ./styles/style-size.json | 1.5 KB | 122025e5ffae... |
 
 ## Quick Start
 

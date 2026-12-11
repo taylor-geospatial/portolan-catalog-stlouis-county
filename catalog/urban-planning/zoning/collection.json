@@ -148,8 +148,8 @@
       "type": "image/jpeg",
       "title": "Zoning in Unincorporated Areas — thumbnail",
       "description": "Preview of zoning in unincorporated areas rendered with this collection's default style at full extent.",
-      "file:size": 11313,
-      "file:checksum": "12204d371073eefb9c6324c24dae27259b54549023a9612215b9ca11ba9e4d6383a5",
+      "file:size": 83373,
+      "file:checksum": "122081e6fffbb5b702692da48c32bc91267b5d53f13baa7c8268497298575d9baa05",
       "roles": [
         "thumbnail"
       ]
@@ -159,8 +159,8 @@
       "type": "text/markdown",
       "title": "Zoning in Unincorporated Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6766,
-      "file:checksum": "1220dbaf9855e2d13ebb50057220c4102cbcd156e6a76241c505a0c4fbc56124f2e8",
+      "file:size": 6843,
+      "file:checksum": "1220c400c588af426554e3d5f2341cf054f68483044ef4ff366d8470f88d86c69c74",
       "roles": [
         "documentation"
       ]

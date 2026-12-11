@@ -153,8 +153,8 @@
       "type": "text/markdown",
       "title": "County Police Patrol Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5162,
-      "file:checksum": "1220f8698551df4718ed989344eeadeab8afebab7052a1721f98d177f398047977ad",
+      "file:size": 5220,
+      "file:checksum": "12206dbf5f9e78be9be6d48a7a99595119cbb59cab5e684f7fc41651b0f5cbed3b5f",
       "roles": [
         "documentation"
       ]
@@ -164,8 +164,8 @@
       "type": "image/jpeg",
       "title": "County Police Patrol Areas — thumbnail",
       "description": "Preview of county police patrol areas rendered with this collection's default style at full extent.",
-      "file:size": 11403,
-      "file:checksum": "122099b232ac34f5a3f5c2780506a6b2ef9e45256150490a5dc81e1f3d7aedc7c634",
+      "file:size": 75972,
+      "file:checksum": "1220dccc6e63fdbc8ca271086d83f25cb4d493e99df4ca712e62d6949b13dd376f01",
       "roles": [
         "thumbnail"
       ]

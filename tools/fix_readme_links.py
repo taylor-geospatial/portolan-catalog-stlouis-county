@@ -31,10 +31,15 @@ AGENTS_LINE = ("*Working with this data from code or an LLM agent? Read "
                "runnable queries.*")
 
 
+# "St. Louis County" is in almost every description here, so a sentence
+# splitter that breaks on any period produces "The seven St." as a summary.
+ABBREV = r"(?<!\bSt)(?<!\bMt)(?<!\bMo)(?<!\bNo)(?<!\bU\.S)(?<!\bapprox)"
+
+
 def first_sentence(text: str, cap: int = 240) -> str:
     text = " ".join(text.split())
-    m = re.match(r"(.+?[.!?])(\s|$)", text)
-    s = m.group(1) if m else text
+    m = re.search(ABBREV + r"[.!?](\s|$)", text)
+    s = text[: m.end()].strip() if m else text
     return s if len(s) <= cap else s[: cap - 1] + "…"
 
 

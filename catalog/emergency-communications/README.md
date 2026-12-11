@@ -1,6 +1,8 @@
 # Emergency Communications
 
-Catalog: emergency-communications
+The geographies behind 911 call routing. An Emergency Service Number is one combination of responding agencies - police, fire, EMS and the answering point - so these polygons are where a call is sent, not where a department has an address.
+
+2 collections: **Emergency Service Number (ESN) Boundaries** (151 features); **Fire Districts** (60 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,11 +10,11 @@ Catalog: emergency-communications
 
 ### [Emergency Service Number (ESN) Boundaries](esn-boundaries/README.md)
 
-Emergency Service Number boundaries within St.
+Emergency Service Number boundaries within St. Louis County, Missouri.
 
 ### [Fire Districts](fire-districts/README.md)
 
-Fire protection service areas within St.
+Fire protection service areas within St. Louis County, Missouri.
 
 ## Coverage
 

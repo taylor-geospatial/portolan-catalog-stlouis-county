@@ -35,13 +35,13 @@ ZIP code areas covering St. Louis County, Missouri.
 | File | Size | Checksum |
 |------|------|----------|
 | ./zip-codes.parquet | 313.2 KB | 122052cfde19... |
-| ./README.md | 5.6 KB | 1220a02b1e6d... |
+| ./README.md | 5.5 KB | 12203de63c16... |
 | ./zip-codes.pmtiles | 194.5 KB | 12201d843874... |
-| ./styles/default.json | - | - |
-| ./zip-codes.thumb.jpg | 14.3 KB | 12209c14dd61... |
-| ./styles/style-labels.json | - | - |
-| ./styles/style-reference.json | - | - |
-| ./styles/style-revised.json | - | - |
+| ./styles/default.json | 1.9 KB | 122043095a54... |
+| ./zip-codes.thumb.jpg | 120.2 KB | 12208c88f01e... |
+| ./styles/style-labels.json | 891 B | 1220dad97037... |
+| ./styles/style-reference.json | 1.4 KB | 1220e4e00ffa... |
+| ./styles/style-revised.json | 1.4 KB | 1220572c8bb2... |
 
 ## Quick Start
 

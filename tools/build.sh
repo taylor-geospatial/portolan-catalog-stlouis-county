@@ -32,6 +32,14 @@ python3 -I tools/fix_assets.py | tail -1
 echo "== 8. root links: city catalog, repository, issues"
 python3 -I tools/add_crosslink.py >/dev/null
 
+echo "== 8b. thumbnails over the Portolan tile service's basemap"
+bash tools/start_chiitiler.sh
+python3 -I tools/make_thumbnails.py | tail -1
+python3 -I tools/make_thumbnails.py --groups | tail -1
+
+echo "== 8c. subcatalog descriptions and card images"
+python3 -I tools/write_group_meta.py | tail -1
+
 echo "== 9. READMEs, then repair the generator's child links"
 ( cd catalog && portolan readme >/dev/null )
 python3 -I tools/fix_readme_links.py

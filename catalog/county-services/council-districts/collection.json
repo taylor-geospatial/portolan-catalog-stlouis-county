@@ -163,8 +163,8 @@
       "type": "text/markdown",
       "title": "County Council Districts (2022 Plan) — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5170,
-      "file:checksum": "122076be6372a697755c344293775da926538549575144198fa45a413c08bbf0f22c",
+      "file:size": 5229,
+      "file:checksum": "122052607b676a028aacc21fd26144003007de0368e26ddc6f743a7586bafea50c40",
       "roles": [
         "documentation"
       ]
@@ -197,8 +197,8 @@
       "type": "image/jpeg",
       "title": "County Council Districts (2022 Plan) — thumbnail",
       "description": "Preview of county council districts (2022 plan) rendered with this collection's default style at full extent.",
-      "file:size": 9142,
-      "file:checksum": "12201a7ffde568609702643602492d64175ed9bb8cd61daa301300695560a7da169c",
+      "file:size": 67931,
+      "file:checksum": "1220fa5f23d2613417421e3294992ca6802fdd589e2750e1d9030b5e64f3a631e0d4",
       "roles": [
         "thumbnail"
       ]

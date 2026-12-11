@@ -1,6 +1,8 @@
 # Parks
 
-Catalog: parks
+County-owned park land, with both the measured and the deeded acreage. Municipal parks are not here; these are the parks the county itself owns and runs.
+
+1 collection: **County Park Boundaries** (70 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,7 +10,7 @@ Catalog: parks
 
 ### [County Park Boundaries](county-parks/README.md)
 
-Boundaries of the parks operated by St.
+Boundaries of the parks operated by St. Louis County Parks and Recreation.
 
 ## Coverage
 

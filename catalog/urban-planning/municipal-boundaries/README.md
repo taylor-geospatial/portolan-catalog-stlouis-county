@@ -32,13 +32,13 @@ Municipal boundaries within St. Louis County, Missouri. Polygons tagged `UNINCOR
 | File | Size | Checksum |
 |------|------|----------|
 | ./municipal-boundaries.parquet | 845.4 KB | 1220104c6ef2... |
-| ./README.md | 5.7 KB | 1220190cad7c... |
+| ./README.md | 5.6 KB | 122094add417... |
 | ./municipal-boundaries.pmtiles | 368.3 KB | 122021648fb3... |
-| ./styles/default.json | - | - |
-| ./municipal-boundaries.thumb.jpg | 14.4 KB | 122088768317... |
-| ./styles/style-area.json | - | - |
-| ./styles/style-municipality.json | - | - |
-| ./styles/style-reference.json | - | - |
+| ./styles/default.json | 1.9 KB | 12208f58005e... |
+| ./municipal-boundaries.thumb.jpg | 126.9 KB | 12205a15e6d9... |
+| ./styles/style-area.json | 1.6 KB | 12201358e0ce... |
+| ./styles/style-municipality.json | 1.9 KB | 12200cb78a7a... |
+| ./styles/style-reference.json | 1.4 KB | 12205298fbaa... |
 
 ## Quick Start
 

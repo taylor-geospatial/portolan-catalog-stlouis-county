@@ -193,8 +193,8 @@
       "type": "text/markdown",
       "title": "Tax Code Boundaries — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6618,
-      "file:checksum": "1220ae803116cafd3bd3b32064ac8c459821885e5df5e79597e208f9280524ba4f17",
+      "file:size": 6695,
+      "file:checksum": "122014e9b4cd7c8574d48482a0fb6f8f38fab8105a6e41f18493e6e1203b9e04cbc5",
       "roles": [
         "documentation"
       ]
@@ -227,8 +227,8 @@
       "type": "image/jpeg",
       "title": "Tax Code Boundaries — thumbnail",
       "description": "Preview of tax code boundaries rendered with this collection's default style at full extent.",
-      "file:size": 14767,
-      "file:checksum": "12206c929bfc1c94e4724de5fc7c40654e3e8b0c7603f4c2405f17211f1005ae3578",
+      "file:size": 71214,
+      "file:checksum": "1220ab1336b7067d2dcc8e37423d86e5d2473a509d75987e209934dd7ba0ddd05eba",
       "roles": [
         "thumbnail"
       ]

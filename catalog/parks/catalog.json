@@ -3,7 +3,7 @@
   "id": "parks",
   "stac_version": "1.1.0",
   "title": "Parks",
-  "description": "Catalog: parks",
+  "description": "County-owned park land, with both the measured and the deeded acreage. Municipal parks are not here; these are the parks the county itself owns and runs.\n\n1 collection: **County Park Boundaries** (70 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -32,6 +32,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./parks.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Parks: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

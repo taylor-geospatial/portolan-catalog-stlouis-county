@@ -989,8 +989,8 @@ emit("county-boundary", "default", style(
     "this polygon - it simply lies outside the county's eastern edge. This "
     "collection has one style because one polygon with one numeric "
     "attribute supports exactly one honest reading.",
-    [fill("county-boundary", "#e8dcc8", 0.35, "#ffffff00"),
-     line("county-boundary", TERRA, 2.0)],
+    [fill("county-boundary", "#e8dcc8", 0.55, "#ffffff00"),
+     line("county-boundary", TERRA, 2.5)],
     no_legend=True), default=True)
 
 

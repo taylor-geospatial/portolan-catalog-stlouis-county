@@ -1,6 +1,8 @@
 # Natural Disaster And Environmental
 
-Catalog: natural-disaster-and-environmental
+FEMA flood hazard for the county: the 1% annual chance floodplain, the 0.2% chance areas and the regulatory floodway, merged into one collection with the sublayer each polygon came from recorded on the row. The county's own feed describes all of these as zoning districts, which is wrong for every one of them.
+
+1 collection: **FEMA Flood Hazard Areas** (4,120 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,7 +10,7 @@ Catalog: natural-disaster-and-environmental
 
 ### [FEMA Flood Hazard Areas](flood-hazard/README.md)
 
-FEMA flood hazard areas in St.
+FEMA flood hazard areas in St. Louis County, Missouri, from the county's adopted Flood Insurance Rate Map: Special Flood Hazard Areas subject to a 1% annual chance of flooding, areas of 0.2% annual chance, and the regulatory floodway.
 
 ## Coverage
 

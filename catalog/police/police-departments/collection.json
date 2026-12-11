@@ -188,8 +188,8 @@
       "type": "text/markdown",
       "title": "Police Departments — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5840,
-      "file:checksum": "12204887447564623c949b209eac2b49900045796bbc8ba226aa7c78476d70a20bfc",
+      "file:size": 5917,
+      "file:checksum": "122003babe9a3718fecb8f3f9efcb52a8b996cb52b57430dcb7dd11b5226a6658c59",
       "roles": [
         "documentation"
       ]
@@ -222,8 +222,8 @@
       "type": "image/jpeg",
       "title": "Police Departments — thumbnail",
       "description": "Preview of police departments rendered with this collection's default style at full extent.",
-      "file:size": 14538,
-      "file:checksum": "122005c07756abbeb789e5cbf62362bcc4b05a466c676d63aa3625a2bfa8b112399a",
+      "file:size": 70083,
+      "file:checksum": "1220dae030a78bca73d44655eb1a2b60cec87ea9345f62aa6fb7445f2426679d25d5",
       "roles": [
         "thumbnail"
       ]

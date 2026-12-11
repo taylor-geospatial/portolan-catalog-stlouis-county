@@ -1,6 +1,8 @@
 # County Services
 
-Catalog: county-services
+The administrative geographies a county resident is placed in: the ZIP Codes mail is addressed to, the County Council district that elects their representative, and the tax code area that sets which districts levy on their property. None of the three nests inside another, and all three cross municipal lines.
+
+3 collections: **County Council Districts (2022 Plan)** (7 features); **Tax Code Boundaries** (126 features); **ZIP Codes** (51 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,15 +10,15 @@ Catalog: county-services
 
 ### [County Council Districts (2022 Plan)](council-districts/README.md)
 
-The seven St.
+The seven St. Louis County Council districts as adopted in the 2022 redistricting plan.
 
 ### [Tax Code Boundaries](tax-code-boundaries/README.md)
 
-Tax code areas in St.
+Tax code areas in St. Louis County, Missouri.
 
 ### [ZIP Codes](zip-codes/README.md)
 
-ZIP code areas covering St.
+ZIP code areas covering St. Louis County, Missouri.
 
 ## Coverage
 

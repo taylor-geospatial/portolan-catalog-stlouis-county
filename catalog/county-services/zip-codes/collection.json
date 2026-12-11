@@ -178,8 +178,8 @@
       "type": "text/markdown",
       "title": "ZIP Codes — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5659,
-      "file:checksum": "1220e0712c63a3f99f3b6d1c3edaa609ad0d5dfd41053c2b4807768d12466ea43d78",
+      "file:size": 5735,
+      "file:checksum": "1220402a0ab4bd4383f66baaef69d4759753dbf13dbffb858c6f775bf23a5afa688d",
       "roles": [
         "documentation"
       ]
@@ -212,8 +212,8 @@
       "type": "image/jpeg",
       "title": "ZIP Codes — thumbnail",
       "description": "Preview of zip codes rendered with this collection's default style at full extent.",
-      "file:size": 14596,
-      "file:checksum": "12209c14dd61f7cafa80acfbb5113582879566d2e119bd0ac57307bd4b2c1f17a748",
+      "file:size": 70632,
+      "file:checksum": "12202af030a70e09997ea8225b79e5b6b838ab8855b368c6dc5f67e6b390cc9ee34b",
       "roles": [
         "thumbnail"
       ]

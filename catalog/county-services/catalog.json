@@ -3,7 +3,7 @@
   "id": "county-services",
   "stac_version": "1.1.0",
   "title": "County Services",
-  "description": "Catalog: county-services",
+  "description": "The administrative geographies a county resident is placed in: the ZIP Codes mail is addressed to, the County Council district that elects their representative, and the tax code area that sets which districts levy on their property. None of the three nests inside another, and all three cross municipal lines.\n\n3 collections: **County Council Districts (2022 Plan)** (7 features); **Tax Code Boundaries** (126 features); **ZIP Codes** (51 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -44,6 +44,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./county-services.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "County Services: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

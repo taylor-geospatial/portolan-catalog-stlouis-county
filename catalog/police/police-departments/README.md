@@ -37,13 +37,13 @@ Police department jurisdictions across St. Louis County, Missouri, with the cont
 | File | Size | Checksum |
 |------|------|----------|
 | ./police-departments.parquet | 955.7 KB | 122031d8c484... |
-| ./README.md | 5.8 KB | 1220615130a6... |
+| ./README.md | 5.7 KB | 12209bb4513b... |
 | ./police-departments.pmtiles | 510.1 KB | 1220bc2b564d... |
-| ./styles/default.json | - | - |
-| ./police-departments.thumb.jpg | 14.2 KB | 122005c07756... |
-| ./styles/style-data-access.json | - | - |
-| ./styles/style-municipality.json | - | - |
-| ./styles/style-precinct.json | - | - |
+| ./styles/default.json | 2.0 KB | 122090d88610... |
+| ./police-departments.thumb.jpg | 119.3 KB | 122090ab6a1a... |
+| ./styles/style-data-access.json | 1.4 KB | 1220a33f4c32... |
+| ./styles/style-municipality.json | 1.9 KB | 1220d46551ff... |
+| ./styles/style-precinct.json | 2.4 KB | 122009f4243b... |
 
 ## Quick Start
 

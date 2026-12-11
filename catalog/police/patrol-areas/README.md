@@ -30,11 +30,11 @@ Patrol areas of the St. Louis County Police Department, by precinct.
 | File | Size | Checksum |
 |------|------|----------|
 | ./patrol-areas.parquet | 254.5 KB | 1220646ccbd6... |
-| ./README.md | 5.1 KB | 12209b711c65... |
-| ./patrol-areas.thumb.jpg | 11.1 KB | 122099b232ac... |
-| ./styles/default.json | - | - |
-| ./styles/style-precinct-number.json | - | - |
-| ./styles/style-reference.json | - | - |
+| ./README.md | 5.0 KB | 1220c1948bf8... |
+| ./patrol-areas.thumb.jpg | 128.1 KB | 12201eeeb267... |
+| ./styles/default.json | 2.6 KB | 122065979993... |
+| ./styles/style-precinct-number.json | 1.3 KB | 12204ab08815... |
+| ./styles/style-reference.json | 1.4 KB | 1220cc1818f6... |
 | ./patrol-areas.pmtiles | 46.2 KB | 1220bbc3ef62... |
 
 ## Quick Start

@@ -3,7 +3,7 @@
   "id": "police",
   "stac_version": "1.1.0",
   "title": "Police",
-  "description": "Catalog: police",
+  "description": "Policing geography: every department that serves part of the county, and the patrol areas the county's own department divides its jurisdiction into. The county is policed by a hundred-odd separate agencies, which is the fact this group exists to show.\n\n2 collections: **County Police Patrol Areas** (8 features); **Police Departments** (103 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -38,6 +38,12 @@
       "href": "./patrol-areas/collection.json",
       "type": "application/json",
       "title": "County Police Patrol Areas"
+    },
+    {
+      "rel": "preview",
+      "href": "./police.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Police: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

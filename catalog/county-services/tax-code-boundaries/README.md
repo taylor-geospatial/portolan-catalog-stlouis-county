@@ -38,13 +38,13 @@ Tax code areas in St. Louis County, Missouri. A tax code is the combination of t
 | File | Size | Checksum |
 |------|------|----------|
 | ./tax-code-boundaries.parquet | 856.9 KB | 12207272f91d... |
-| ./README.md | 6.5 KB | 1220e22133e7... |
+| ./README.md | 6.5 KB | 1220645e90b8... |
 | ./tax-code-boundaries.pmtiles | 450.8 KB | 1220edd18bd5... |
-| ./styles/default.json | - | - |
-| ./tax-code-boundaries.thumb.jpg | 14.4 KB | 12206c929bfc... |
-| ./styles/style-area.json | - | - |
-| ./styles/style-incorporation.json | - | - |
-| ./styles/style-reference.json | - | - |
+| ./styles/default.json | 1.9 KB | 122062ac33ce... |
+| ./tax-code-boundaries.thumb.jpg | 121.8 KB | 12201ae559cb... |
+| ./styles/style-area.json | 1.4 KB | 1220b7dc8cf9... |
+| ./styles/style-incorporation.json | 1.3 KB | 122065793728... |
+| ./styles/style-reference.json | 1.3 KB | 1220ecaa02b2... |
 
 ## Quick Start
 

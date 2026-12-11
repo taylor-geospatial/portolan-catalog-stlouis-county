@@ -1,6 +1,8 @@
 # Transportation
 
-Catalog: transportation
+The county's street centreline file - the address ranges and names behind 911 dispatch and address matching. It is not county-only: the file is maintained for the metropolitan core and reaches into the City of St. Louis and four neighbouring counties.
+
+1 collection: **Street Centerlines** (81,361 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,7 +10,7 @@ Catalog: transportation
 
 ### [Street Centerlines](streets/README.md)
 
-Street centerlines with address ranges within St.
+Street centerlines with address ranges within St. Louis County and St. Louis City, Missouri.
 
 ## Coverage
 

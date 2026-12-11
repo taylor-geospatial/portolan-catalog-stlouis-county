@@ -29,12 +29,12 @@ Zoning district boundaries in unincorporated St. Louis County, Missouri. Incorpo
 | File | Size | Checksum |
 |------|------|----------|
 | ./zoning.parquet | 5.6 MB | 12209e4772ba... |
-| ./zoning.thumb.jpg | 11.0 KB | 12204d371073... |
-| ./README.md | 6.7 KB | 1220769c3e25... |
-| ./styles/default.json | - | - |
-| ./styles/style-district-code.json | - | - |
-| ./styles/style-floodplain-overlay.json | - | - |
-| ./styles/style-residential-density.json | - | - |
+| ./zoning.thumb.jpg | 141.3 KB | 1220849fdb77... |
+| ./README.md | 6.6 KB | 12200f1174df... |
+| ./styles/default.json | 5.1 KB | 122055e8e868... |
+| ./styles/style-district-code.json | 4.7 KB | 1220f7c89d81... |
+| ./styles/style-floodplain-overlay.json | 4.7 KB | 12206d52f206... |
+| ./styles/style-residential-density.json | 2.0 KB | 1220d5805fbe... |
 | ./zoning.pmtiles | 5.0 MB | 1220bfb6a867... |
 
 ## Quick Start

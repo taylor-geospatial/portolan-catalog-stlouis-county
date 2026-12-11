@@ -169,15 +169,15 @@
         "default"
       ],
       "file:size": 1178,
-      "file:checksum": "1220f68c5836eea8cae997966718c2420015ce9eea2a5667675b7f640ad6985cbcc0"
+      "file:checksum": "1220ce7a42aea74dcffc4f4daf3130cfaa14c1961786fa4075b779d76d22091c99af"
     },
     "thumbnail": {
       "href": "./county-boundary.thumb.jpg",
       "type": "image/jpeg",
       "title": "County Boundary — thumbnail",
       "description": "Preview of county boundary rendered with this collection's default style at full extent.",
-      "file:size": 7474,
-      "file:checksum": "12200148339c5836c21fb4ee758a7f1130d6b6f8bfcee49669b8184fb17f1fb5592b",
+      "file:size": 69733,
+      "file:checksum": "1220d08ceecd88b8723061195469036032cc947b518cee50cdfa0229015af0e6e74e",
       "roles": [
         "thumbnail"
       ]
@@ -187,8 +187,8 @@
       "type": "text/markdown",
       "title": "County Boundary — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 4875,
-      "file:checksum": "12201accdd9e1a5b40c4001b2a406d98bb55127ac3fff5f9a402f144749d9ad74e12",
+      "file:size": 4896,
+      "file:checksum": "122042cb389ff8e3cc7264a6a2fbb7d0ce3b2c8e6348d44384980725d652acb6f9b9",
       "roles": [
         "documentation"
       ]

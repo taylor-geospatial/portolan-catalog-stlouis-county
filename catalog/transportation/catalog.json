@@ -3,7 +3,7 @@
   "id": "transportation",
   "stac_version": "1.1.0",
   "title": "Transportation",
-  "description": "Catalog: transportation",
+  "description": "The county's street centreline file - the address ranges and names behind 911 dispatch and address matching. It is not county-only: the file is maintained for the metropolitan core and reaches into the City of St. Louis and four neighbouring counties.\n\n1 collection: **Street Centerlines** (81,361 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -32,6 +32,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./transportation.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Transportation: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

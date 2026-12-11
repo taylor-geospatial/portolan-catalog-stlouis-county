@@ -45,14 +45,14 @@ Emergency Service Number boundaries within St. Louis County, Missouri. Each poly
 | File | Size | Checksum |
 |------|------|----------|
 | ./esn-boundaries.parquet | 1.0 MB | 12200bcb2a36... |
-| ./README.md | 8.8 KB | 1220fa79eb3d... |
-| ./esn-boundaries.thumb.jpg | 15.9 KB | 12203b68bb09... |
+| ./README.md | 8.9 KB | 1220d19b4ff6... |
+| ./esn-boundaries.thumb.jpg | 131.2 KB | 12201da4df6a... |
 | ./esn-boundaries.pmtiles | 581.3 KB | 12204e621d27... |
-| ./styles/default.json | - | - |
-| ./styles/style-ems-provider.json | - | - |
-| ./styles/style-fire-dispatch.json | - | - |
-| ./styles/style-fire-district.json | - | - |
-| ./styles/style-police-agency.json | - | - |
+| ./styles/default.json | 3.1 KB | 12207e62e9e3... |
+| ./styles/style-ems-provider.json | 2.0 KB | 122019a029c3... |
+| ./styles/style-fire-dispatch.json | 1.6 KB | 1220799eb9d2... |
+| ./styles/style-fire-district.json | 2.0 KB | 122045f90628... |
+| ./styles/style-police-agency.json | 1.9 KB | 1220f3cf6167... |
 
 ## Quick Start
 

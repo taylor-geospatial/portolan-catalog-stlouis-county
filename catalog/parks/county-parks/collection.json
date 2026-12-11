@@ -178,8 +178,8 @@
       "type": "text/markdown",
       "title": "County Park Boundaries — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 5742,
-      "file:checksum": "1220f57b8adea44c8b9a055045b38bc13fad79d5e15bb27f639b8f299a04504043a5",
+      "file:size": 5820,
+      "file:checksum": "122048a3931addeb6b66abbc31b7554e857f754a94d7219654767491162a05c02cb3",
       "roles": [
         "documentation"
       ]
@@ -212,8 +212,8 @@
       "type": "image/jpeg",
       "title": "County Park Boundaries — thumbnail",
       "description": "Preview of county park boundaries rendered with this collection's default style at full extent.",
-      "file:size": 9446,
-      "file:checksum": "12203970e1204e13498e2be54fe95b7ced6b64783c4c7e78c4fdc9a7a0d872cde555",
+      "file:size": 67914,
+      "file:checksum": "12209ec352836d78a181e76609253e0cf84460be0ef9af071298b4feb8441c9241e7",
       "roles": [
         "thumbnail"
       ]

@@ -3,7 +3,7 @@
   "id": "urban-planning",
   "stac_version": "1.1.0",
   "title": "Urban Planning",
-  "description": "Catalog: urban-planning",
+  "description": "The county's own extent, the municipalities inside it, and zoning for the land that belongs to no municipality. Zoning covers the unincorporated county only; each municipality zones its own land and none of that is published here.\n\n3 collections: **County Boundary** (1 features); **Municipal Boundaries** (126 features); **Zoning in Unincorporated Areas** (2,605 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.",
   "links": [
     {
       "rel": "root",
@@ -44,6 +44,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "preview",
+      "href": "./urban-planning.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Urban Planning: every collection in this catalog, drawn together"
     }
   ],
   "stac_extensions": [

@@ -158,8 +158,8 @@
       "type": "text/markdown",
       "title": "FEMA Flood Hazard Areas — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6915,
-      "file:checksum": "1220d200f2a7664b118ccea4789ab8737b72dc21e74a04607ee1a6f0287c6093c2b4",
+      "file:size": 6992,
+      "file:checksum": "12208d585fdbeae52039e7a2b257a6c69c8ddbc81246175cce5def2e1cf9daf1fa83",
       "roles": [
         "documentation"
       ]
@@ -192,8 +192,8 @@
       "type": "image/jpeg",
       "title": "FEMA Flood Hazard Areas — thumbnail",
       "description": "Preview of fema flood hazard areas rendered with this collection's default style at full extent.",
-      "file:size": 19219,
-      "file:checksum": "12201e09e962c70c4d1411be62ebe4e0c569c659850acba7bced1833d4f9bb1861a3",
+      "file:size": 84913,
+      "file:checksum": "12204f7750934876a3f6369c3e7d75e4ba8a91f9dae51e01c21c3019c1e3502dda1b",
       "roles": [
         "thumbnail"
       ]

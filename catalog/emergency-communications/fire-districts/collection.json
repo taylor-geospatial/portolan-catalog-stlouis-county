@@ -183,8 +183,8 @@
       "type": "text/markdown",
       "title": "Fire Districts — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 6681,
-      "file:checksum": "122081e8bc26d5d767b2143e65f983912775bf054f410cef512e65e339fae6bc45fa",
+      "file:size": 6758,
+      "file:checksum": "122047442fdb4ca69454e09b1ac2a2257e8030afb9ee36f4108cec8de79a222416bf",
       "roles": [
         "documentation"
       ]
@@ -217,8 +217,8 @@
       "type": "image/jpeg",
       "title": "Fire Districts — thumbnail",
       "description": "Preview of fire districts rendered with this collection's default style at full extent.",
-      "file:size": 13232,
-      "file:checksum": "1220fca7cdcf4b2878a312bc1776446d00c585665857183c351cd923df746d379a24",
+      "file:size": 72399,
+      "file:checksum": "1220f577537fc3e290de55713cc66e58e7f2c42876001a8394d0613f8f6b6bb34563",
       "roles": [
         "thumbnail"
       ]

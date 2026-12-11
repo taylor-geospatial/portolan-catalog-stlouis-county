@@ -31,9 +31,9 @@ The outer boundary of St. Louis County, Missouri, as one polygon.
 |------|------|----------|
 | ./county-boundary.parquet | 107.2 KB | 1220448d3d96... |
 | ./county-boundary.pmtiles | 36.9 KB | 1220b8ca2ab3... |
-| ./styles/default.json | - | - |
-| ./county-boundary.thumb.jpg | 7.3 KB | 12200148339c... |
-| ./README.md | 4.8 KB | 12207423b7e4... |
+| ./styles/default.json | 1.2 KB | 1220ce7a42ae... |
+| ./county-boundary.thumb.jpg | 117.6 KB | 12206548c7fc... |
+| ./README.md | 4.8 KB | 1220b426b31b... |
 
 ## Quick Start
 

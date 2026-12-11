@@ -1,6 +1,8 @@
 # Police
 
-Catalog: police
+Policing geography: every department that serves part of the county, and the patrol areas the county's own department divides its jurisdiction into. The county is policed by a hundred-odd separate agencies, which is the fact this group exists to show.
+
+2 collections: **County Police Patrol Areas** (8 features); **Police Departments** (103 features). Every file is GeoParquet and PMTiles, queryable over HTTP without a download.
 
 *Working with this data from code or an LLM agent? Read [AGENTS.md](AGENTS.md) — fields, quirks, joins, and runnable queries.*
 
@@ -8,11 +10,11 @@ Catalog: police
 
 ### [County Police Patrol Areas](patrol-areas/README.md)
 
-Patrol areas of the St.
+Patrol areas of the St. Louis County Police Department, by precinct.
 
 ### [Police Departments](police-departments/README.md)
 
-Police department jurisdictions across St.
+Police department jurisdictions across St. Louis County, Missouri, with the contact details the County publishes for each agency.
 
 ## Coverage
 

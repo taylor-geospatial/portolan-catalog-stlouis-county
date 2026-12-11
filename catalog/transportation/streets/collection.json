@@ -263,8 +263,8 @@
       "type": "text/markdown",
       "title": "Street Centerlines — README",
       "description": "Generated README: what the data is, who publishes it, the column list with descriptions, and the known limitations of this layer.",
-      "file:size": 8117,
-      "file:checksum": "1220553d4c80b48bf2f034ede3a186e0825e6f0786460c743e013a14671aceb2725c",
+      "file:size": 8194,
+      "file:checksum": "1220dba1319c43f8e0f065771d66f96b746f9b3e199761b89f11d374b3ee3a99799e",
       "roles": [
         "documentation"
       ]
@@ -297,8 +297,8 @@
       "type": "image/jpeg",
       "title": "Street Centerlines — thumbnail",
       "description": "Preview of street centerlines rendered with this collection's default style at full extent.",
-      "file:size": 28341,
-      "file:checksum": "1220720f5f2eb5e9b834972c3094c4f40a5e51b604039a4376ab3f0d42d7e93def74",
+      "file:size": 117818,
+      "file:checksum": "122094a9af065f620efcd5199285adb3dc352b246aac91a0320c2d116a9ab1ab6299",
       "roles": [
         "thumbnail"
       ]

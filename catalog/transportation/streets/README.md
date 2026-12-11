@@ -52,13 +52,13 @@ Street centerlines with address ranges within St. Louis County and St. Louis Cit
 | File | Size | Checksum |
 |------|------|----------|
 | ./streets.parquet | 8.7 MB | 12203c14ace8... |
-| ./README.md | 8.0 KB | 1220eaaf5ac1... |
+| ./README.md | 7.9 KB | 12200bb2ff04... |
 | ./streets.pmtiles | 39.0 MB | 12205cbdd38b... |
-| ./styles/default.json | - | - |
-| ./streets.thumb.jpg | 27.7 KB | 1220720f5f2e... |
-| ./styles/style-cartographic-class.json | - | - |
-| ./styles/style-highway-class.json | - | - |
-| ./styles/style-status.json | - | - |
+| ./styles/default.json | 2.0 KB | 1220438f0882... |
+| ./streets.thumb.jpg | 202.2 KB | 1220dbabfdb2... |
+| ./styles/style-cartographic-class.json | 2.2 KB | 1220ebadd8a4... |
+| ./styles/style-highway-class.json | 2.1 KB | 12205da1759e... |
+| ./styles/style-status.json | 1.6 KB | 122022759000... |
 
 ## Quick Start
 

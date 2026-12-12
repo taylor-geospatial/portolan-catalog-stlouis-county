@@ -91,7 +91,7 @@
   ],
   "title": "St. Louis County Open Data (Cloud-Native Mirror)",
   "stac_extensions": [
-    "https://schemas.portolan-sdi.org/portolan/v0.2.0/schema.json"
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
   ],
   "updated": "2026-12-09T12:35:24Z"
 }

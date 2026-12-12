@@ -77,7 +77,7 @@ PARQUET_TYPE = "application/vnd.apache.parquet"
 HOST = {
     "name": "TGE Labs",
     "roles": ["host"],
-    "url": "https://github.com/cholmes/portolan-catalog-stlouis",
+    "url": "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county",
 }
 
 THEMES_EXT = "https://stac-extensions.github.io/themes/v1.0.0/schema.json"
@@ -1084,10 +1084,10 @@ def finalize_root() -> None:
                 "City of St. Louis")
     # The repository that builds this catalog, and where to report problems.
     ensure_link(links, "vcs",
-                "https://github.com/cholmes/portolan-catalog-stlouis",
+                "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county",
                 "text/html", "Source repository (pipeline and metadata)")
     ensure_link(links, "issues",
-                "https://github.com/cholmes/portolan-catalog-stlouis/issues",
+                "https://github.com/taylor-geospatial/portolan-catalog-stlouis-county/issues",
                 "text/html", "Report a problem with this catalog")
     # children are the department catalogs
     links = [l for l in links if l["rel"] != "child"]

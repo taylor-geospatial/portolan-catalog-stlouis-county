@@ -334,6 +334,30 @@ def root_doc():
            "to GeoParquet and PMTiles. The county publishes these as ArcGIS "
            "services and file downloads; nothing upstream is queryable "
            "without downloading a whole layer first.", "",
+           "## Querying this data with an agent", "",
+           "1. **Read this catalog's AGENTS.md tree** -- this file, then "
+           "the per-group AGENTS.md linked by `rel: agents` on each "
+           "`catalog.json`/`collection.json` for the layer you need -- "
+           "each carries tested DuckDB queries, join keys, and quirks.", "",
+           "2. **Load the reading-portolan skill** -- the definitive "
+           "guide for querying any Portolan catalog (STAC metadata, "
+           "DuckDB over GeoParquet/Parquet, COGs, PMTiles maps, "
+           "cross-collection joins). Claude Code: "
+           "`/plugin marketplace add portolan-sdi/portolan-skills` then "
+           "`/plugin install portolan@portolan-skills`. No plugin "
+           "support? Read it raw: "
+           "https://raw.githubusercontent.com/portolan-sdi/portolan-skills/main/skills/reading-portolan/SKILL.md "
+           "Ground truth for the format is the [Portolan specification]"
+           "(https://github.com/portolan-sdi/portolan-spec).", "",
+           "3. Geometry here is WGS84 (EPSG:4326); see "
+           "[CRS](#crs) below for the county's native CRS and the "
+           "caveats on reprojecting.", "",
+           "4. Browsing or an LLM-ready summary: the "
+           "[314maps](https://314maps.com/) data browser and its "
+           "[llms.txt](https://research.taylorgeospatial.org/314maps/llms.txt) "
+           "mirror this catalog's data for humans and agents; "
+           "[registry.portolan-sdi.org](https://registry.portolan-sdi.org) "
+           "lists every other registered Portolan catalog.", "",
            "## The city/county split — read this first", "",
            "**St. Louis City is not in St. Louis County.** The city "
            "separated from the county in 1876 and is an independent city. "

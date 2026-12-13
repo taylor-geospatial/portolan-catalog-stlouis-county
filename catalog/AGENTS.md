@@ -10,7 +10,7 @@ A mirror of 13 layers (88,789 features) from St. Louis County, Missouri's Geospa
 
 3. Geometry here is WGS84 (EPSG:4326); see [CRS](#crs) below for the county's native CRS and the caveats on reprojecting.
 
-4. Browsing or an LLM-ready summary: the [314maps](https://314maps.com/) data browser and its [llms.txt](https://research.taylorgeospatial.org/314maps/llms.txt) mirror this catalog's data for humans and agents; [registry.portolan-sdi.org](https://registry.portolan-sdi.org) lists every other registered Portolan catalog.
+4. Browsing or an LLM-ready summary: the [314maps data browser](https://research.taylorgeospatial.org/314maps/) and its [llms.txt](https://research.taylorgeospatial.org/314maps/llms.txt) mirror this catalog's data for humans and agents; [registry.portolan-sdi.org](https://registry.portolan-sdi.org) lists every other registered Portolan catalog.
 
 ## The city/county split — read this first
 

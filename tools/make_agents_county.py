@@ -353,7 +353,7 @@ def root_doc():
            "[CRS](#crs) below for the county's native CRS and the "
            "caveats on reprojecting.", "",
            "4. Browsing or an LLM-ready summary: the "
-           "[314maps](https://314maps.com/) data browser and its "
+           "[314maps data browser](https://research.taylorgeospatial.org/314maps/) and its "
            "[llms.txt](https://research.taylorgeospatial.org/314maps/llms.txt) "
            "mirror this catalog's data for humans and agents; "
            "[registry.portolan-sdi.org](https://registry.portolan-sdi.org) "
